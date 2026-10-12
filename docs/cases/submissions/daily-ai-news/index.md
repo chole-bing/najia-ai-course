@@ -1,7 +1,7 @@
 ---
 title: 【示例】用 WorkBuddy 自动整理每日 AI 资讯
 summary: 安装 AIHot Skill，查询近期 AI 动态，并把分散的信息整理成带来源链接的每日热点报告。
-author: WorkBuddy Guide 编辑组
+author: WorkBuddy 编辑组
 date: "2026-07-13"
 category: 资讯整合
 difficulty: 入门

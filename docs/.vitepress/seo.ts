@@ -3,12 +3,11 @@ import { resolve } from "node:path";
 
 import type { HeadConfig, PageData, TransformContext } from "vitepress";
 
-const SITE_NAME = "WorkBuddy 实战蓝皮书";
-const SITE_ALTERNATE_NAME = "WorkBuddy Guide";
-const ORGANIZATION_NAME = "WorkBuddy Guide Contributors";
-const GITHUB_URL = "https://github.com/AlephAITech/WorkBuddyGuide";
+const SITE_NAME = "WorkBuddy 全链路教学";
+const SITE_ALTERNATE_NAME = "智研工坊";
+const ORGANIZATION_NAME = "纳嘉科技 · 智研工坊";
 const DEFAULT_DESCRIPTION =
-  "从安装使用到 AI 工作系统：28 章 WorkBuddy 实战指南与团队落地方法。";
+  "纳嘉科技 · 智研工坊：WorkBuddy 全链路教学，从安装上手到 AI 工作系统。";
 
 function cleanPagePath(page: string): string {
   if (page === "index.md") return "/";
@@ -134,7 +133,7 @@ function breadcrumbName(segment: string): string {
   }
 
   const labels: Record<string, string> = {
-    bluebook: "WorkBuddy 实战蓝皮书",
+    bluebook: "WorkBuddy 全链路教学",
     cases: "社区案例集",
     community: "社区共创",
     help: "帮你解决",
@@ -237,7 +236,6 @@ export function createSeoHead(
     "@id": `${siteUrl}/#organization`,
     name: ORGANIZATION_NAME,
     url: `${siteUrl}/`,
-    sameAs: [GITHUB_URL],
   };
   const website = {
     "@type": "WebSite",
@@ -308,12 +306,12 @@ export function createSeoHead(
     ["meta", { property: "og:image:type", content: "image/png" }],
     ["meta", { property: "og:image:width", content: "1280" }],
     ["meta", { property: "og:image:height", content: "720" }],
-    ["meta", { property: "og:image:alt", content: "WorkBuddy 实战蓝皮书首页预览" }],
+    ["meta", { property: "og:image:alt", content: "WorkBuddy 全链路教学首页预览" }],
     ["meta", { name: "twitter:card", content: "summary_large_image" }],
     ["meta", { name: "twitter:title", content: title }],
     ["meta", { name: "twitter:description", content: description }],
     ["meta", { name: "twitter:image", content: socialImageUrl }],
-    ["meta", { name: "twitter:image:alt", content: "WorkBuddy 实战蓝皮书首页预览" }],
+    ["meta", { name: "twitter:image:alt", content: "WorkBuddy 全链路教学首页预览" }],
     [
       "script",
       { type: "application/ld+json" },

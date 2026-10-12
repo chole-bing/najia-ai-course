@@ -10,7 +10,7 @@
 
 | 配置项 | 值 |
 | --- | --- |
-| Project name | `workbuddy-guide` |
+| Project name | `najia-workbuddy-guide` |
 | Production branch | `main` |
 | Framework preset | `VitePress`（也可选择 None） |
 | Build command | `npm run docs:build` |

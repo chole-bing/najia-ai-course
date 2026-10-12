@@ -1,54 +1,6 @@
 <script setup lang="ts">
-import { onMounted, ref } from "vue";
-
 import PixelIcon from "./PixelIcon.vue";
 import PixelIconSprite from "./PixelIconSprite.vue";
-
-interface TrafficMetrics {
-  todayVisits: number;
-  todayPageViews: number;
-  totalVisits: number;
-  totalPageViews: number;
-  totalSince: string;
-  source: string;
-  stale: boolean;
-}
-
-const traffic = ref<TrafficMetrics | null>(null);
-const trafficState = ref<"loading" | "ready" | "error">("loading");
-const numberFormatter = new Intl.NumberFormat("zh-CN");
-
-const formatMetric = (value?: number) =>
-  typeof value === "number" ? numberFormatter.format(value) : "—";
-
-const formatTotalMetric = (value?: number) => {
-  if (typeof value !== "number") return "—";
-  if (value < 1000) return numberFormatter.format(value);
-
-  return `${numberFormatter.format(
-    Number((value / 1000).toFixed(value % 1000 === 0 ? 0 : 1)),
-  )}K`;
-};
-
-const totalMetricTitle = () =>
-  traffic.value?.totalSince
-    ? `自 ${traffic.value.totalSince} 起累计；完整日历史数据由 D1 永久保存`
-    : "完整日历史数据由 D1 永久保存";
-
-onMounted(async () => {
-  try {
-    const response = await fetch("/api/traffic", {
-      headers: { Accept: "application/json" },
-    });
-
-    if (!response.ok) throw new Error(`Traffic API returned ${response.status}`);
-
-    traffic.value = (await response.json()) as TrafficMetrics;
-    trafficState.value = "ready";
-  } catch {
-    trafficState.value = "error";
-  }
-});
 </script>
 
 <template>
@@ -58,7 +10,7 @@ onMounted(async () => {
       <div class="wb-hero__stage">
         <div class="wb-hero__copy">
           <p class="wb-pixel-label">OPEN-SOURCE · 28 CHAPTERS · 2026</p>
-          <h1 id="wb-hero-title" class="wb-hero__title--bluebook">WorkBuddy蓝皮书</h1>
+          <h1 id="wb-hero-title" class="wb-hero__title--bluebook">WorkBuddy 全链路教学</h1>
           <p class="wb-hero__summary">
             WorkBuddy能干嘛？一套以真实工作为主线的WorkBuddy实践路径。带你从0到1先用起来，再从1到100把每次成功沉淀为可复用的工作系统，真正把AI变成生产力！
           </p>
@@ -85,7 +37,7 @@ onMounted(async () => {
           <span class="wb-icon-card wb-icon-card--work">
             <PixelIcon name="briefcase" />
           </span>
-          <div class="wb-hero__metrics" aria-label="蓝皮书内容规模">
+          <div class="wb-hero__metrics" aria-label="教学内容规模">
             <span><b>28</b> CHAPTERS</span>
             <span><b>4</b> PARTS</span>
             <span><b>∞</b> WORKFLOWS</span>
@@ -93,7 +45,7 @@ onMounted(async () => {
         </div>
       </div>
 
-      <div class="wb-value-strip" aria-label="蓝皮书价值">
+      <div class="wb-value-strip" aria-label="教学价值">
         <div class="wb-value-strip__item">
           <PixelIcon name="check-box" />
           <span><b>真实任务</b><small>REAL TASKS</small></span>
@@ -111,40 +63,6 @@ onMounted(async () => {
           <span><b>系统沉淀</b><small>WORK SYSTEM</small></span>
         </div>
       </div>
-    </section>
-
-    <section
-      class="wb-traffic"
-      :class="`wb-traffic--${trafficState}`"
-      aria-label="网站访问数据"
-      aria-live="polite"
-    >
-      <div class="wb-traffic__live">
-        <span class="wb-traffic__dot" aria-hidden="true"></span>
-        <b>{{ trafficState === "error" ? "OFFLINE" : "LIVE" }}</b>
-      </div>
-      <dl class="wb-traffic__metrics">
-        <div title="Cloudflare Web Analytics Visits，不等同于严格去重用户数">
-          <dt>今日访问</dt>
-          <dd>{{ formatMetric(traffic?.todayVisits) }}</dd>
-          <small>VISITS</small>
-        </div>
-        <div>
-          <dt>今日浏览</dt>
-          <dd>{{ formatMetric(traffic?.todayPageViews) }}</dd>
-          <small>PV</small>
-        </div>
-        <div :title="totalMetricTitle()">
-          <dt>累计访问</dt>
-          <dd>{{ formatTotalMetric(traffic?.totalVisits) }}</dd>
-          <small>VISITS</small>
-        </div>
-        <div :title="totalMetricTitle()">
-          <dt>累计浏览</dt>
-          <dd>{{ formatTotalMetric(traffic?.totalPageViews) }}</dd>
-          <small>PV</small>
-        </div>
-      </dl>
     </section>
 
     <section class="wb-section wb-reading" aria-labelledby="wb-reading-title">
@@ -238,7 +156,7 @@ onMounted(async () => {
       <div class="wb-system__intro">
         <p class="wb-pixel-label">FROM TASK TO TEAM</p>
         <h2 id="wb-system-title">一次成功，不该只发生一次。</h2>
-        <p>蓝皮书真正关心的不是“AI 会什么”，而是如何把一个结果沉淀成稳定、可协作、可复用的工作系统。</p>
+        <p>本教程真正关心的不是“AI 会什么”，而是如何把一个结果沉淀成稳定、可协作、可复用的工作系统。</p>
       </div>
       <ol class="wb-system__steps">
         <li><b>01</b><strong>TASK</strong><span>完成一个真实任务</span></li>
@@ -251,11 +169,10 @@ onMounted(async () => {
     <section class="wb-community" aria-labelledby="wb-community-title">
       <div>
         <p class="wb-pixel-label">BUILD IN PUBLIC · LEARN IN PUBLIC</p>
-        <h2 id="wb-community-title">这本蓝皮书，也可以由你继续写下去。</h2>
+        <h2 id="wb-community-title">这套教程，也可以由你继续写下去。</h2>
       </div>
       <div class="wb-community__actions">
         <a class="wb-button wb-button--acid" href="/community/contributing">参与共创</a>
-        <a class="wb-button wb-button--dark-outline" href="https://github.com/AlephAITech/WorkBuddyGuide">前往 GitHub</a>
       </div>
       <PixelIcon name="book" class="wb-community__icon" />
     </section>

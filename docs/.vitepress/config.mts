@@ -8,9 +8,9 @@ const siteUrl = process.env.VITEPRESS_SITE_URL || "https://workbuddy.homes";
 
 export default defineConfig({
     lang: "zh-CN",
-    title: "WorkBuddy 实战蓝皮书",
-    titleTemplate: ":title · WorkBuddy 实战蓝皮书",
-    description: "从安装使用到 AI 工作系统：28 章 WorkBuddy 实战指南与团队落地方法。",
+    title: "WorkBuddy 全链路教学",
+    titleTemplate: ":title · WorkBuddy 全链路教学",
+    description: "纳嘉科技 · 智研工坊：WorkBuddy 全链路教学，从安装上手到 AI 工作系统。",
     cleanUrls: true,
     lastUpdated: true,
     srcExclude: ["**/source.md", "plans/**"],
@@ -31,7 +31,7 @@ export default defineConfig({
     head: [
       ["link", { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" }],
       ["meta", { name: "theme-color", content: "#d8f238" }],
-      ["meta", { name: "author", content: "WorkBuddy Guide Contributors" }],
+      ["meta", { name: "author", content: "纳嘉科技 · 智研工坊" }],
       [
         "meta",
         {
@@ -59,7 +59,7 @@ export default defineConfig({
       },
     },
     themeConfig: {
-      siteTitle: "WorkBuddy Guide",
+      siteTitle: "智研工坊",
       nav: [
         { text: "首页", link: "/" },
         { text: "开始阅读", link: "/bluebook/" },
@@ -72,9 +72,6 @@ export default defineConfig({
         },
       ],
       sidebar: siteSidebar,
-      socialLinks: [
-        { icon: "github", link: "https://github.com/AlephAITech/WorkBuddyGuide" },
-      ],
       search: {
         provider: "local",
       },
@@ -93,14 +90,10 @@ export default defineConfig({
           timeStyle: "short",
         },
       },
-      editLink: {
-        pattern: "https://github.com/AlephAITech/WorkBuddyGuide/edit/main/docs/:path",
-        text: "在 GitHub 上改进此页",
-      },
       footer: {
         message:
           '以真实任务为主线的 WorkBuddy 社区实战读本 · Pixel icons by <a href="https://pixeliconlibrary.com/" target="_blank" rel="noreferrer">HackerNoon</a>',
-        copyright: "Copyright © 2026 WorkBuddy Guide Contributors",
+        copyright: "Copyright © 2026 纳嘉科技 · 智研工坊",
       },
     },
   });
