@@ -8,6 +8,7 @@ __pycache__/
 .env*
 
 docs/.vitepress/cache/
+docs/.vitepress/.temp/
 docs/.vitepress/dist/
 
 # Keep implementation plans local; publish only product code and content.
