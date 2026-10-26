@@ -15,7 +15,7 @@ export default defineConfig({
     // lastUpdated 需要调用 git log；本机未安装 git 时会导致构建中断（spawn git ENOENT）。
     // 安装 git 后可改回 true，页面底部即恢复"最后更新"时间戳。
     lastUpdated: false,
-    srcExclude: ["**/source.md", "plans/**"],
+    srcExclude: ["**/source.md", "plans/**", "community/**", "cases/**", "help/**"],
     sitemap: {
       hostname: siteUrl,
     },
