@@ -37,8 +37,8 @@
   <text class="t ds" x="52" y="226">新建任务后先选一个独立的练习目录，不要指向任何重要资料</text>
 
   <rect x="52" y="236" width="416" height="40" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
-  <text class="t ds" x="64" y="253">读取这个目录下的会议记录，总结成三句话：讨论了什么、</text>
-  <text class="t ds" x="64" y="270">结论是什么、下一步谁做什么。</text>
+  <text class="t ds" x="64" y="253">帮我查清楚下周去杭州出差的天气、交通和周边餐馆，</text>
+  <text class="t ds" x="64" y="270">整理成一个手机打开就能看的 HTML 页面。</text>
 
   <!-- 第 3 步 -->
   <rect x="32" y="298" width="456" height="86" rx="10" fill="#ffffff" stroke="#8B5CF6" stroke-width="1.5"/>
