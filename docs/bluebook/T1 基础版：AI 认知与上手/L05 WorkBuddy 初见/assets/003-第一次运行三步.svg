@@ -37,8 +37,8 @@
   <text class="t ds" x="52" y="226">新建任务后先选一个独立的练习目录，不要指向任何重要资料</text>
 
   <rect x="52" y="236" width="416" height="40" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
-  <text class="t ds" x="64" y="253">帮我查清楚周末从鄂托克前旗去康巴什的路线、天气、</text>
-  <text class="t ds" x="64" y="270">住宿和吃饭，整理成一个手机能看的路书页面。</text>
+  <text class="t ds" x="64" y="253">帮我做一份内蒙古七天行程，能按目的地和预算档位切换，</text>
+  <text class="t ds" x="64" y="270">最后出一个手机上能用的 HTML 页面。</text>
 
   <!-- 第 3 步 -->
   <rect x="32" y="298" width="456" height="86" rx="10" fill="#ffffff" stroke="#8B5CF6" stroke-width="1.5"/>
