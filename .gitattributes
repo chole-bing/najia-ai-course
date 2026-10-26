@@ -1,0 +1,20 @@
+# 二进制文件：不让 git 当文本处理（避免仓库膨胀和乱码 diff）
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.mp4  binary
+*.mov  binary
+*.pdf  binary
+*.zip  binary
+*.pptx binary
+*.docx binary
+*.xlsx binary
+*.woff binary
+*.woff2 binary
+
+# 启动器必须 CRLF，否则 cmd 解析异常
+*.cmd text eol=crlf
+*.bat text eol=crlf
