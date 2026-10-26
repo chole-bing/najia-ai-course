@@ -134,9 +134,6 @@ function breadcrumbName(segment: string): string {
 
   const labels: Record<string, string> = {
     bluebook: "WorkBuddy 全链路教学",
-    cases: "社区案例集",
-    community: "社区共创",
-    help: "帮你解决",
     "reading-guide": "WorkBuddy 学习指南",
   };
 

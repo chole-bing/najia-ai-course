@@ -59,4 +59,4 @@ breadcrumbTitle: 阅读指南
 
 ## 发现内容可以改进
 
-欢迎阅读[参与共创](/community/contributing)，通过 Issue 提出问题，或直接提交 Pull Request 修改对应 Markdown 页面。
+发现页面内容过时、有错漏，或想补充更好的做法？直接联系站点维护者反馈即可，我们会在下一版修订中更新。

@@ -105,8 +105,6 @@ breadcrumbTitle: WorkBuddy 全链路教学
 | 内容生产、自媒体、GEO | [第 20 章][c20]、[第 21 章][c21]、[第 22 章][c22] |
 | Skill、多 Agent、可靠自动化 | [第 23 章][c23]、[第 25 章][c25]、[第 26 章][c26] |
 
-更多真实案例见[案例集](/cases/)。
-
 [t1]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/
 [l1]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L01%20AI%20%E8%AE%A4%E7%9F%A5%E5%9C%B0%E5%9B%BE/
 [l2]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L02%20%E4%BC%9A%E9%80%89%20AI/

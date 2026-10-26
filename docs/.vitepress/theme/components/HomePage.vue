@@ -55,10 +55,6 @@ import PixelIconSprite from "./PixelIconSprite.vue";
           <span><b>可复现</b><small>REPRODUCIBLE</small></span>
         </div>
         <div class="wb-value-strip__item">
-          <PixelIcon name="handshake" />
-          <span><b>社区共创</b><small>OPEN SOURCE</small></span>
-        </div>
-        <div class="wb-value-strip__item">
           <PixelIcon name="grid" />
           <span><b>系统沉淀</b><small>WORK SYSTEM</small></span>
         </div>
@@ -166,15 +162,5 @@ import PixelIconSprite from "./PixelIconSprite.vue";
       </ol>
     </section>
 
-    <section class="wb-community" aria-labelledby="wb-community-title">
-      <div>
-        <p class="wb-pixel-label">BUILD IN PUBLIC · LEARN IN PUBLIC</p>
-        <h2 id="wb-community-title">这套教程，也可以由你继续写下去。</h2>
-      </div>
-      <div class="wb-community__actions">
-        <a class="wb-button wb-button--acid" href="/community/contributing">参与共创</a>
-      </div>
-      <PixelIcon name="book" class="wb-community__icon" />
-    </section>
   </main>
 </template>

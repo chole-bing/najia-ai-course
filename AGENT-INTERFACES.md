@@ -77,13 +77,13 @@ npm run docs:preview   # 预览已构建产物
 | # | 文件 | 作用 | 关键字段 | 改动影响 | 验证方式 |
 | --- | --- | --- | --- | --- | --- |
 | **I1** | `docs/.vitepress/config.mts` | 站点总配置 | `title` `description` `nav` `footer` `head` | 全站标题、导航、页脚、SEO | 构建后看任意页 `<title>` |
-| **I2** | `docs/.vitepress/sidebar.ts` | 导航生成 | `part1`–`part4` 常量、`child()` 调用 | **教程侧边栏**（案例集自动生成） | 侧边栏条目与顺序 |
+| **I2** | `docs/.vitepress/sidebar.ts` | 导航生成 | `part1`–`part4` 常量、`child()` 调用 | **教程侧边栏** | 侧边栏条目与顺序 |
 | **I3** | `docs/.vitepress/seo.ts` | SEO / JSON-LD | `SITE_NAME` `ORGANIZATION_NAME` `extractDescription` | 全站 meta、结构化数据 | 查看页源码 `application/ld+json` |
 | **I4** | `docs/.vitepress/theme/style.css` | 全站样式 | `:root` 与 `.dark` 内的 `--wb-*` 令牌 | 全站配色 | 明暗模式各看一遍 |
 | **I5** | `docs/.vitepress/theme/components/HomePage.vue` | 首页全部内容 | 模板中各 `<section>` 文案、`traffic` 相关代码 | **仅首页** | 打开首页 |
 | **I6** | `docs/.vitepress/theme/index.ts` | 主题装配 | 组件注册、`layout-bottom` 插槽 | 全站组件可用性 | 页面是否有报错 |
 | **I7** | `docs/bluebook/**/index.md` | 教程正文 | Markdown + front-matter | 对应章节页 | 该页正常渲染 |
-| **I8** | `docs/cases/submissions/<slug>/index.md` | 社区案例正文 | front-matter 的 `title` `date` 必需 | **侧边栏自动出现** | 案例列表排序 |
+| **I8** | ~~`docs/cases/submissions/<slug>/index.md`~~ | ~~社区案例正文~~ | **已随社区共创板块移除（2026-10-26）** | — | — |
 | **I9** | `docs/public/**` | 稳定路径静态资源 | 文件本身 | 二维码 / OG 图 / favicon | 图片可访问 |
 | **I10** | `docs/.vitepress/config.mts` → `srcExclude` | 构建排除规则 | 默认排除 `source.md`、`plans/**` | 哪些文件不进站点 | 构建产物中是否存在 |
 | **I11** | `启动-交付预览.cmd` | 一键本地预览 | `PORT` 变量（默认 4173） | 启动行为 | 双击能打开浏览器 |
@@ -100,8 +100,7 @@ child(part1, "第 8 章 WorkBuddy 接入小程序与 IM 助理")
 ```
 
 ```ts
-// 案例集：自动扫描，无需登记
-readdirSync("../cases/submissions/") → 读 index.md 的 title/date → 按 date 升序
+// 案例集侧边栏：已随社区共创板块移除（2026-10-26），无自动扫描逻辑
 ```
 
 > **C3 已由此缓解**：不再需要手工维护"目录名 → 显示章号"的覆盖表，章号漂移随 H1 自动纠正。
@@ -290,8 +289,8 @@ npm run docs:preview   # 3. 本地打开抽查
 | ⚠️ **预览服务占锁** | 构建前须关闭 `启动-交付预览.cmd` 的预览窗口（C11），否则 dist 被锁、构建失败 |
 | ⚠️ **章节注入进度** | 读本 28 章中已注入 **28/28**（含课外阅读与附录共 31 个条目），**已全部完成** |
 | ⚠️ **T1 章节配图** | 27 张待补（各章已用 `::: warning 待补配图` 标注位置），清单见 `docs/plans/教学内容缺口清单.md` |
-| `docs/community/` | ℹ️ 社区共创内容，本次**保留** |
-| `docs/cases/` | ℹ️ 8 个社区案例，本次**保留** |
+| `docs/community/` | ✅ **已移除（2026-10-26）**：社区共创板块整体下线，原件备份于 `.workbuddy/_backup/20261026-共创移除/` |
+| `docs/cases/` + `docs/help/` + `public/cases` `public/help` `public/community` | ✅ **已移除（2026-10-26）**：同步清理 nav/侧边栏/首页/SEO/`_headers`/README/阅读指南中的全部引用；注意读本正文「第 24 章 实操案例集」是原书章节，**保留未动** |
 | `DEPLOYMENT.md` | ⚠️ 仍引用上游仓库名，部署前需替换为自有仓库 |
 | `docs/plans/` | ⚠️ 设计稿，被 `srcExclude` 排除且未纳入 git，不在站点中 |
 | `style.css` 中 `.wb-traffic*` | ℹ️ 统计模块删除后遗留的死 CSS，无害，可择机清理 |
