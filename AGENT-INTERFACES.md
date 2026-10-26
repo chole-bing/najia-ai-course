@@ -279,7 +279,7 @@ npm run docs:preview   # 3. 本地打开抽查
 | 品牌改名 | ✅ 已完成（配置层 + 内容层全覆盖） |
 | 上游仓库链接 | ✅ 已清理（`editLink`、`socialLinks`、首页 GitHub 按钮） |
 | git 版本控制 | ✅ 已建立 |
-| 一键启动 | ✅ `启动-实时预览.cmd`（5173，读源码、热刷新，日常改稿用这个）／`启动-交付预览.cmd`（4173，先构建再预览，录制与交付前用）。**文件内容为 GBK / CP936 + CRLF、无 BOM，且不加 `chcp`；改动后必须保持 GBK —— 存成 UTF-8 会乱码，加 `chcp 65001` 会让 cmd 读取错位、把半行当命令执行。** 文件名可用中文（已实测 `%0`、`%~dp0` 与双击均正常） |
+| 一键启动 | ✅ `启动-改稿.cmd`（一次起两样：修改器 8900 + 实时预览 5173，日常用这个）／`启动-交付预览.cmd`（4173，先构建再预览，录制与交付前用）。**文件内容为 GBK / CP936 + CRLF、无 BOM，且不加 `chcp`；改动后必须保持 GBK —— 存成 UTF-8 会乱码，加 `chcp 65001` 会让 cmd 读取错位、把半行当命令执行。** 文件名可用中文（已实测 `%0`、`%~dp0` 与双击均正常） |
 | 接口清单 | ✅ 本文件 |
 | Cloudflare 统计模块 | ✅ 已删除（`functions/` `workers/` `migrations/` `wrangler.collector.jsonc` `scripts/local-traffic-seed.sql` + 首页访问数据条 + `package.json` 的 `traffic:*` 脚本 + `wrangler.jsonc` 的 D1 绑定） |
 | 英文版文档 | ✅ 已删除（`README_en.md` `CONTRIBUTING_en.md`，并同步清理 `README.md` 中的引用与目录树） |
