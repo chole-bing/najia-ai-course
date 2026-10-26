@@ -1,5 +1,5 @@
 {
-  "name": "najia-workbuddy-guide",
+  "name": "najia-ai-course",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -16,7 +16,7 @@
     "preview": "vitepress preview docs --host 127.0.0.1",
     "docs:preview": "vitepress preview docs --host 127.0.0.1",
     "pages:dev": "wrangler pages dev docs/.vitepress/dist --port 8788",
-    "pages:deploy": "wrangler pages deploy docs/.vitepress/dist --project-name najia-workbuddy-guide"
+    "pages:deploy": "wrangler pages deploy docs/.vitepress/dist --project-name najia-ai-course"
   },
   "devDependencies": {
     "@fontsource/silkscreen": "^5.2.8",

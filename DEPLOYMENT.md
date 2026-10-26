@@ -4,13 +4,13 @@
 
 ## Cloudflare Pages 设置
 
-在 Cloudflare 控制台选择 **Workers & Pages → Create application → Pages → Import an existing Git repository**，授权并选择 `AlephAITech/WorkBuddyGuide`。
+在 Cloudflare 控制台选择 **Workers & Pages → Create application → Pages → Import an existing Git repository**，授权并选择 `chole-bing/najia-ai-course`。
 
 使用以下配置：
 
 | 配置项 | 值 |
 | --- | --- |
-| Project name | `najia-workbuddy-guide` |
+| Project name | `najia-ai-course` |
 | Production branch | `main` |
 | Framework preset | `VitePress`（也可选择 None） |
 | Build command | `npm run docs:build` |
@@ -21,7 +21,7 @@
 在 Cloudflare Pages 的生产环境变量中设置：
 
 ```text
-VITEPRESS_SITE_URL=https://workbuddy.homes
+VITEPRESS_SITE_URL=https://najia-ai-course.pages.dev
 ```
 
 访问量接口还需要以下服务端变量或 Secret。它们只存在于 Cloudflare，不能使用
@@ -81,8 +81,11 @@ Cloudflare Token。
 
 ## 自定义域名
 
-正式自定义域名为 `https://workbuddy.homes`。如未来更换域名，需要同步更新
-`VITEPRESS_SITE_URL`、`docs/public/robots.txt`、README 在线阅读链接和各搜索引擎站点属性。
+当前正式地址为 Pages 免费域名 `https://najia-ai-course.pages.dev`（项目名、仓库名、域名三者一致）。
+
+绑定自定义域名时，只需在 Cloudflare Pages 里设置 `VITEPRESS_SITE_URL`：canonical、`og:url`、
+sitemap 与 `robots.txt` 都从这一处派生（`robots.txt` 已改为构建生成，不再手工维护）。
+另外记得同步更新 README 的在线阅读链接和各搜索引擎站点属性。
 
 `docs/public/_headers` 会为带内容指纹的 `/assets/*` 设置一年不可变缓存，
 并为社区图片、分享图和 favicon 设置一个月浏览器缓存。

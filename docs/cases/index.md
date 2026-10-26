@@ -33,9 +33,8 @@ pageClass: community-cases-page
 <section class="case-co-create" aria-labelledby="case-co-create-title">
   <div class="case-co-create__copy">
     <p class="case-co-create__label">CONTRIBUTOR COMMUNITY</p>
-    <h2 id="case-co-create-title">提交 PR 后，加入 WorkBuddy 共创群</h2>
-    <p>如果你正在准备或已经提交 Case PR，欢迎添加微信。我们会邀请你进入 WorkBuddy 共创群，一起讨论案例结构、复现过程、审核建议和本教程后续选题。</p>
-    <strong>添加微信时，请备注：workbuddy共创</strong>
+    <h2 id="case-co-create-title">提交 PR 后，参与案例共创</h2>
+    <p>如果你正在准备或已经提交 Case PR，欢迎到仓库 Issue 里认领选题、讨论案例结构、复现过程与审核建议。</p>
     <ul>
       <li>交流 Case 选题，避免重复提交。</li>
       <li>讨论 Skill、操作步骤和结果证明。</li>
@@ -43,10 +42,6 @@ pageClass: community-cases-page
       <li>参与经典 Case 进入本教程正文的共创。</li>
     </ul>
   </div>
-  <a class="case-co-create__qr" href="/cases/workbuddy-co-create-wechat.png" target="_blank" rel="noreferrer" aria-label="查看 WorkBuddy 共创联系人微信二维码大图">
-    <img src="/cases/workbuddy-co-create-wechat.png" alt="刘聪NLP 微信二维码，添加时备注 workbuddy共创" loading="lazy">
-    <span>扫码添加微信 · 备注“workbuddy共创”</span>
-  </a>
 </section>
 
 <div class="case-editor-note">

@@ -4,7 +4,24 @@ import { siteSidebar } from "./sidebar";
 import { configureMermaidMarkdown } from "./mermaid-markdown";
 import { createPageDescription, createSeoHead } from "./seo";
 
-const siteUrl = process.env.VITEPRESS_SITE_URL || "https://workbuddy.homes";
+// 站点唯一域名来源：canonical / og:url / sitemap / robots.txt 全部由它派生。
+// 换域名只改这里（或部署时设置 VITEPRESS_SITE_URL 环境变量）。
+const siteUrl = process.env.VITEPRESS_SITE_URL || "https://najia-ai-course.pages.dev";
+
+/** 构建时按 siteUrl 生成 robots.txt，避免域名在多处硬编码走偏。 */
+function robotsFromSiteUrl(origin: string) {
+  return {
+    name: "gen-robots-txt",
+    apply: "build" as const,
+    generateBundle(this: any) {
+      this.emitFile({
+        type: "asset" as const,
+        fileName: "robots.txt",
+        source: `User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`,
+      });
+    },
+  };
+}
 
 export default defineConfig({
     lang: "zh-CN",
@@ -92,5 +109,8 @@ export default defineConfig({
           '以真实任务为主线的 WorkBuddy 社区实战读本 · Pixel icons by <a href="https://pixeliconlibrary.com/" target="_blank" rel="noreferrer">HackerNoon</a>',
         copyright: "Copyright © 2026 纳嘉科技 · 智研工坊",
       },
+    },
+    vite: {
+      plugins: [robotsFromSiteUrl(siteUrl)],
     },
   });

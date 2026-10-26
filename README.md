@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://workbuddy.homes/">
+  <a href="https://najia-ai-course.pages.dev/">
     <img src="./assets/workbuddy-guide-banner.png" alt="WorkBuddy 全链路教学：首页预览" width="100%">
   </a>
 </p>
@@ -9,8 +9,8 @@
 <p align="center"><strong>从第一项任务，到一支 AI 团队</strong></p>
 
 <p align="center">
-  <a href="https://workbuddy.homes/">在线阅读</a> ·
-  <a href="https://workbuddy.homes/course/">四档课程体系</a> ·
+  <a href="https://najia-ai-course.pages.dev/">在线阅读</a> ·
+  <a href="https://najia-ai-course.pages.dev/course/">四档课程体系</a> ·
   <a href="./docs/reading-guide.md">阅读指南</a> ·
 </p>
 
@@ -20,7 +20,7 @@
 
 ## 在线阅读
 
-推荐访问 **[workbuddy.homes](https://workbuddy.homes/)** 阅读。网站提供完整侧边栏、全文搜索、章节目录、深色模式、流程图和移动端适配。
+推荐访问 **[najia-ai-course.pages.dev](https://najia-ai-course.pages.dev/)** 阅读。网站提供完整侧边栏、全文搜索、章节目录、深色模式、流程图和移动端适配。
 
 GitHub 适合了解项目和参与贡献；真正阅读本教程时，网站体验更完整。
 
@@ -63,7 +63,7 @@ npm run docs:preview
 ## 目录结构
 
 ```text
-WorkBuddyGuide
+najia-ai-course
 ├─ .github/
 ├─ docs/
 │  ├─ .vitepress/                  # 网站配置、主题、导航与 SEO
