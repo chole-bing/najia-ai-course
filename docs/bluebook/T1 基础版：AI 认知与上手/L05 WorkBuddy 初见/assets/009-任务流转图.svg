@@ -1,7 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="一件任务的流转：说清目标 → 读取授权资料 → 拆解任务与选工具 → 执行并生成产物 → 人工验收，不通过则返工">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="一件任务的流转：说清目标 → 读取授权资料 → 拆解任务与选工具 → 执行并生成产物 → 人工验收，不通过则返工重做">
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#2f7d4f"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0622a"/>
     </marker>
   </defs>
 
@@ -24,15 +27,20 @@
     <text x="815" y="118" text-anchor="middle">人工验收</text>
   </g>
 
-  <g stroke="#2f7d4f" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
-    <line x1="172" y1="112" x2="196" y2="112"/>
-    <line x1="352" y1="112" x2="376" y2="112"/>
-    <line x1="532" y1="112" x2="556" y2="112"/>
-    <line x1="712" y1="112" x2="736" y2="112"/>
+  <!-- 正向箭头：起点贴左框右边沿 2px，终点落在右框左边沿 3px 处，箭头尖端正好抵住框线 -->
+  <g stroke="#2f7d4f" stroke-width="2.5" fill="none" marker-end="url(#arrowGreen)">
+    <line x1="172" y1="112" x2="197" y2="112"/>
+    <line x1="352" y1="112" x2="377" y2="112"/>
+    <line x1="532" y1="112" x2="557" y2="112"/>
+    <line x1="712" y1="112" x2="737" y2="112"/>
   </g>
 
-  <path d="M815,150 C815,235 455,235 455,150" stroke="#c0622a" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
-  <text x="635" y="228" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#c0622a">不通过 · 返工</text>
+  <!-- 返工回路：正交折线，走框下方 60px 的空档，箭头从下往上顶回「拆解任务」框，
+       文字放在折线上方，不再压线 -->
+  <path d="M815,148 V196 Q815,204 807,204 H463 Q455,204 455,196 V148"
+        stroke="#c0622a" stroke-width="2.5" fill="none" stroke-dasharray="7 5"
+        marker-end="url(#arrowOrange)"/>
+  <text x="635" y="188" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#c0622a">不通过 · 退回重做</text>
 
-  <text x="460" y="266" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#5a6b5f">任意一步验收不通过，就退回去重做，而不是硬着头皮往下走</text>
+  <text x="460" y="248" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#5a6b5f">任意一步验收不通过，就退回去重做，而不是硬着头皮往下走</text>
 </svg>
