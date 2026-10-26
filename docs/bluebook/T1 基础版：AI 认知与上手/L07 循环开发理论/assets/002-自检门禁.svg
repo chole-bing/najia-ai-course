@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-label="自检门禁五项清单：角色、任务、要求、变量位、试跑">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .box { font-size: 15px; font-weight: 700; fill: #0f766e; }
+    .ok  { font-size: 12.5px; font-weight: 700; fill: #0f766e; }
+    .no  { font-size: 12.5px; font-weight: 700; fill: #b91c1c; }
+  </style>
+
+  <rect width="960" height="380" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">自检门禁：清单不过关，就不放行</text>
+  <text class="t nt" x="40" y="68">门禁，像小区门禁 —— 检查不过就不放行。给初稿设一道“清单不过关就不许用”的关卡</text>
+
+  <g>
+    <rect x="40" y="92" width="880" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text class="t box" x="64" y="120">☐</text>
+    <text class="t st" x="96" y="120">角色</text>
+    <text class="t ds" x="170" y="120">清不清楚 —— 有没有告诉它“你是谁”</text>
+
+    <rect x="40" y="146" width="880" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text class="t box" x="64" y="174">☐</text>
+    <text class="t st" x="96" y="174">任务</text>
+    <text class="t ds" x="170" y="174">是否一句话说清 —— 要它做什么</text>
+
+    <rect x="40" y="200" width="880" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text class="t box" x="64" y="228">☐</text>
+    <text class="t st" x="96" y="228">要求</text>
+    <text class="t ds" x="170" y="228">是否列了 3 条以上 —— 做成什么样（这条最常被漏）</text>
+
+    <rect x="40" y="254" width="880" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text class="t box" x="64" y="282">☐</text>
+    <text class="t st" x="96" y="282">变量位</text>
+    <text class="t ds" x="170" y="282">是否用【】标清 —— 以后只改这几个空</text>
+
+    <rect x="40" y="308" width="880" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text class="t box" x="64" y="336">☐</text>
+    <text class="t st" x="96" y="336">试跑</text>
+    <text class="t ds" x="170" y="336">拿真实素材跑一遍，输出能不能直接用</text>
+  </g>
+
+  <!-- 用法 -->
+  <text class="t ds" x="40" y="372" font-size="13"><tspan class="ok">过一项勾一项</tspan>　·　<tspan class="no">不过的那项才动手改</tspan>　·　自检不是重写一遍</text>
+</svg>

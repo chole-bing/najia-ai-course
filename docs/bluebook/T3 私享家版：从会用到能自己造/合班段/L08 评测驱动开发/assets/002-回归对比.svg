@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-label="回归对比：同一个改动只测新题与跑全套回归，得出升级成功与通过率下降两种相反结论">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .n  { font-size: 11.5px; fill: #475569; }
+    .bad { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+    .ok  { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="330" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">同一个改动，两种做法，两个相反结论</text>
+  <text class="t nt" x="30" y="52">改动内容一样：给周报 Agent 加一段提示，要求输出末尾一定带「风险」</text>
+
+  <rect x="30" y="70" width="216" height="196" rx="10" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text class="t g" x="46" y="92">只测新题</text>
+  <text class="t n" x="46" y="114">第一题（风险题）→ 通过</text>
+  <text class="t n" x="46" y="132">旧题一、题二、题四、题五 → 没跑</text>
+  <text class="t ok" x="46" y="158">看到的结论</text>
+  <text class="t bad" x="46" y="178">「风险有了，升级成功」</text>
+  <text class="t n" x="46" y="202">代价：一次偶然通过被当成了证据，</text>
+  <text class="t n" x="46" y="220">第二天同事用就翻车</text>
+  <text class="t n" x="46" y="244">问题：把感觉当成了数据</text>
+
+  <rect x="274" y="70" width="216" height="196" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t g" x="290" y="92">改完跑全套回归</text>
+  <text class="t n" x="290" y="114">第一题（风险题）→ 通过</text>
+  <text class="t bad" x="290" y="132">第三题（进度+计划）→ 挂了</text>
+  <text class="t bad" x="290" y="150">第五题（只有半句）→ 挂了</text>
+  <text class="t ok" x="290" y="176">看到的结论</text>
+  <text class="t bad" x="290" y="196">通过率从 80% 掉到 60%，不能上线</text>
+  <text class="t n" x="290" y="220">代价：多花几分钟跑一次</text>
+  <text class="t n" x="290" y="244">收益：看清真相，存量没被弄坏</text>
+
+  <rect x="30" y="276" width="460" height="40" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t g" x="46" y="292">判断三句话</text>
+  <text class="t n" x="46" y="310">新题过旧题也过 = 进步　·　新题过旧题挂 = 回归破坏　·　新题旧题都挂 = 全面退化　→　先保住存量，再谈增量</text>
+</svg>

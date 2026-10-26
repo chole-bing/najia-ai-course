@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" width="520" height="290" role="img" aria-label="系统提示词的三个地位：岗位说明书、记忆基线、验收框架，以及工具五问">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="290" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">系统提示词：你能编辑的最强开关</text>
+  <text class="t nt" x="30" y="55">它属于记忆格第一层，改它等于改记忆基线 —— 行为跟着变</text>
+
+  <rect x="30" y="72" width="146" height="76" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t g" x="46" y="96">岗位说明书</text>
+  <text class="t ds" x="46" y="118">它是谁</text>
+  <text class="t ds" x="46" y="136">边界在哪</text>
+
+  <rect x="187" y="72" width="146" height="76" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t g" x="203" y="96">记忆基线</text>
+  <text class="t ds" x="203" y="118">写死的长期记忆</text>
+  <text class="t ds" x="203" y="136">决定默认怎么想</text>
+
+  <rect x="344" y="72" width="146" height="76" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text class="t g" x="360" y="96">验收框架</text>
+  <text class="t ds" x="360" y="118">怎样算做好</text>
+  <text class="t ds" x="360" y="136">接上一节的门禁</text>
+
+  <text class="t ds" x="30" y="170" font-weight="700" fill="#0F172A">调优顺序</text>
+  <rect x="30" y="180" width="460" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t ds" x="46" y="202">先改提示词 → 再改工具 → 最后才考虑换模型。　<tspan class="ok">大多数问题在前一步就能解决</tspan></text>
+
+  <text class="t ds" x="30" y="238" font-weight="700" fill="#0F172A">顺带把工具五问也放在这儿</text>
+  <text class="t ds" x="30" y="258">① 用谁的身份　② 能读什么　③ 能修改什么　④ 数据发到哪里　⑤ 失败后如何停止和回退</text>
+  <text class="t ds" x="30" y="278" fill="#B91C1C">第五问最容易被跳过，也最关键 —— 说不出怎么回退的工具，不该在生产里用</text>
+</svg>

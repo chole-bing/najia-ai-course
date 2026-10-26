@@ -8,7 +8,7 @@ describe("HomePage", () => {
     const wrapper = mount(HomePage);
 
     expect(wrapper.get("#wb-hero-title").text()).toBe("WorkBuddy 全链路教学");
-    expect(wrapper.text()).toContain("四段路径，按你的目标进入");
+    expect(wrapper.text()).toContain("四档递进，按你的起点进入");
     expect(wrapper.text()).toContain("你现在想让 AI 帮你做什么？");
     expect(wrapper.text()).toContain("一次成功，不该只发生一次。");
     expect(wrapper.find(".wb-traffic").exists()).toBe(false);

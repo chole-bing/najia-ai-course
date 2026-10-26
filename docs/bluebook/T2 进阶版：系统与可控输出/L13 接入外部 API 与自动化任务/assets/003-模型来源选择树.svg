@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="模型来源怎么选：按数据能不能出公司这条判据，分成云端服务与本地部署两条路">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .q   { font-size: 14.5px; font-weight: 700; fill: #ffffff; }
+    .st  { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .sm  { font-size: 12px; fill: #64748b; }
+    .lb  { font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <rect width="960" height="360" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">模型从哪来：先问一句数据能不能出门</text>
+  <text class="t nt" x="40" y="68">选型先看这一条，比看谁更强有用</text>
+
+  <!-- 判据 -->
+  <rect x="270" y="90" width="420" height="48" rx="24" fill="#2563eb"/>
+  <text class="t q" x="480" y="120" text-anchor="middle">这份数据能不能出我们公司？</text>
+
+  <path d="M 400 138 L 250 138 L 250 176" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <path d="M 560 138 L 710 138 L 710 176" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <text class="t sm" x="300" y="160" text-anchor="middle" fill="#0f766e">能</text>
+  <text class="t sm" x="620" y="160" text-anchor="middle" fill="#b45309">不能</text>
+
+  <!-- 左：云端 -->
+  <rect x="40" y="182" width="420" height="152" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  <rect x="40" y="182" width="420" height="6" rx="3" fill="#0ea5e9"/>
+  <text class="t st" x="60" y="214">走云端服务：拎包入住</text>
+  <text class="t ds" x="60" y="238">添加模型 → 选套餐方案或自定义 API → 填 API Key</text>
+  <text class="t ds" x="60" y="262">拿到手就有最新能力，不用自己维护</text>
+  <text class="t ds" x="60" y="286">适合：客户名单可出门、纯公开资料、常规办公材料</text>
+  <text class="t ds" x="60" y="310">代价：数据要出网，按调用计费</text>
+  <text class="t sm" x="60" y="328">别把它当默认答案 —— 先过上面那句判据</text>
+
+  <!-- 右：本地 -->
+  <rect x="500" y="182" width="420" height="152" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+  <rect x="500" y="182" width="420" height="6" rx="3" fill="#b45309"/>
+  <text class="t st" x="520" y="214">走本地部署：自己装自己修</text>
+  <text class="t ds" x="520" y="238">先在本机启动本地模型服务，默认端口 11434</text>
+  <text class="t ds" x="520" y="262">数据不出本机 · 可离线 · 零 Token 成本</text>
+  <text class="t ds" x="520" y="286">适合：客户名单、财务数据、未公开项目资料</text>
+  <text class="t ds" x="520" y="310">代价：受本机硬件限制，版本和崩溃要自己管</text>
+  <text class="t sm" x="520" y="328">能力比最强那一档有差距，复杂推理会吃力</text>
+
+  <!-- 底部 -->
+  <rect x="40" y="342" width="880" height="0" rx="0" fill="none"/>
+  <text class="t sm" x="40" y="348">租房还是买房：租房拎包入住、物业管维修；买房自己装自己修，但房子是你的</text>
+</svg>

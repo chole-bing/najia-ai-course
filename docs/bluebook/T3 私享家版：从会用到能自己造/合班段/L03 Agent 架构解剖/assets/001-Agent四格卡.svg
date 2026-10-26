@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380" role="img" aria-label="Agent 四格卡：记忆、工具、规划、反思，每格一个凭什么">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 15px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 12.5px; font-weight: 700; }
+    .ds { font-size: 11.5px; fill: #475569; }
+  </style>
+
+  <rect width="520" height="380" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">四格卡：任何 Agent 都能拆成四格</text>
+  <text class="t nt" x="30" y="55">每格一个「凭什么」—— 填卡时拿它问自己：我写的这条属于哪个凭什么</text>
+
+  <rect x="30" y="72" width="222" height="128" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t g" x="46" y="96">记忆格</text>
+  <text class="t q" x="46" y="117" fill="#1D4ED8">它凭什么这么想</text>
+  <text class="t ds" x="46" y="139">· 系统提示词里的角色、规则、边界</text>
+  <text class="t ds" x="46" y="157">· 本次任务的临时资料</text>
+  <text class="t ds" x="46" y="175">· 它知道该去哪查</text>
+  <text class="t ds" x="46" y="193" fill="#1D4ED8">像履历和脑子里的规章</text>
+
+  <rect x="268" y="72" width="222" height="128" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t g" x="284" y="96">工具格</text>
+  <text class="t q" x="284" y="117" fill="#0F766E">它凭什么做得到</text>
+  <text class="t ds" x="284" y="139">· 能读什么</text>
+  <text class="t ds" x="284" y="157">· 能写什么</text>
+  <text class="t ds" x="284" y="175">· 能查什么、能发什么</text>
+  <text class="t ds" x="284" y="193" fill="#0F766E">助理的手脚：打电话、打印、跑腿</text>
+
+  <rect x="30" y="210" width="222" height="128" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text class="t g" x="46" y="234">规划格</text>
+  <text class="t q" x="46" y="255" fill="#7C3AED">它凭什么想到下一步</text>
+  <text class="t ds" x="46" y="277">· 复杂任务要拆成小步</text>
+  <text class="t ds" x="46" y="295">· 决定先做哪步、后做哪步</text>
+  <text class="t ds" x="46" y="313">· 中途看结果还要改路线</text>
+  <text class="t ds" x="46" y="331" fill="#7C3AED">缺这一格：很勤奋，但很乱</text>
+
+  <rect x="268" y="210" width="222" height="128" rx="10" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text class="t g" x="284" y="234">反思格</text>
+  <text class="t q" x="284" y="255" fill="#C2410C">它凭什么知道做得对不对</text>
+  <text class="t ds" x="284" y="277">· 做完要不要检查一遍</text>
+  <text class="t ds" x="284" y="295">· 发现不对要不要改</text>
+  <text class="t ds" x="284" y="313">· 卡住了要不要停下来问</text>
+  <text class="t ds" x="284" y="331" fill="#C2410C">写完纪要自己再读一遍</text>
+
+  <text class="t ds" x="30" y="362" fill="#0F172A">一个只会问答的聊天模型，这四格基本都是空的 —— 它不需要跨任务记忆、不调工具、不规划多步、不反思</text>
+  <text class="t ds" x="30" y="376" fill="#0F172A">四格不是所有 AI 都有的，四格是能自己干活的 Agent 才有的</text>
+</svg>

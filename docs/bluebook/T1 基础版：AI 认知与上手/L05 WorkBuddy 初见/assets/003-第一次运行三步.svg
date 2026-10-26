@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" role="img" aria-label="装好之后的第一次运行：打开看到什么、说出第一句话、看结果">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .no { font-size: 12px; font-weight: 700; fill: #ffffff; }
+    .nm { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .er { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="400" fill="#ffffff"/>
+  <text class="t h1" x="32" y="36">装好之后的第一次运行</text>
+  <text class="t nt" x="32" y="58">三步走完，你就知道它读不读得到你的文件、给的东西合不合你意</text>
+
+  <!-- 第 1 步 -->
+  <rect x="32" y="78" width="456" height="86" rx="10" fill="#ffffff" stroke="#2563EB" stroke-width="1.5"/>
+  <circle cx="54" cy="100" r="12" fill="#2563EB"/>
+  <text class="t no" x="50" y="105">1</text>
+  <text class="t nm" x="76" y="105">双击图标，界面打开</text>
+
+  <text class="t ds" x="52" y="128">眼前是三个区域——左边管任务，中间管你怎么说，右边管结果</text>
+  <rect x="52" y="138" width="112" height="18" rx="4" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text class="t ds" x="60" y="151">侧边栏 管任务</text>
+  <rect x="172" y="138" width="112" height="18" rx="4" fill="#F0F9FF" stroke="#BAE6FD"/>
+  <text class="t ds" x="180" y="151">对话区 管下达</text>
+  <rect x="292" y="138" width="112" height="18" rx="4" fill="#F5F3FF" stroke="#DDD6FE"/>
+  <text class="t ds" x="300" y="151">结果区 管产出</text>
+
+  <!-- 第 2 步 -->
+  <rect x="32" y="176" width="456" height="110" rx="10" fill="#ffffff" stroke="#0EA5E9" stroke-width="1.5"/>
+  <circle cx="54" cy="198" r="12" fill="#0EA5E9"/>
+  <text class="t no" x="50" y="203">2</text>
+  <text class="t nm" x="76" y="203">说出第一句话</text>
+
+  <text class="t ds" x="52" y="226">新建任务后先选一个独立的练习目录，不要指向任何重要资料</text>
+
+  <rect x="52" y="236" width="416" height="40" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t ds" x="64" y="253">读取这个目录下的会议记录，总结成三句话：讨论了什么、</text>
+  <text class="t ds" x="64" y="270">结论是什么、下一步谁做什么。</text>
+
+  <!-- 第 3 步 -->
+  <rect x="32" y="298" width="456" height="86" rx="10" fill="#ffffff" stroke="#8B5CF6" stroke-width="1.5"/>
+  <circle cx="54" cy="320" r="12" fill="#8B5CF6"/>
+  <text class="t no" x="50" y="325">3</text>
+  <text class="t nm" x="76" y="325">盯着过程，看结果</text>
+
+  <text class="t ds" x="52" y="348">它会把自己怎么想、读了什么、改了什么一步步摊开给你看</text>
+  <text class="t er" x="52" y="370">事前不看，事后就追不回来</text>
+  <text class="t ok" x="292" y="370">最后对着产出逐条核对，再收下</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 396" width="520" height="396" role="img" aria-label="会议工作闭环六步：会前议程、创建会议、会后取录制转写、生成五类纪要、待办预览与写入、回存与通知">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .n   { font-size: 11px; font-weight: 700; fill: #ffffff; }
+    .bt  { font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11px; fill: #475569; }
+    .wn  { font-size: 10.5px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="520" height="396" fill="#ffffff"/>
+  <text class="t h" x="20" y="26">会议工作闭环六步</text>
+  <text class="t sub" x="20" y="46">产出不能停在"存下来"，要跨过"能被用"那道门</text>
+
+  <g>
+    <rect x="20" y="62" width="480" height="42" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="20" y="62" width="32" height="42" rx="7" fill="#64748b"/>
+    <text class="t n" x="36" y="88" text-anchor="middle">1</text>
+    <text class="t bt" x="64" y="79">会前定义要做出什么决定</text>
+    <text class="t ds" x="64" y="96">会议类型 + 要回答的问题 + 期望产物；缺的信息列补充，不自行补造</text>
+  </g>
+
+  <g>
+    <rect x="20" y="110" width="480" height="42" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="20" y="110" width="32" height="42" rx="7" fill="#64748b"/>
+    <text class="t n" x="36" y="136" text-anchor="middle">2</text>
+    <text class="t bt" x="64" y="127">创建会议并同步日历</text>
+    <text class="t ds" x="64" y="144">先给拟创建信息等确认；取消、改周期、扩范围前先展示影响面</text>
+  </g>
+
+  <g>
+    <rect x="20" y="158" width="480" height="42" rx="7" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="20" y="158" width="32" height="42" rx="7" fill="#2563eb"/>
+    <text class="t n" x="36" y="184" text-anchor="middle">3</text>
+    <text class="t bt" x="64" y="175">会后取录制与转写</text>
+    <text class="t ds" x="64" y="192">有录音不等于有信息：无权限就停下要授权，不尝试绕过</text>
+  </g>
+
+  <g>
+    <rect x="20" y="206" width="480" height="42" rx="7" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="20" y="206" width="32" height="42" rx="7" fill="#2563eb"/>
+    <text class="t n" x="36" y="232" text-anchor="middle">4</text>
+    <text class="t bt" x="64" y="223">生成五类纪要</text>
+    <text class="t ds" x="64" y="240">事实 / 决定 / 行动项 / 未决问题 / 讨论建议 —— 后两类不伪装成结论</text>
+  </g>
+
+  <g>
+    <rect x="20" y="254" width="480" height="42" rx="7" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="20" y="254" width="32" height="42" rx="7" fill="#0ea5e9"/>
+    <text class="t n" x="36" y="280" text-anchor="middle">5</text>
+    <text class="t bt" x="64" y="271">待办预览再写入</text>
+    <text class="t ds" x="64" y="288">负责人或日期缺失的进"待补充"不创建；用会议 ID 加序号做幂等键</text>
+  </g>
+
+  <g>
+    <rect x="20" y="302" width="480" height="42" rx="7" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <rect x="20" y="302" width="32" height="42" rx="7" fill="#8b5cf6"/>
+    <text class="t n" x="36" y="328" text-anchor="middle">6</text>
+    <text class="t bt" x="64" y="319">回存、分对象通知、当场校验</text>
+    <text class="t ds" x="64" y="336">同一场会两种通知；只生成草稿不发送；回存完打开文档看一眼</text>
+  </g>
+
+  <rect x="20" y="352" width="480" height="30" rx="6" fill="#fffbeb" stroke="#f59e0b"/>
+  <text class="t wn" x="34" y="371">分水岭：任意一条待办，都能反向指回纪要里的对应结论 —— 能追溯，闭环才算真闭上</text>
+</svg>

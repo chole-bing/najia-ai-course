@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" width="520" height="290" role="img" aria-label="发票工作流六步：人收集、AI识别、AI校验、AI分流异常、人工复核、输出归档，红线卡在异常分流与人工复核之间">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .bt  { font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11px; fill: #475569; }
+    .tag { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    .wn  { font-size: 11px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="520" height="290" fill="#ffffff"/>
+  <text class="t h" x="20" y="28">发票工作流六步</text>
+  <text class="t sub" x="20" y="48">四步自动跑完，两步留给人——红线卡在中间那道门</text>
+
+  <!-- 第一行 -->
+  <g>
+    <rect x="20" y="76" width="76" height="62" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="20" y="76" width="76" height="18" rx="8" fill="#64748b"/>
+    <text class="t tag" x="58" y="89" text-anchor="middle">人</text>
+    <text class="t bt" x="58" y="112" text-anchor="middle">1 收集</text>
+    <text class="t ds" x="58" y="128" text-anchor="middle">去重、归夹</text>
+
+    <rect x="106" y="76" width="76" height="62" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="106" y="76" width="76" height="18" rx="8" fill="#2563eb"/>
+    <text class="t tag" x="144" y="89" text-anchor="middle">AI</text>
+    <text class="t bt" x="144" y="112" text-anchor="middle">2 识别</text>
+    <text class="t ds" x="144" y="128" text-anchor="middle">读不出就标</text>
+
+    <rect x="192" y="76" width="76" height="62" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="192" y="76" width="76" height="18" rx="8" fill="#2563eb"/>
+    <text class="t tag" x="230" y="89" text-anchor="middle">AI</text>
+    <text class="t bt" x="230" y="112" text-anchor="middle">3 校验</text>
+    <text class="t ds" x="230" y="128" text-anchor="middle">只标不改</text>
+
+    <rect x="278" y="76" width="76" height="62" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="278" y="76" width="76" height="18" rx="8" fill="#0ea5e9"/>
+    <text class="t tag" x="316" y="89" text-anchor="middle">AI</text>
+    <text class="t bt" x="316" y="112" text-anchor="middle">4 分流</text>
+    <text class="t ds" x="316" y="128" text-anchor="middle">异常另成表</text>
+
+    <rect x="364" y="76" width="76" height="62" rx="8" fill="#fffbeb" stroke="#f59e0b"/>
+    <rect x="364" y="76" width="76" height="18" rx="8" fill="#d97706"/>
+    <text class="t tag" x="402" y="89" text-anchor="middle">人</text>
+    <text class="t bt" x="402" y="112" text-anchor="middle">5 复核</text>
+    <text class="t ds" x="402" y="128" text-anchor="middle">逐条过目</text>
+
+    <rect x="450" y="76" width="50" height="62" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <rect x="450" y="76" width="50" height="18" rx="8" fill="#8b5cf6"/>
+    <text class="t tag" x="475" y="89" text-anchor="middle">AI+人</text>
+    <text class="t bt" x="475" y="112" text-anchor="middle">6 归档</text>
+  </g>
+
+  <!-- 箭头 -->
+  <g stroke="#94a3b8" stroke-width="1.2" fill="none">
+    <path d="M96 107 L104 107"/>
+    <path d="M182 107 L190 107"/>
+    <path d="M268 107 L276 107"/>
+    <path d="M354 107 L362 107"/>
+    <path d="M440 107 L448 107"/>
+  </g>
+
+  <!-- 红线：门 -->
+  <g>
+    <rect x="354" y="150" width="86" height="34" rx="6" fill="#fef2f2" stroke="#f87171"/>
+    <line x1="384" y1="150" x2="384" y2="184" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <text class="t wn" x="417" y="166" text-anchor="middle">红线在此</text>
+    <text class="t ds" x="417" y="180" text-anchor="middle">异常不得直接放行</text>
+  </g>
+
+  <!-- 两张表 -->
+  <rect x="20" y="150" width="150" height="34" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text class="t ds" x="30" y="166">正常条目 → 交付表</text>
+  <text class="t ds" x="30" y="180">人工只需盯第二张</text>
+
+  <rect x="186" y="150" width="150" height="34" rx="6" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t ds" x="196" y="166">异常条目 → 异常清单</text>
+  <text class="t ds" x="196" y="180">带明确原因</text>
+
+  <!-- 底部 -->
+  <rect x="20" y="204" width="480" height="66" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t bt" x="32" y="226">为什么异常率不为零也值得做</text>
+  <text class="t ds" x="32" y="246">如果十张全对，这条流程就没有存在的必要——它存在的理由，正是</text>
+  <text class="t ds" x="32" y="262">最后那两三张会被显性标出来，而不是安静地缝进交付表里。</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" width="520" height="320" role="img" aria-label="零样本与少样本对比：提示里有什么、何时用、代价">
+  <style>
+    .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .h2 { font-size: 12px; fill: #64748B; }
+    .bt { font-size: 15px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 12px; fill: #334155; }
+    .row{ font-size: 12px; fill: #334155; }
+    .lb { font-size: 11.5px; font-weight: 700; fill: #64748B; }
+  </style>
+  <rect width="520" height="320" fill="#FFFFFF"/>
+
+  <text class="t h1" x="24" y="30">零样本 vs 少样本</text>
+  <text class="t h2" x="24" y="50">不是高下之分，是场合不同 —— 关键是「你的标准说不说得清」</text>
+
+  <!-- 左块：零样本 -->
+  <rect x="24" y="70" width="228" height="180" rx="10" fill="#F0F9FF" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text class="t bt" x="42" y="96">零样本</text>
+  <text class="t q" x="42" y="116" fill="#0EA5E9">zero-shot · 只有任务说明</text>
+  <line x1="42" y1="130" x2="234" y2="130" stroke="#BAE6FD"/>
+  <text class="t lb" x="42" y="150">什么时候用</text>
+  <text class="t row" x="42" y="168">任务简单、类别边界清楚</text>
+  <text class="t lb" x="42" y="192">代价</text>
+  <text class="t row" x="42" y="210">不用准备样本，零成本</text>
+  <text class="t lb" x="42" y="234">风险</text>
+  <text class="t row" x="42" y="252">模型靠常识猜，输出口径不定</text>
+
+  <!-- 右块：少样本 -->
+  <rect x="268" y="70" width="228" height="180" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <text class="t bt" x="286" y="96">少样本</text>
+  <text class="t q" x="286" y="116" fill="#2563EB">few-shot · 任务说明 + 2~5 组示例</text>
+  <line x1="286" y1="130" x2="478" y2="130" stroke="#BFDBFE"/>
+  <text class="t lb" x="286" y="150">什么时候用</text>
+  <text class="t row" x="286" y="168">标准微妙、讲不清、需对齐口径</text>
+  <text class="t lb" x="286" y="192">代价</text>
+  <text class="t row" x="286" y="210">要准备并核对示例，占时间</text>
+  <text class="t lb" x="286" y="234">收益</text>
+  <text class="t row" x="286" y="252">格式对齐 + 口径内嵌，可交给别人</text>
+
+  <!-- 底部提示 -->
+  <rect x="24" y="266" width="472" height="42" rx="10" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t bt" x="40" y="285" fill="#8B5CF6">定位</text>
+  <text class="t q" x="40" y="302">少样本是「对齐模糊口径」的校准手段，收益随模型能力提升而收窄 —— 任务本来就清楚，别硬凑例子</text>
+</svg>

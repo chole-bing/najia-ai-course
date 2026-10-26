@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="WorkBuddy 主界面三区域：左侧边栏管任务、中间对话区管下达与追踪、右侧结果区管产物，每区标注一个必须检查的点">
+  <style>
+    .t  { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt { font-size: 13px; fill: #64748b; }
+    .rx { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .ds { font-size: 12.5px; fill: #475569; }
+    .ck { font-size: 12.5px; font-weight: 700; }
+  </style>
+
+  <rect width="960" height="320" fill="#ffffff"/>
+  <text class="t h1" x="40" y="40">主界面就三个区域，各管一件事</text>
+  <text class="t nt" x="40" y="64">你想做什么 → 你怎么说 → 它做出来什么</text>
+
+  <!-- 左：侧边栏 -->
+  <rect x="40" y="90" width="270" height="180" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="40" y="90" width="270" height="6" rx="3" fill="#2563eb"/>
+  <text class="t rx" x="62" y="128">左侧 · 侧边栏</text>
+  <text class="t ds" x="62" y="154">新建、搜索、切换和管理任务</text>
+  <text class="t ds" x="62" y="176">它决定你这次能碰到哪些文件</text>
+  <rect x="62" y="204" width="226" height="44" rx="8" fill="#eff6ff"/>
+  <text class="t ck" x="76" y="224" fill="#1d4ed8">必查</text>
+  <text class="t ds" x="76" y="242" fill="#1e3a8a">是否进入了正确的任务</text>
+
+  <!-- 中：对话区 -->
+  <rect x="330" y="90" width="300" height="180" rx="12" fill="#f0f9ff" stroke="#0ea5e9"/>
+  <rect x="330" y="90" width="300" height="6" rx="3" fill="#0ea5e9"/>
+  <text class="t rx" x="352" y="128">中间 · 对话区</text>
+  <text class="t ds" x="352" y="154">描述需求、补充信息、确认计划</text>
+  <text class="t ds" x="352" y="176">你说得越全，它跑得越准</text>
+  <rect x="352" y="204" width="256" height="44" rx="8" fill="#e0f2fe"/>
+  <text class="t ck" x="366" y="224" fill="#0369a1">必查</text>
+  <text class="t ds" x="366" y="242" fill="#075985">目标和约束是否完整</text>
+
+  <!-- 右：结果区 -->
+  <rect x="650" y="90" width="270" height="180" rx="12" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <rect x="650" y="90" width="270" height="6" rx="3" fill="#8b5cf6"/>
+  <text class="t rx" x="672" y="128">右侧 · 结果区</text>
+  <text class="t ds" x="672" y="154">查看产物、全部文件、变更与预览</text>
+  <text class="t ds" x="672" y="176">它是唯一能看到产出物的地方</text>
+  <rect x="672" y="204" width="226" height="44" rx="8" fill="#ede9fe"/>
+  <text class="t ck" x="686" y="224" fill="#6d28d9">必查</text>
+  <text class="t ds" x="686" y="242" fill="#5b21b6">文件名、路径与改动是否符合预期</text>
+</svg>

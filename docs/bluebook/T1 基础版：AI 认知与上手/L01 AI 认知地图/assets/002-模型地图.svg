@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="主流模型地图：开源权重代表与闭源代表两栏">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 20px; font-weight: 700; fill: #0f172a; }
+    .h2  { font-size: 13px; fill: #64748b; }
+    .gh  { font-size: 14px; font-weight: 700; fill: #0f766e; }
+    .gh2 { font-size: 14px; font-weight: 700; fill: #6d28d9; }
+    .nm  { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .lg  { font-size: 13px; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <defs>
+    <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b7cfa"/><stop offset="1" stop-color="#2f4fd8"/></linearGradient>
+    <linearGradient id="gq" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a3d"/><stop offset="1" stop-color="#f5600d"/></linearGradient>
+    <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a7bff"/><stop offset="1" stop-color="#2b46d0"/></linearGradient>
+    <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4aa3ff"/><stop offset="1" stop-color="#0a6fd8"/></linearGradient>
+    <linearGradient id="gdb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a5c"/><stop offset="1" stop-color="#e8402a"/></linearGradient>
+    <linearGradient id="ggpt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c08a"/><stop offset="1" stop-color="#0d8f66"/></linearGradient>
+    <linearGradient id="gcl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e89a7d"/><stop offset="1" stop-color="#c9663f"/></linearGradient>
+    <linearGradient id="ggem" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6ba6ff"/><stop offset="1" stop-color="#1a5fd0"/></linearGradient>
+  </defs>
+
+  <rect width="960" height="400" fill="#ffffff"/>
+  <text class="t h1" x="40" y="42">主流模型地图：没有最强，只有最合适</text>
+  <text class="t h2" x="40" y="66">分类只按一件事 —— 给不给模型权重（"配方"）　｜　模型标识为示意图形，非各厂商官方商标</text>
+
+  <!-- ===== 左栏：开源 ===== -->
+  <rect x="40" y="86" width="440" height="252" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text class="t gh" x="60" y="112">开源权重代表 —— 把"配方"也发出来</text>
+
+  <g>
+    <circle cx="78" cy="140" r="13" fill="url(#gd)"/>
+    <text class="t lg" x="78" y="145" text-anchor="middle">D</text>
+    <text class="t nm" x="100" y="137">DeepSeek</text>
+    <text class="t ds" x="100" y="158">推理强、成本低，出圈靠开源</text>
+
+    <circle cx="78" cy="182" r="13" fill="url(#gq)"/>
+    <text class="t lg" x="78" y="187" text-anchor="middle">Q</text>
+    <text class="t nm" x="100" y="179">通义 / Qwen</text>
+    <text class="t ds" x="100" y="200">中文场景覆盖广，系列齐全</text>
+
+    <circle cx="78" cy="224" r="13" fill="url(#gg)"/>
+    <text class="t lg" x="78" y="229" text-anchor="middle">G</text>
+    <text class="t nm" x="100" y="221">智谱 GLM</text>
+    <text class="t ds" x="100" y="242">国内较早的开源路线之一</text>
+
+    <circle cx="78" cy="266" r="13" fill="url(#gl)"/>
+    <text class="t lg" x="78" y="271" text-anchor="middle">L</text>
+    <text class="t nm" x="100" y="263">Llama</text>
+    <text class="t ds" x="100" y="284">海外开源生态的基础款</text>
+  </g>
+
+  <rect x="60" y="300" width="400" height="26" rx="6" fill="#ffffff" stroke="#ccfbf1"/>
+  <text class="t ds" x="72" y="318" fill="#0f766e" font-weight="700">可自部署、可改、成本可控 —— 但需要自己的硬件或算力</text>
+
+  <!-- ===== 右栏：闭源 ===== -->
+  <rect x="500" y="86" width="420" height="252" rx="12" fill="#f5f3ff" stroke="#ddd6fe"/>
+  <text class="t gh2" x="520" y="112">闭源代表 —— 只给服务，不给配方</text>
+
+  <g>
+    <circle cx="538" cy="140" r="13" fill="url(#gdb)"/>
+    <text class="t lg" x="538" y="145" text-anchor="middle">豆</text>
+    <text class="t nm" x="560" y="137">豆包</text>
+    <text class="t ds" x="560" y="158">日常对话与办公场景常见</text>
+
+    <circle cx="538" cy="182" r="13" fill="url(#ggpt)"/>
+    <text class="t lg" x="538" y="187" text-anchor="middle">G</text>
+    <text class="t nm" x="560" y="179">GPT</text>
+    <text class="t ds" x="560" y="200">综合能力标杆之一</text>
+
+    <circle cx="538" cy="224" r="13" fill="url(#gcl)"/>
+    <text class="t lg" x="538" y="229" text-anchor="middle">C</text>
+    <text class="t nm" x="560" y="221">Claude</text>
+    <text class="t ds" x="560" y="242">长文本与写作见长</text>
+
+    <circle cx="538" cy="266" r="13" fill="url(#ggem)"/>
+    <text class="t lg" x="538" y="271" text-anchor="middle">G</text>
+    <text class="t nm" x="560" y="263">Gemini</text>
+    <text class="t ds" x="560" y="284">多模态能力强</text>
+  </g>
+
+  <rect x="520" y="300" width="380" height="26" rx="6" fill="#ffffff" stroke="#ede9fe"/>
+  <text class="t ds" x="532" y="318" fill="#6d28d9" font-weight="700">文心，以及各家自有模型同样属这一类 —— 打开网页就能用</text>
+
+  <!-- 底部结论 -->
+  <rect x="40" y="352" width="880" height="34" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="60" y="374" font-size="13.5">结论：<tspan font-weight="700" fill="#0f172a">没有最强，只有最合适</tspan>　·　名单与状态会随版本变化，以各厂商官网为准</text>
+</svg>

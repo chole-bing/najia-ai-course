@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" role="img" aria-label="Agent 出错十二式体检地图：输入四式、中间四式、输出四式">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .n  { font-size: 11.5px; fill: #334155; }
+    .w  { font-size: 11px; font-weight: 700; fill: #B91C1C; }
+  </style>
+
+  <rect width="520" height="400" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">Agent 出错 12 式：一张体检地图</text>
+  <text class="t nt" x="30" y="52">进场看料 · 中途看链 · 出场看货 —— 中间四式最贵，因为它不报错</text>
+
+  <rect x="30" y="68" width="460" height="88" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t g" x="46" y="90">输入错误 · 进场时料就有问题</text>
+  <text class="t n" x="46" y="111">缺项：该有的参数、字段、附件少了</text>
+  <text class="t n" x="46" y="129">格式错：类型对不上、编码乱、结构解析不出来</text>
+  <text class="t n" x="46" y="147">越界超长：超出可处理范围，被截断或只处理前半段</text>
+  <text class="t n" x="300" y="111">语义歧义：一句话多种理解，它挑了</text>
+  <text class="t n" x="300" y="129">一个你没想到的解法</text>
+  <text class="t w" x="300" y="147">共同点：还没开干就站在坑边</text>
+
+  <rect x="30" y="166" width="460" height="112" rx="10" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text class="t g" x="46" y="188">中间错误 · 干到一半出的岔子（最贵的一类）</text>
+  <text class="t n" x="46" y="209">工具失败：接口、插件、数据库响应失败或超时</text>
+  <text class="t n" x="46" y="227">上下文污染：关键信息被冲淡，或上一次任务的残留混入</text>
+  <text class="t n" x="46" y="245">循环打转：在同一处反复重试、反复生成，就是往前不动</text>
+  <text class="t n" x="46" y="263">中间结果错：某步算错了但没当场爆出来，沿链路往下传</text>
+  <text class="t w" x="300" y="209">中间结果错不报错、不中断，</text>
+  <text class="t w" x="300" y="227">等你发现时错误已经扩散到下游，</text>
+  <text class="t w" x="300" y="245">而且很难还原是从哪一步开始错的</text>
+
+  <rect x="30" y="288" width="460" height="88" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text class="t g" x="46" y="310">输出错误 · 结果已经出来了</text>
+  <text class="t n" x="46" y="331">幻觉编造：输出里出现没有依据的事实</text>
+  <text class="t n" x="46" y="349">越权泄密：输出带出了不该带出的敏感字段</text>
+  <text class="t n" x="46" y="367">格式不可用：内容对，但格式卡不住下游</text>
+  <text class="t n" x="300" y="331">语义跑偏：方向偏了，答非所问，</text>
+  <text class="t n" x="300" y="349">或做了一个看起来完整</text>
+  <text class="t n" x="300" y="367">其实不是你要的东西</text>
+
+  <rect x="30" y="386" width="460" height="1" fill="#E2E8F0"/>
+</svg>

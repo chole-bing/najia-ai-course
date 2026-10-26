@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" width="520" height="290" role="img" aria-label="幂等与断点续跑：用批次标识决定从哪里接着跑">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .m  { font-size: 13px; font-weight: 700; fill: #0F172A; }
+    .a  { font-size: 11.5px; fill: #475569; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .n  { font-size: 11px; font-weight: 700; }
+  </style>
+
+  <rect width="520" height="290" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">不幂等的流程，你不敢重跑</text>
+  <text class="t nt" x="30" y="53">不敢重跑的流程，一失败就只能干瞪眼 —— 幂等就是把它变安全</text>
+
+  <text class="t m" x="30" y="86">没有幂等：推送推了两次</text>
+  <rect x="30" y="98" width="94" height="30" rx="6" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t n" x="50" y="118" fill="#1D4ED8">推送成功</text>
+  <path d="M124 113 L154 113" stroke="#94A3B8" stroke-width="1.4"/>
+  <rect x="158" y="98" width="80" height="30" rx="6" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text class="t n" x="176" y="118" fill="#C2410C">没收到回执</text>
+  <path d="M238 113 L268 113" stroke="#94A3B8" stroke-width="1.4"/>
+  <path d="M262 109 L268 113 L262 117" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+  <rect x="272" y="98" width="94" height="30" rx="6" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t n" x="290" y="118" fill="#B91C1C">又推一次</text>
+  <text class="t a" x="378" y="117" fill="#B91C1C">群里两条日报</text>
+
+  <text class="t m" x="30" y="166">有幂等：先查状态，已完成的直接跳过</text>
+
+  <rect x="30" y="182" width="230" height="72" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t a" x="44" y="202">① 每次运行一个唯一批次标识</text>
+  <text class="t a" x="44" y="222">② 推送成功后记下状态和消息标识</text>
+  <text class="t a" x="44" y="242">③ 重试前先查状态，已完成步骤跳过</text>
+
+  <rect x="286" y="182" width="204" height="72" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <text class="t a" x="300" y="202" fill="#0F766E">结果：手动再点一次成了安全动作</text>
+  <text class="t a" x="300" y="222" fill="#0F766E">推送失败从推送那步接着跑</text>
+  <text class="t a" x="300" y="242" fill="#0F766E">不重跑采集和聚合，省下配额</text>
+
+  <text class="t nt" x="30" y="282">状态文件记着走到哪一步、各来源状态、最后一次错误 —— 这就是断点续跑的全部</text>
+</svg>

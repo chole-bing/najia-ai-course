@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-label="少样本提示词的四段结构：任务说明与类别全集、示例、待分类项，以及三个失败写法">
+  <style>
+    .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .h2 { font-size: 12px; fill: #64748B; }
+    .bt { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 11.5px; fill: #334155; }
+    .n  { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    .bad{ font-size: 11.5px; fill: #B91C1C; }
+  </style>
+  <rect width="520" height="330" fill="#FFFFFF"/>
+
+  <text class="t h1" x="24" y="30">少样本的四段结构</text>
+  <text class="t h2" x="24" y="50">照这个骨架写，示例集只负责「怎么判」，类别全集必须写在任务说明里</text>
+
+  <!-- 段1 -->
+  <rect x="24" y="66" width="310" height="56" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <circle cx="44" cy="86" r="11" fill="#2563EB"/><text class="t n" x="44" y="90" text-anchor="middle">1</text>
+  <text class="t bt" x="62" y="84">任务说明</text>
+  <text class="t q" x="62" y="101">写全类别全集，明确「有且仅有一类」</text>
+  <text class="t q" x="62" y="116">输出只要类别词，别要解释</text>
+
+  <!-- 箭头 -->
+  <line x1="179" y1="124" x2="179" y2="140" stroke="#94A3B8" stroke-width="1.6"/>
+  <polygon points="179,142 175,134 183,134" fill="#94A3B8"/>
+
+  <!-- 段2 -->
+  <rect x="24" y="144" width="310" height="62" rx="8" fill="#F0F9FF" stroke="#0EA5E9"/>
+  <circle cx="44" cy="164" r="11" fill="#0EA5E9"/><text class="t n" x="44" y="168" text-anchor="middle">2</text>
+  <text class="t bt" x="62" y="162">示例（4~8 条）</text>
+  <text class="t q" x="62" y="179">关键是覆盖易混的边界样例，不是越多越好</text>
+  <text class="t q" x="62" y="194">格式必须与待分类项完全一致</text>
+  <text class="t q" x="62" y="209">易混的一对放相邻位置，把边界显式标出来</text>
+
+  <line x1="179" y1="208" x2="179" y2="224" stroke="#94A3B8" stroke-width="1.6"/>
+  <polygon points="179,226 175,218 183,218" fill="#94A3B8"/>
+
+  <!-- 段3 -->
+  <rect x="24" y="228" width="310" height="48" rx="8" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <circle cx="44" cy="248" r="11" fill="#8B5CF6"/><text class="t n" x="44" y="252" text-anchor="middle">3</text>
+  <text class="t bt" x="62" y="246">待分类项</text>
+  <text class="t q" x="62" y="263">排版与示例一致，否则模型会当成「接着写」</text>
+
+  <!-- 右侧：三个失败写法 -->
+  <text class="t bt" x="352" y="82" fill="#B91C1C">三个失败写法</text>
+  <rect x="348" y="94" width="148" height="52" rx="8" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t bad" x="360" y="112">标注本身有错</text>
+  <text class="t bad" x="360" y="128">→ 它会忠实学走，</text>
+  <text class="t bad" x="360" y="142">且难以察觉</text>
+
+  <rect x="348" y="156" width="148" height="52" rx="8" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t bad" x="360" y="174">示例与待分类项</text>
+  <text class="t bad" x="360" y="190">格式不一致</text>
+  <text class="t bad" x="360" y="204">→ 直接续写，不作答</text>
+
+  <rect x="348" y="218" width="148" height="58" rx="8" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t bad" x="360" y="236">用示例替代</text>
+  <text class="t bad" x="360" y="252">对全域的理解</text>
+  <text class="t bad" x="360" y="266">→ 遇到没见过的类</text>
+  <text class="t bad" x="360" y="280">会硬塞进已知类</text>
+
+  <rect x="24" y="288" width="472" height="30" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t q" x="40" y="307">顺序也会影响结果：靠后的示例权重更高，把示例调个序，分类结果就可能变</text>
+</svg>

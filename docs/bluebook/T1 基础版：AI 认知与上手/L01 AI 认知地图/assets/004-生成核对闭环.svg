@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="生成到核对闭环：让 AI 生成、圈出最可疑处、用已知信息核对、得出对或错的结论">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .stp { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .num { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .tag { font-size: 12.5px; font-weight: 700; }
+  </style>
+
+  <rect width="960" height="400" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">“生成 → 核对”闭环：两步，养成一个习惯</text>
+  <text class="t nt" x="40" y="68">它是猜的，所以你要检查</text>
+
+  <!-- 第一步 -->
+  <rect x="40" y="92" width="420" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="72" cy="124" r="15" fill="#0f766e"/>
+  <text class="t num" x="72" y="130" text-anchor="middle">1</text>
+  <text class="t stp" x="98" y="130">生成 —— 让 AI 给出答案</text>
+
+  <text class="t ds" x="64" y="162">问一个事实类问题，例如：</text>
+  <rect x="64" y="174" width="372" height="34" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text class="t ds" x="80" y="196" font-size="13">“某位历史人物出生于哪一年？”</text>
+
+  <text class="t ds" x="64" y="230">AI 会给出一个看起来很确定的年份</text>
+
+  <!-- 第二步 -->
+  <rect x="500" y="92" width="420" height="150" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  <circle cx="532" cy="124" r="15" fill="#0f766e"/>
+  <text class="t num" x="532" y="130" text-anchor="middle">2</text>
+  <text class="t stp" x="558" y="130">核对 —— 挑最可疑的一处，对一遍</text>
+
+  <text class="t ds" x="524" y="162">用你已知的信息或权威资料核对：</text>
+  <text class="t ds" x="524" y="184">· 圈出最可疑的地方（先看数字、日期、人名）</text>
+  <text class="t ds" x="524" y="204">· 查一次权威来源</text>
+  <text class="t ds" x="524" y="224">· 得到“对 / 错”的结论</text>
+
+  <!-- 箭头 -->
+  <line x1="464" y1="167" x2="496" y2="167" stroke="#94a3b8" stroke-width="2"/>
+  <polygon points="496,161 508,167 496,173" fill="#94a3b8"/>
+
+  <!-- 幻觉高发区 -->
+  <rect x="40" y="262" width="880" height="60" rx="10" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t tag" x="60" y="286" fill="#b91c1c">幻觉最爱错在这三类</text>
+  <text class="t ds" x="60" y="308" font-size="13.5">数字 　·　 日期 　·　 人名 —— 挑可疑处时，先看这三样</text>
+
+  <!-- 结论 -->
+  <rect x="40" y="338" width="880" height="40" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text class="t stp" x="480" y="364" text-anchor="middle" font-size="15">AI 的输出是草稿，不是结论</text>
+</svg>

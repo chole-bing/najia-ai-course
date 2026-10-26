@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="成品打磨全过程：从 v1 初稿经自检、修正、回归到归档件">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12px; fill: #475569; }
+    .mono{ font-family: Consolas, Menlo, monospace; font-size: 11.5px; fill: #334155; }
+    .ok  { font-size: 12px; font-weight: 700; fill: #0f766e; }
+    .bad { font-size: 12px; font-weight: 700; fill: #b91c1c; }
+    .lbl { font-size: 12px; font-weight: 700; fill: #0f766e; }
+  </style>
+
+  <rect width="960" height="420" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">成品打磨：这件活怎么从初稿变成能交的</text>
+  <text class="t nt" x="40" y="68">这一步占用时间最多，也决定成品能不能交出去</text>
+
+  <!-- 流水线 -->
+  <g>
+    <!-- v1 -->
+    <rect x="40" y="92" width="212" height="160" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text class="t lbl" x="60" y="116">① 生成 v1</text>
+    <line x1="60" y1="128" x2="232" y2="128" stroke="#f1f5f9"/>
+    <text class="t ds" x="60" y="150">按模板卡填变量，</text>
+    <text class="t ds" x="60" y="168">跑出第一版</text>
+    <rect x="60" y="184" width="172" height="24" rx="4" fill="#f8fafc"/>
+    <text class="t mono" x="68" y="200">周报-v1</text>
+    <text class="t ds" x="60" y="228">不用求好，</text>
+    <text class="t ds" x="60" y="244">先有个能改的东西</text>
+
+    <!-- 自检 -->
+    <rect x="268" y="92" width="212" height="160" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text class="t lbl" x="288" y="116">② 自检 5 项</text>
+    <line x1="288" y1="128" x2="460" y2="128" stroke="#f1f5f9"/>
+    <text class="t ds" x="288" y="150">☑ 角色　☑ 任务</text>
+    <text class="t bad" x="288" y="170">☒ 要求（只 2 条）</text>
+    <text class="t ds" x="288" y="190">☑ 变量位　☑ 试跑</text>
+    <text class="t ds" x="288" y="218">不过的画圈 ——</text>
+    <text class="t ds" x="288" y="238">只改画圈的那项</text>
+
+    <!-- 修正 -->
+    <rect x="496" y="92" width="212" height="160" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text class="t lbl" x="516" y="116">③ 修正</text>
+    <line x1="516" y1="128" x2="688" y2="128" stroke="#f1f5f9"/>
+    <text class="t ds" x="516" y="150">要求 2 条 → 3 条</text>
+    <rect x="516" y="164" width="172" height="44" rx="4" fill="#fffbeb"/>
+    <text class="t ds" x="524" y="184" fill="#b45309">只动这一处</text>
+    <text class="t ds" x="524" y="202" fill="#b45309">别的一字不改</text>
+    <text class="t ds" x="516" y="228">冒出好点子？</text>
+    <text class="t ds" x="516" y="244">记旁边，这轮不动</text>
+
+    <!-- 回归 -->
+    <rect x="724" y="92" width="196" height="160" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+    <text class="t lbl" x="744" y="116">④ 回归全过</text>
+    <line x1="744" y1="128" x2="900" y2="128" stroke="#ccfbf1"/>
+    <text class="t ok" x="744" y="150">☑ 角色　☑ 任务</text>
+    <text class="t ok" x="744" y="170">☑ 要求　☑ 变量位</text>
+    <text class="t ok" x="744" y="190">☑ 试跑</text>
+    <text class="t bad" x="744" y="218">改完必须重过全部</text>
+    <text class="t bad" x="744" y="234">漏回归 = 门禁不算过</text>
+  </g>
+
+  <!-- 归档 -->
+  <rect x="40" y="268" width="880" height="60" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t lbl" x="64" y="292">⑤ 归档命名</text>
+  <rect x="170" y="276" width="420" height="30" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text class="t mono" x="184" y="296">部门年度总结-v2-已过检-20261012</text>
+  <text class="t ds" x="610" y="296">带版本 + 状态 + 日期</text>
+
+  <!-- 验收四条 -->
+  <rect x="40" y="344" width="880" height="62" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text class="t st" x="64" y="368" fill="#0f766e">成品验收四条</text>
+  <text class="t ds" x="64" y="392" font-size="13">选型理由（因__，我选__）　·　三行进度表　·　五步留痕（含回归）　·　命名规范能直接找到</text>
+</svg>

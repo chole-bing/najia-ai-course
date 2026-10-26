@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="对接自有系统的五步流程，从契约确认到连通性验证">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .m  { font-size: 12.5px; font-weight: 700; fill: #0F172A; }
+    .a  { font-size: 11.5px; fill: #475569; }
+    .nt { font-size: 12px; fill: #64748B; }
+  </style>
+
+  <rect width="520" height="300" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">契约五要素先行</text>
+  <text class="t nt" x="30" y="53">拿到接口文档第一件事不是先跑通，而是把五项逐条确认</text>
+
+  <rect x="30" y="76" width="460" height="86" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t m" x="46" y="98" fill="#1D4ED8">契约五要素</text>
+  <text class="t a" x="46" y="120">入参 · 要什么、必填、格式与取值范围</text>
+  <text class="t a" x="46" y="138">出参 · 给什么、字段名叫什么、有无嵌套</text>
+  <text class="t a" x="46" y="156">鉴权 · 怎么证明是你、凭据从哪来、多久过期</text>
+
+  <rect x="30" y="170" width="222" height="44" rx="8" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t m" x="46" y="190" fill="#7C3AED">限流 · 一分钟几次，超了怎样</text>
+  <text class="t a" x="46" y="206">决定重试策略能不能落地</text>
+
+  <rect x="268" y="170" width="222" height="44" rx="8" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t m" x="284" y="190" fill="#B91C1C">错误码 · 哪些该重试，哪些转人工</text>
+  <text class="t a" x="284" y="206">不知道它，凭据错会被当抖动重试</text>
+
+  <text class="t a" x="30" y="242" fill="#0F172A">五项确认完，再走：填连接参数 → 凭据进安全位 → 连通性测试 → 查日志看证据</text>
+  <text class="t nt" x="30" y="272">只看界面上那个绿勾不算验证过 —— 要在日志里看到实际返回了什么</text>
+</svg>

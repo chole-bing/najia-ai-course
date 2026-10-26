@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" width="520" height="250" role="img" aria-label="定向化连接器接入多 Agent 调用链：协调者、工单、执行、质检">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .n  { font-size: 12px; font-weight: 700; fill: #0F172A; }
+    .a  { font-size: 11.5px; fill: #475569; }
+    .nt { font-size: 12px; fill: #64748B; }
+  </style>
+
+  <rect width="520" height="250" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">接进调用链：四个角色各管一段</text>
+  <text class="t nt" x="30" y="53">责任边界清晰、组件可替换 —— 出了问题才知道改哪一处</text>
+
+  <rect x="30" y="70" width="104" height="40" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t n" x="46" y="88" fill="#1D4ED8">协调者</text>
+  <text class="t a" x="46" y="104">接任务 · 派活</text>
+
+  <path d="M134 90 L158 90" stroke="#0EA5E9" stroke-width="1.6"/>
+  <path d="M152 86 L158 90 L152 94" fill="none" stroke="#0EA5E9" stroke-width="1.6"/>
+
+  <rect x="162" y="70" width="104" height="40" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t n" x="178" y="88" fill="#1D4ED8">工单</text>
+  <text class="t a" x="178" y="104">拆成具体动作</text>
+
+  <path d="M266 90 L290 90" stroke="#0EA5E9" stroke-width="1.6"/>
+  <path d="M284 86 L290 90 L284 94" fill="none" stroke="#0EA5E9" stroke-width="1.6"/>
+
+  <rect x="294" y="70" width="104" height="40" rx="8" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t n" x="310" y="88" fill="#7C3AED">执行</text>
+  <text class="t a" x="310" y="104">调只读连接器</text>
+
+  <path d="M398 90 L422 90" stroke="#0EA5E9" stroke-width="1.6"/>
+  <path d="M416 86 L422 90 L416 94" fill="none" stroke="#0EA5E9" stroke-width="1.6"/>
+
+  <rect x="426" y="70" width="64" height="40" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <text class="t n" x="440" y="88" fill="#0F766E">质检</text>
+  <text class="t a" x="436" y="104">越权没</text>
+
+  <path d="M458 110 L458 132 L82 132 L82 114" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <path d="M78 120 L82 114 L86 120" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+  <text class="t a" x="230" y="128" fill="#64748B">结果回传协调者汇总</text>
+
+  <rect x="30" y="150" width="222" height="76" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t n" x="46" y="172">失败不全线停摆</text>
+  <text class="t a" x="46" y="192">先用缓存里最近一次结果顶着</text>
+  <text class="t a" x="46" y="210">同时标记为待人工复核</text>
+  <text class="t a" x="46" y="222">主流程继续往下走</text>
+
+  <rect x="268" y="150" width="222" height="76" rx="8" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t n" x="284" y="172" fill="#B91C1C">白名单在协议层生效</text>
+  <text class="t a" x="284" y="192">不允许的能力直接关掉</text>
+  <text class="t a" x="284" y="210">不是靠提示词请它别用</text>
+  <text class="t a" x="284" y="222">约束在链路之外生效</text>
+</svg>

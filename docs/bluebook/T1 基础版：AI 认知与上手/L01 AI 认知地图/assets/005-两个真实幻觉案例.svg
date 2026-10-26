@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700" role="img" aria-label="两个真实的 AI 幻觉乌龙案例：美军情报乌龙与 Mata 诉 Avianca 案的因果链">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 20px; font-weight: 700; fill: #0f172a; }
+    .h2  { font-size: 13px; fill: #64748b; }
+    .ct  { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+    .cd  { font-size: 12.5px; fill: #334155; }
+    .n   { font-size: 12px; font-weight: 700; fill: #ffffff; }
+    .tag { font-size: 12px; font-weight: 700; fill: #b91c1c; }
+    .res { font-size: 12.5px; font-weight: 700; fill: #92400e; }
+    .sm  { font-size: 13px; fill: #475569; }
+  </style>
+
+  <rect width="960" height="700" fill="#ffffff"/>
+  <text class="t h1" x="40" y="42">两个真实的幻觉乌龙：一次差点引发战争，一次上了法庭</text>
+  <text class="t h2" x="40" y="66">共同点：都在关键环节，省掉了「人工核验」这一步</text>
+
+  <!-- ===== 案例一 ===== -->
+  <rect x="40" y="86" width="880" height="252" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ct" x="64" y="114">案例一 · 美军 AI 情报乌龙　（2026 年春发生，CNN 2026-09-18 披露）</text>
+
+  <g>
+    <circle cx="76" cy="140" r="10" fill="#0f766e"/>
+    <text class="t n" x="76" y="144" text-anchor="middle">1</text>
+    <text class="t cd" x="96" y="144">情报人员把船只的货物清单，输入了一个 AI 聊天机器人</text>
+
+    <circle cx="76" cy="172" r="10" fill="#0f766e"/>
+    <text class="t n" x="76" y="176" text-anchor="middle">2</text>
+    <text class="t cd" x="96" y="176">AI 把开源信息与机密信号情报混在一起，错误识别货物 —— 编造"中国商船正向伊朗运送核武器零部件"</text>
+
+    <circle cx="76" cy="204" r="10" fill="#0f766e"/>
+    <text class="t n" x="76" y="208" text-anchor="middle">3</text>
+    <text class="t cd" x="96" y="208">分析师<tspan font-weight="700">第二次用 AI</tspan>，把错误结论包装成格式标准的情报报告，按流程分发全军</text>
+
+    <circle cx="76" cy="236" r="10" fill="#0f766e"/>
+    <text class="t n" x="76" y="240" text-anchor="middle">4</text>
+    <text class="t cd" x="96" y="240">警报触发：<tspan font-weight="700">武装登船小组就位、军机已经升空</tspan>，准备拦截这艘中国商船</text>
+
+    <circle cx="76" cy="268" r="10" fill="#b91c1c"/>
+    <text class="t n" x="76" y="272" text-anchor="middle">5</text>
+    <text class="t cd" x="96" y="272">行动前最后一刻人工复核，发现核心情报<tspan font-weight="700" fill="#b91c1c">完全是 AI 编造</tspan> —— 立即叫停。知情人士："差点引发一场战争"</text>
+  </g>
+
+  <rect x="64" y="292" width="832" height="34" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t res" x="80" y="314">船上实际装的是什么，至今无法确定 ｜ 信息源：CNN 援引四名知情人士（2026-09-18）</text>
+
+  <!-- ===== 案例二 ===== -->
+  <rect x="40" y="354" width="880" height="252" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ct" x="64" y="382">案例二 · Mata 诉 Avianca 航空案　（2023 年，全球最知名的 ChatGPT 幻觉法律案例）</text>
+
+  <g>
+    <circle cx="76" cy="408" r="10" fill="#6d28d9"/>
+    <text class="t n" x="76" y="412" text-anchor="middle">1</text>
+    <text class="t cd" x="96" y="412">纽约律师史蒂文·施瓦茨代理人身伤害诉讼，用 ChatGPT 做法律研究</text>
+
+    <circle cx="76" cy="440" r="10" fill="#6d28d9"/>
+    <text class="t n" x="76" y="444" text-anchor="middle">2</text>
+    <text class="t cd" x="96" y="444">AI 凭空编造 <tspan font-weight="700">6 个不存在的司法判例</tspan> —— 案件名称、案卷编号、法官观点一应俱全，格式完全像真实法庭文件</text>
+
+    <circle cx="76" cy="472" r="10" fill="#6d28d9"/>
+    <text class="t n" x="76" y="476" text-anchor="middle">3</text>
+    <text class="t cd" x="96" y="476">他没有人工核验，直接写进提交给法院的文书</text>
+
+    <circle cx="76" cy="504" r="10" fill="#6d28d9"/>
+    <text class="t n" x="76" y="508" text-anchor="middle">4</text>
+    <text class="t cd" x="96" y="508">对方律师质疑后，他<tspan font-weight="700">反而提交声明坚称判例真实</tspan>，还附上 AI 生成的伪造意见书</text>
+
+    <circle cx="76" cy="536" r="10" fill="#b91c1c"/>
+    <text class="t n" x="76" y="540" text-anchor="middle">5</text>
+    <text class="t cd" x="96" y="540">2023-06-22 纽约联邦法官裁决：律师"放弃了应尽的责任"，处以 <tspan font-weight="700" fill="#b91c1c">5000 美元罚款</tspan>，并须通知被冒名顶替的法官；案件因超时效被驳回</text>
+  </g>
+
+  <rect x="64" y="560" width="832" height="34" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t res" x="80" y="582">听证会上法官当庭宣读虚构判例后问："我们能同意那是法律胡言乱语吗？" ｜ 信息源：CNBC / Bloomberg Law（2023-06-22）</text>
+
+  <!-- ===== 共同点 ===== -->
+  <rect x="40" y="622" width="880" height="60" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text class="t sm" x="64" y="646" font-weight="700" fill="#92400e">两个事件的共同点：都把「精确事实 / 重大决策」交给了 AI，都省掉了人工核验</text>
+  <text class="t sm" x="64" y="668">从被法院罚款，到差点引发军事冲突 —— <tspan font-weight="700" fill="#0f172a">后果是真实的</tspan>。这也是下一节"生成 → 核对"要练的习惯</text>
+</svg>

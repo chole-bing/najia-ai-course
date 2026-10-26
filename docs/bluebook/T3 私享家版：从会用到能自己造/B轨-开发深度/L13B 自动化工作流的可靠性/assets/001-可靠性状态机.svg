@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" role="img" aria-label="自动化工作流状态机：等待触发、采集、聚合、筛选、推送、完成与阻断">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .n  { font-size: 12px; font-weight: 700; fill: #0F172A; }
+    .l  { font-size: 10.5px; fill: #475569; }
+    .nt { font-size: 12px; fill: #64748B; }
+  </style>
+
+  <rect width="520" height="400" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">把流程写成状态机，而不是一串步骤</text>
+  <text class="t nt" x="30" y="53">每个状态有明确的成功条件和失败出口 —— 不然每次意外都变成卡住等你查日志</text>
+
+  <rect x="30" y="76" width="126" height="34" rx="8" fill="#F1F5F9" stroke="#94A3B8"/>
+  <text class="t n" x="46" y="98">等待触发</text>
+  <path d="M156 93 L196 93" stroke="#0EA5E9" stroke-width="1.5"/>
+  <path d="M190 89 L196 93 L190 97" fill="none" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text class="t l" x="158" y="85">九点</text>
+
+  <rect x="200" y="76" width="126" height="34" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t n" x="216" y="98">采集</text>
+
+  <path d="M263 110 L263 150" stroke="#0EA5E9" stroke-width="1.5"/>
+  <path d="M259 144 L263 150 L267 144" fill="none" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text class="t l" x="270" y="132">部分来源超时也往下走</text>
+
+  <rect x="200" y="152" width="126" height="34" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t n" x="216" y="174">聚合</text>
+  <path d="M263 186 L263 218" stroke="#0EA5E9" stroke-width="1.5"/>
+  <path d="M259 212 L263 218 L267 212" fill="none" stroke="#0EA5E9" stroke-width="1.5"/>
+
+  <rect x="200" y="220" width="126" height="34" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t n" x="216" y="242">筛选</text>
+  <path d="M263 254 L263 286" stroke="#0EA5E9" stroke-width="1.5"/>
+  <path d="M259 280 L263 286 L267 280" fill="none" stroke="#0EA5E9" stroke-width="1.5"/>
+
+  <rect x="200" y="288" width="126" height="34" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t n" x="216" y="310">推送</text>
+  <path d="M326 305 L378 305" stroke="#10B981" stroke-width="1.5"/>
+  <path d="M372 301 L378 305 L372 309" fill="none" stroke="#10B981" stroke-width="1.5"/>
+
+  <rect x="382" y="288" width="108" height="34" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <text class="t n" x="400" y="310" fill="#0F766E">完成</text>
+  <text class="t l" x="382" y="342" fill="#0F766E">不需人管</text>
+
+  <path d="M200 305 L138 305 L138 372" stroke="#DC2626" stroke-width="1.5"/>
+  <path d="M134 366 L138 372 L142 366" fill="none" stroke="#DC2626" stroke-width="1.5"/>
+  <path d="M263 254 L138 254" stroke="#DC2626" stroke-width="1.5" fill="none"/>
+  <path d="M144 250 L138 254 L144 258" fill="none" stroke="#DC2626" stroke-width="1.5"/>
+  <text class="t l" x="146" y="248" fill="#DC2626">全部来源无有效内容</text>
+  <path d="M200 254 L164 254" stroke="#DC2626" stroke-width="1.5" fill="none"/>
+
+  <rect x="30" y="358" width="216" height="34" rx="8" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t n" x="46" y="380" fill="#B91C1C">阻断 · 等人接手</text>
+
+  <text class="t l" x="30" y="248" fill="#DC2626">推送失败不回到重头</text>
+</svg>

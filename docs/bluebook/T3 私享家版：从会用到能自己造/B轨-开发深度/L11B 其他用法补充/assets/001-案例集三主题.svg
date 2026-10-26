@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-label="实操案例集三主题：短任务、设计创意、Skill 联动，按上手成本从低到高排列">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .n  { font-size: 12.5px; font-weight: 700; fill: #FFFFFF; }
+    .st { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="330" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">案例集三主题：按上手成本从低到高</text>
+  <text class="t nt" x="30" y="55">主线之外的这些用法，不需要配置，抄一段提示词就能跑</text>
+
+  <rect x="30" y="76" width="146" height="170" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <circle cx="54" cy="100" r="13" fill="#2563EB"/>
+  <text class="t n" x="54" y="105" text-anchor="middle">1</text>
+  <text class="t st" x="76" y="105">短任务</text>
+  <text class="t ds" x="44" y="132">上手成本：零</text>
+  <text class="t ds" x="44" y="156">可视化一份数据</text>
+  <text class="t ds" x="44" y="176">按规则清洗表格</text>
+  <text class="t ds" x="44" y="196">按编号出汇报稿</text>
+  <line x1="44" y1="210" x2="162" y2="210" stroke="#93C5FD"/>
+  <text class="t ds" x="44" y="230" fill="#1D4ED8">共性：编号</text>
+
+  <rect x="187" y="76" width="146" height="170" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <circle cx="211" cy="100" r="13" fill="#0EA5E9"/>
+  <text class="t n" x="211" y="105" text-anchor="middle">2</text>
+  <text class="t st" x="233" y="105">设计创意</text>
+  <text class="t ds" x="201" y="132">上手成本：中</text>
+  <text class="t ds" x="201" y="156">全屏首屏页面</text>
+  <text class="t ds" x="201" y="176">桌面小程序</text>
+  <text class="t ds" x="201" y="196">表格处理宏</text>
+  <line x1="201" y1="210" x2="319" y2="210" stroke="#6EE7B7"/>
+  <text class="t ds" x="201" y="230" fill="#0F766E">共性：三件套</text>
+
+  <rect x="344" y="76" width="146" height="170" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <circle cx="368" cy="100" r="13" fill="#8B5CF6"/>
+  <text class="t n" x="368" y="105" text-anchor="middle">3</text>
+  <text class="t st" x="390" y="105">Skill 联动</text>
+  <text class="t ds" x="358" y="132">上手成本：先装 Skill</text>
+  <text class="t ds" x="358" y="156">读我的 A</text>
+  <text class="t ds" x="358" y="176">按 B 推 C</text>
+  <text class="t ds" x="358" y="196">在 D 里执行</text>
+  <line x1="358" y1="210" x2="476" y2="210" stroke="#C4B5FD"/>
+  <text class="t ds" x="358" y="230" fill="#7C3AED">共性：四格填满</text>
+
+  <text class="t st" x="30" y="278">三件套：语言与版本 · 规格逐条编号 · 交付形式</text>
+  <text class="t ds" x="30" y="298">联动骨架：读我的 A，按 B 推 C，在 D 里执行</text>
+  <text class="t ok" x="30" y="318">关键链路不要超过三环 —— 每环九成可靠，三环就只剩七成多</text>
+</svg>

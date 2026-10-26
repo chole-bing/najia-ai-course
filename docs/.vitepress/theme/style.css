@@ -37,6 +37,11 @@
   --vp-custom-block-tip-border: #355e18;
 }
 
+/* 「需要学」标题行尾标签：亮黄绿(acid #d8f238)，与侧边栏同色 */
+.wb-need{display:inline-block;background:var(--wb-acid);color:#11130e;
+  padding:1px 9px;border-radius:6px;font-size:0.68em;font-weight:700;
+  margin-left:10px;vertical-align:middle;line-height:1.7}
+
 .dark {
   --wb-acid: #d8f238;
   --wb-acid-strong: #c5e934;
@@ -961,6 +966,11 @@ button {
   border-width: 1px;
   border-radius: 4px;
 }
+/* 色块内段落/列表收紧，去掉段间大空隙（"空缺"） */
+.vp-doc .custom-block p { margin: 5px 0; }
+.vp-doc .custom-block ul,
+.vp-doc .custom-block ol { margin: 5px 0; }
+.vp-doc .custom-block .custom-block-title { margin-bottom: 4px; }
 
 .vp-doc .custom-block.tip {
   border-left: 5px solid var(--vp-custom-block-tip-border);

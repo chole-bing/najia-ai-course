@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="Prompt 与 Skill 的分工：Prompt 是任务，Skill 是做法，对比生命周期、载体、上下文占用与复用方式">
+  <style>
+    .t  { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt { font-size: 13px; fill: #64748b; }
+    .th { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .tc { font-size: 13px; fill: #0f172a; }
+    .ds { font-size: 12.5px; fill: #475569; }
+  </style>
+
+  <rect width="960" height="320" fill="#ffffff"/>
+  <text class="t h1" x="40" y="40">Prompt 是任务，Skill 是做法</text>
+  <text class="t nt" x="40" y="64">两者不是替代关系 —— Skill 让你的 Prompt 变短变稳，但没让它消失</text>
+
+  <!-- 表头 -->
+  <rect x="40" y="84" width="880" height="36" rx="8" fill="#0f172a"/>
+  <text class="t th" x="66" y="108">维度</text>
+  <text class="t th" x="270" y="108">Prompt</text>
+  <text class="t th" x="620" y="108">Skill</text>
+
+  <rect x="40" y="126" width="880" height="34" rx="6" fill="#f8fafc"/>
+  <text class="t tc" x="66" y="148" font-weight="700">核心作用</text>
+  <text class="t ds" x="270" y="148">描述当前这一次任务</text>
+  <text class="t ds" x="620" y="148">定义这一类任务怎么做</text>
+
+  <rect x="40" y="164" width="880" height="34" rx="6" fill="#ffffff"/>
+  <text class="t tc" x="66" y="186" font-weight="700">生命周期</text>
+  <text class="t ds" x="270" y="186">通常针对一次请求</text>
+  <text class="t ds" x="620" y="186">长期复用</text>
+
+  <rect x="40" y="202" width="880" height="34" rx="6" fill="#f8fafc"/>
+  <text class="t tc" x="66" y="224" font-weight="700">载体与内容</text>
+  <text class="t ds" x="270" y="224">主要是文本：指令、上下文、示例</text>
+  <text class="t ds" x="620" y="224">一个文件夹：指令、脚本、资料、模板、资源</text>
+
+  <rect x="40" y="240" width="880" height="34" rx="6" fill="#ffffff"/>
+  <text class="t tc" x="66" y="262" font-weight="700">上下文占用</text>
+  <text class="t ds" x="270" y="262">通常直接进入上下文</text>
+  <text class="t ds" x="620" y="262">按需加载 —— 这就是渐进式披露的意义</text>
+
+  <!-- 底部结论 -->
+  <rect x="40" y="288" width="880" height="26" rx="7" fill="#f5f3ff"/>
+  <text x="58" y="306" font-size="12.5" fill="#5b21b6" font-family="-apple-system, 'PingFang SC', sans-serif">两者都不改变模型参数 —— Skill 解决的是“怎么调用这份能力”，不是“它有多聪明”</text>
+</svg>

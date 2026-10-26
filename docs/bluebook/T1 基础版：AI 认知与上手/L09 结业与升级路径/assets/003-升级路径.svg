@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="升级路径：从单件活靠人盯门禁，到一沓模板由系统守规矩，再到整套自动化只在关键处拍板">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .n   { font-size: 14px; font-weight: 700; fill: #ffffff; }
+    .tk  { font-size: 12.5px; font-weight: 700; fill: #0f766e; }
+  </style>
+
+  <rect width="960" height="360" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">升级路径：一张图，一个画面</text>
+  <text class="t nt" x="40" y="68">从“你盯着每一件活”，到“系统替你守着”</text>
+
+  <!-- 三段阶梯 -->
+  <g>
+    <!-- 第一阶 -->
+    <rect x="40" y="196" width="280" height="112" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <circle cx="72" cy="226" r="14" fill="#64748b"/>
+    <text class="t n" x="72" y="231" text-anchor="middle">1</text>
+    <text class="t st" x="96" y="231">今天</text>
+    <text class="t ds" x="64" y="258">单件活 —— 靠你自己盯门禁</text>
+    <text class="t ds" x="64" y="278">清单自己打钩、状态自己记、</text>
+    <text class="t ds" x="64" y="296">检查自己跑</text>
+
+    <!-- 第二阶 -->
+    <rect x="340" y="148" width="280" height="160" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <circle cx="372" cy="178" r="14" fill="#0f766e"/>
+    <text class="t n" x="372" y="183" text-anchor="middle">2</text>
+    <text class="t st" x="396" y="183">下一步</text>
+    <text class="t ds" x="364" y="210">一沓模板 —— 重复活让系统守规矩</text>
+    <text class="t ds" x="364" y="234">每做完一件，就多一张模板；</text>
+    <text class="t ds" x="364" y="254">模板攒多了，不用你亲自盯了</text>
+    <rect x="364" y="270" width="232" height="26" rx="6" fill="#ffffff" stroke="#ccfbf1"/>
+    <text class="t tk" x="376" y="288">系统替你守那道门禁</text>
+
+    <!-- 第三阶 -->
+    <rect x="640" y="100" width="280" height="208" rx="10" fill="#f5f3ff" stroke="#ddd6fe"/>
+    <circle cx="672" cy="130" r="14" fill="#6d28d9"/>
+    <text class="t n" x="672" y="135" text-anchor="middle">3</text>
+    <text class="t st" x="696" y="135">再远一点</text>
+    <text class="t ds" x="664" y="162">一整套自动化 ——</text>
+    <text class="t ds" x="664" y="182">你只在关键处拍板</text>
+    <rect x="664" y="200" width="232" height="88" rx="8" fill="#ffffff" stroke="#ede9fe"/>
+    <text class="t ds" x="676" y="224" font-weight="700" fill="#0f172a">画面：</text>
+    <text class="t ds" x="676" y="246">那些每周都要重做的</text>
+    <text class="t ds" x="676" y="266">活，不用你亲自盯了</text>
+  </g>
+
+  <!-- 底部 -->
+  <rect x="40" y="320" width="880" height="30" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="60" y="340" font-size="13.5">具体怎么搭自动化，是进阶的内容 —— <tspan font-weight="700" fill="#0f172a">今天先记住这个画面就好</tspan></text>
+</svg>

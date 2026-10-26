@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380" role="img" aria-label="GEO 诊断七步流程：确认品牌资料、建立问题集、选平台口径、记录提及、检查基建、分析竞品舆情、生成行动计划">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .n  { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    .st { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="380" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">GEO 诊断七步：每一步都要人确认一样东西</text>
+  <text class="t nt" x="30" y="55">不是问一句「我 GEO 怎么样」，而是先把口径谈定，再动手测</text>
+
+  <rect x="30" y="72" width="440" height="34" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <circle cx="52" cy="89" r="12" fill="#2563EB"/>
+  <text class="t n" x="52" y="94" text-anchor="middle">1</text>
+  <text class="t st" x="74" y="94">确认品牌与官方资料</text>
+  <text class="t ds" x="250" y="94">哪些是官方事实，哪些只是参考</text>
+
+  <rect x="30" y="112" width="440" height="34" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <circle cx="52" cy="129" r="12" fill="#2563EB"/>
+  <text class="t n" x="52" y="134" text-anchor="middle">2</text>
+  <text class="t st" x="74" y="134">建立用户真实问题集</text>
+  <text class="t ds" x="250" y="134">这些问题真的来自用户意图吗</text>
+
+  <rect x="30" y="152" width="440" height="34" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <circle cx="52" cy="169" r="12" fill="#2563EB"/>
+  <text class="t n" x="52" y="174" text-anchor="middle">3</text>
+  <text class="t st" x="74" y="174">选定平台与采样口径</text>
+  <text class="t ds" x="250" y="174">平台、次数、是否登录、哪一天</text>
+
+  <rect x="30" y="192" width="440" height="34" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <circle cx="52" cy="209" r="12" fill="#0EA5E9"/>
+  <text class="t n" x="52" y="214" text-anchor="middle">4</text>
+  <text class="t st" x="74" y="214">记录提及率与描述准确性</text>
+  <text class="t ds" x="250" y="214">每条结论能回到具体回答吗</text>
+
+  <rect x="30" y="232" width="440" height="34" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <circle cx="52" cy="249" r="12" fill="#0EA5E9"/>
+  <text class="t n" x="52" y="254" text-anchor="middle">5</text>
+  <text class="t st" x="74" y="254">检查官网、内容矩阵与权威来源</text>
+  <text class="t ds" x="264" y="254">事实有没有说错</text>
+
+  <rect x="30" y="272" width="440" height="34" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <circle cx="52" cy="289" r="12" fill="#0EA5E9"/>
+  <text class="t n" x="52" y="294" text-anchor="middle">6</text>
+  <text class="t st" x="74" y="294">分析竞品位次与舆情</text>
+  <text class="t ds" x="230" y="294">推荐位给了谁，为什么</text>
+
+  <rect x="30" y="312" width="440" height="34" rx="8" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <circle cx="52" cy="329" r="12" fill="#8B5CF6"/>
+  <text class="t n" x="52" y="334" text-anchor="middle">7</text>
+  <text class="t st" x="74" y="334">生成报告与分阶段行动计划</text>
+  <text class="t ds" x="250" y="334">先做哪一件，复测看什么</text>
+
+  <text class="t ok" x="30" y="370">口径没谈定就开测，等于测了个寂寞</text>
+</svg>

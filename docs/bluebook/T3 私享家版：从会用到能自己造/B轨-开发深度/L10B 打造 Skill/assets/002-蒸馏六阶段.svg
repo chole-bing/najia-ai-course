@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360" role="img" aria-label="知识蒸馏六阶段：整书理解、五个方向并行提取、三重验证、构造 Skill、建立链接、压力测试">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .n  { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    .st { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+  </style>
+
+  <rect width="520" height="360" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">蒸馏六阶段：先读骨架，再并行提取，然后筛选、构造、链接、测试</text>
+  <text class="t nt" x="30" y="55">阶段 0 是唯一「跳过会污染全局」的一步</text>
+
+  <rect x="30" y="72" width="460" height="38" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+  <circle cx="52" cy="91" r="12" fill="#B91C1C"/>
+  <text class="t n" x="52" y="96" text-anchor="middle">0</text>
+  <text class="t st" x="76" y="91">整书 / 整片理解</text>
+  <text class="t ds" x="222" y="91">主旨 · 论证链 · 术语定义 · 作者的局限与盲点</text>
+
+  <rect x="30" y="118" width="460" height="60" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <circle cx="52" cy="148" r="12" fill="#2563EB"/>
+  <text class="t n" x="52" y="153" text-anchor="middle">1</text>
+  <text class="t st" x="76" y="138">五个方向并行提取</text>
+  <text class="t ds" x="76" y="160">框架 · 原则 · 案例 · 反例 · 术语　—— 五个方向各扫一遍，互不干扰</text>
+  <text class="t ds" x="388" y="160" fill="#1D4ED8">反例最易漏</text>
+
+  <rect x="30" y="186" width="460" height="38" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <circle cx="52" cy="205" r="12" fill="#0EA5E9"/>
+  <text class="t n" x="52" y="210" text-anchor="middle">1.5</text>
+  <text class="t st" x="76" y="205">三重验证筛选</text>
+  <text class="t ds" x="216" y="205">跨域验证 · 预测力测试 · 独特性检验　不过就淘汰</text>
+
+  <rect x="30" y="232" width="460" height="38" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <circle cx="52" cy="251" r="12" fill="#0EA5E9"/>
+  <text class="t n" x="52" y="256" text-anchor="middle">2</text>
+  <text class="t st" x="76" y="251">构造 Skill</text>
+  <text class="t ds" x="180" y="251">触发条件 · 执行步骤 · 边界 · 质量验证标准</text>
+  <text class="t ds" x="404" y="251" fill="#0F766E">触发最难写</text>
+
+  <rect x="30" y="278" width="460" height="38" rx="8" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <circle cx="52" cy="297" r="12" fill="#8B5CF6"/>
+  <text class="t n" x="52" y="302" text-anchor="middle">4</text>
+  <text class="t st" x="76" y="297">建立链接</text>
+  <text class="t ds" x="170" y="297">依赖 · 对比 · 组合　—— 让一组 Skill 能被一起选用</text>
+
+  <rect x="30" y="324" width="460" height="28" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="52" cy="338" r="11" fill="#64748B"/>
+  <text class="t n" x="52" y="343" text-anchor="middle">5</text>
+  <text class="t st" x="76" y="343">压力测试</text>
+  <text class="t ds" x="170" y="343">诱饵测试（不该触发时忍得住）· 执行验证（给的不是正确废话）</text>
+
+  <text class="t no" x="30" y="368">只会测「能不能跑通」是远远不够的 —— 乱触发的代价远大于不触发</text>
+</svg>

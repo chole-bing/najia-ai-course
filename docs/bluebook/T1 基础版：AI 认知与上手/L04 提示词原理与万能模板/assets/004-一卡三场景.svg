@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-label="同一张模板卡只改变量位，变出请假、周报开头、会议改期三个场景">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .v   { font-size: 12.5px; font-weight: 700; fill: #b45309; }
+    .hd  { font-size: 12.5px; font-weight: 700; fill: #0f766e; }
+    .out { font-size: 12px; fill: #334155; }
+  </style>
+
+  <rect width="960" height="380" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">一张卡，变出三个场景</text>
+  <text class="t nt" x="40" y="68">验证模板好不好用只有一个标准：只改变量，能不能变出好几个场景</text>
+
+  <!-- 骨架 -->
+  <rect x="40" y="88" width="880" height="52" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text class="t hd" x="64" y="112">骨架（一个字不动）</text>
+  <text class="t ds" x="64" y="131">你是办公文书助手 → 写一段<tspan class="v">【文书类型】</tspan>发给<tspan class="v">【接收人】</tspan> → 说明<tspan class="v">【事由】</tspan>，语气<tspan class="v">【语气偏好】</tspan></text>
+
+  <!-- 三场景 -->
+  <g>
+    <rect x="40" y="158" width="280" height="164" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text class="t st" x="64" y="184">场景 1 · 请假</text>
+    <line x1="64" y1="196" x2="296" y2="196" stroke="#f1f5f9"/>
+    <text class="t ds" x="64" y="218">文书类型：请假申请</text>
+    <text class="t ds" x="64" y="238">接收人：直属领导</text>
+    <text class="t ds" x="64" y="258">事由：家事</text>
+    <text class="t ds" x="64" y="278">语气：正式不生硬</text>
+    <rect x="64" y="290" width="232" height="24" rx="6" fill="#f8fafc"/>
+    <text class="t out" x="76" y="307">→ 一份可直接发出的请假申请</text>
+
+    <rect x="340" y="158" width="280" height="164" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text class="t st" x="364" y="184">场景 2 · 周报开头</text>
+    <line x1="364" y1="196" x2="596" y2="196" stroke="#f1f5f9"/>
+    <text class="t ds" x="364" y="218">文书类型：周报开头段</text>
+    <text class="t ds" x="364" y="238">接收人：部门群</text>
+    <text class="t ds" x="364" y="258">事由：本周进度与风险</text>
+    <text class="t ds" x="364" y="278">语气：简洁</text>
+    <rect x="364" y="290" width="232" height="24" rx="6" fill="#f8fafc"/>
+    <text class="t out" x="376" y="307">→ 一段可直接粘贴的周报开头</text>
+
+    <rect x="640" y="158" width="280" height="164" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text class="t st" x="664" y="184">场景 3 · 会议改期</text>
+    <line x1="664" y1="196" x2="896" y2="196" stroke="#f1f5f9"/>
+    <text class="t ds" x="664" y="218">文书类型：会议改期通知</text>
+    <text class="t ds" x="664" y="238">接收人：参会同事</text>
+    <text class="t ds" x="664" y="258">事由：时间冲突</text>
+    <text class="t ds" x="664" y="278">语气：客气</text>
+    <rect x="664" y="290" width="232" height="24" rx="6" fill="#f8fafc"/>
+    <text class="t out" x="676" y="307">→ 一条可直接群发的通知</text>
+  </g>
+
+  <rect x="40" y="336" width="880" height="34" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="60" y="358" font-size="14">骨架一个字没动，只换了方括号里的词 —— <tspan font-weight="700" fill="#0f172a">这就是“一次写好、反复能用”</tspan></text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="提示词八级台阶：从把话说清楚到让提示词生成提示词，横向八级递进">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .lv  { font-size: 12px; font-weight: 700; fill: #2563eb; }
+    .nm  { font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11.5px; fill: #475569; }
+    .ar  { font-size: 13px; fill: #94a3b8; }
+  </style>
+
+  <rect width="960" height="500" fill="#ffffff"/>
+  <text class="t h1" x="40" y="42">提示词八级台阶：按需要一级一级加</text>
+  <text class="t nt" x="40" y="66">下面四步优化"一次交互"，后四步换结构与外壳 —— 不用一次全上，卡在哪一级就加哪一级</text>
+
+  <!-- 第一排 1-4 -->
+  <g>
+    <rect x="40" y="92" width="200" height="150" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <text class="t lv" x="60" y="118">第 1 级</text>
+    <text class="t nm" x="60" y="142">把话说清楚</text>
+    <text class="t ds" x="60" y="166">角色 · 身份背景</text>
+    <text class="t ds" x="60" y="184">我的数据</text>
+    <text class="t ds" x="60" y="202">输出格式</text>
+    <text class="t ds" x="60" y="228" fill="#0f766e" font-weight="700">收益最大的一级</text>
+
+    <rect x="266" y="92" width="200" height="150" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <text class="t lv" x="286" y="118">第 2 级</text>
+    <text class="t nm" x="286" y="142">给参考示例</text>
+    <text class="t ds" x="286" y="166">标准只可意会时</text>
+    <text class="t ds" x="286" y="184">别描述，直接给样例</text>
+    <text class="t ds" x="286" y="202">示例要覆盖边界</text>
+    <text class="t ds" x="286" y="228" fill="#0f766e" font-weight="700">对齐模糊口径</text>
+
+    <rect x="492" y="92" width="200" height="150" rx="10" fill="#ffffff" stroke="#0ea5e9" stroke-width="1.5"/>
+    <text class="t lv" x="512" y="118" fill="#0ea5e9">第 3 级</text>
+    <text class="t nm" x="512" y="142">让它一步步想</text>
+    <text class="t ds" x="512" y="166">多步推理的活</text>
+    <text class="t ds" x="512" y="184">先写过程再给结论</text>
+    <text class="t ds" x="512" y="202">错在哪一步能看见</text>
+    <text class="t ds" x="512" y="228" fill="#0f766e" font-weight="700">只对推理有增益</text>
+
+    <rect x="718" y="92" width="200" height="150" rx="10" fill="#ffffff" stroke="#0ea5e9" stroke-width="1.5"/>
+    <text class="t lv" x="738" y="118" fill="#0ea5e9">第 4 级</text>
+    <text class="t nm" x="738" y="142">让它调工具算</text>
+    <text class="t ds" x="738" y="166">金额 · 计数 · 日期差</text>
+    <text class="t ds" x="738" y="184">单位换算 · 精确统计</text>
+    <text class="t ds" x="738" y="202">思维链救不了的错</text>
+    <text class="t ds" x="738" y="228" fill="#0f766e" font-weight="700">模型不算，改用代码算</text>
+  </g>
+
+  <text class="t ar" x="242" y="172">›</text>
+  <text class="t ar" x="468" y="172">›</text>
+  <text class="t ar" x="694" y="172">›</text>
+
+  <!-- 换壳分隔 -->
+  <rect x="40" y="262" width="878" height="34" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="60" y="284" font-weight="700" fill="#0f172a">前四级：调"怎么给" —— 同一副骨架，一次交互内的优化　　　后四级：换壳 —— 换结构、加框架、交给模型代写</text>
+
+  <!-- 第二排 5-8 -->
+  <g>
+    <rect x="40" y="316" width="200" height="150" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5"/>
+    <text class="t lv" x="60" y="342" fill="#8b5cf6">第 5 级</text>
+    <text class="t nm" x="60" y="366">拆成子任务</text>
+    <text class="t ds" x="60" y="390">对齐频道 → 写大纲</text>
+    <text class="t ds" x="60" y="408">逐个击破 → 总结收尾</text>
+    <text class="t ds" x="60" y="426">每步产出可检查</text>
+    <text class="t ds" x="60" y="452" fill="#0f766e" font-weight="700">可控 · 可核查 · 更准</text>
+
+    <rect x="266" y="316" width="200" height="150" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5"/>
+    <text class="t lv" x="286" y="342" fill="#8b5cf6">第 6 级</text>
+    <text class="t nm" x="286" y="366">套系统框架</text>
+    <text class="t ds" x="286" y="390">ICIO 四栏：交成果</text>
+    <text class="t ds" x="286" y="408">CRISPE 多两栏</text>
+    <text class="t ds" x="286" y="426">口吻 + 多套备选</text>
+    <text class="t ds" x="286" y="452" fill="#0f766e" font-weight="700">把缺省项显性化</text>
+
+    <rect x="492" y="316" width="200" height="150" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5"/>
+    <text class="t lv" x="512" y="342" fill="#8b5cf6">第 7 级</text>
+    <text class="t nm" x="512" y="366">让结构承载信息</text>
+    <text class="t ds" x="512" y="390">标题层级代替标签</text>
+    <text class="t ds" x="512" y="408">层级就是边界信号</text>
+    <text class="t ds" x="512" y="426">从一段话变一份文档</text>
+    <text class="t ds" x="512" y="452" fill="#0f766e" font-weight="700">可维护 · 可回滚</text>
+
+    <rect x="718" y="316" width="200" height="150" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5"/>
+    <text class="t lv" x="738" y="342" fill="#8b5cf6">第 8 级</text>
+    <text class="t nm" x="738" y="366">让提示词写提示词</text>
+    <text class="t ds" x="738" y="390">只写粗糙那一句</text>
+    <text class="t ds" x="738" y="408">按固定管道补全栏位</text>
+    <text class="t ds" x="738" y="426">产出骨架统一可复制</text>
+    <text class="t ds" x="738" y="452" fill="#b91c1c" font-weight="700">只是起手式，要人工审校</text>
+  </g>
+
+  <text class="t ar" x="242" y="396">›</text>
+  <text class="t ar" x="468" y="396">›</text>
+  <text class="t ar" x="694" y="396">›</text>
+</svg>

@@ -15,11 +15,11 @@ import PixelIconSprite from "./PixelIconSprite.vue";
             WorkBuddy能干嘛？一套以真实工作为主线的WorkBuddy实践路径。带你从0到1先用起来，再从1到100把每次成功沉淀为可复用的工作系统，真正把AI变成生产力！
           </p>
           <div class="wb-hero__actions">
-            <a class="wb-button wb-button--primary" href="/bluebook/">
-              <span>开始阅读</span>
+            <a class="wb-button wb-button--primary" href="/course/">
+              <span>从课程体系开始</span>
               <PixelIcon name="arrow-right" />
             </a>
-            <a class="wb-button wb-button--outline" href="/reading-guide">查看阅读路线</a>
+            <a class="wb-button wb-button--outline" href="/bluebook/">直接读 28 章</a>
           </div>
         </div>
 
@@ -39,7 +39,7 @@ import PixelIconSprite from "./PixelIconSprite.vue";
           </span>
           <div class="wb-hero__metrics" aria-label="教学内容规模">
             <span><b>28</b> CHAPTERS</span>
-            <span><b>4</b> PARTS</span>
+            <span><b>4</b> TIERS</span>
             <span><b>∞</b> WORKFLOWS</span>
           </div>
         </div>
@@ -68,53 +68,53 @@ import PixelIconSprite from "./PixelIconSprite.vue";
     <section class="wb-section wb-reading" aria-labelledby="wb-reading-title">
       <div class="wb-section__heading">
         <div>
-          <p class="wb-pixel-label">READING PATH / 01—04</p>
-          <h2 id="wb-reading-title">四段路径，按你的目标进入</h2>
+          <p class="wb-pixel-label">LEARNING PATH / T1—T4</p>
+          <h2 id="wb-reading-title">四档递进，按你的起点进入</h2>
         </div>
-        <p>从个人上手到组织落地，循序渐进，构建你的 WorkBuddy 工作系统。</p>
+        <p>从零基础认知入门，到能让 AI 自己干活，再到能自己开发 Agent，最后落到组织级系统。</p>
       </div>
 
       <div class="wb-reading-grid">
-        <a class="wb-reading-card" href="/bluebook/第一篇%20使用手册：先把%20WorkBuddy%20用起来/">
+        <a class="wb-reading-card" href="/course/t1">
           <span class="wb-reading-card__icon"><PixelIcon name="user" /></span>
           <span class="wb-reading-card__content">
-            <small>PART 01 · CH. 01—11</small>
-            <strong>从 0 到 1：先把 WorkBuddy 用起来</strong>
-            <span>安装、界面、第一个任务、Skill、连接器、API 与自动化。</span>
-            <em><b>新手推荐</b><b>先完成一项任务</b></em>
+            <small>TIER 01 · 基础版</small>
+            <strong>认识与上手：做出第一件成品</strong>
+            <span>认识 AI、选择 AI、上手 AI、讲清 AI，再用它干成一件真实的活。</span>
+            <em><b>零基础可入</b><b>全程零编程</b></em>
           </span>
           <PixelIcon name="arrow-right" class="wb-reading-card__arrow" />
         </a>
 
-        <a class="wb-reading-card" href="/bluebook/第二篇%20案例篇：从一项任务到一支%20AI%20团队/">
+        <a class="wb-reading-card" href="/course/t2">
           <span class="wb-reading-card__icon"><PixelIcon name="briefcase" /></span>
           <span class="wb-reading-card__content">
-            <small>PART 02 · CH. 12—22</small>
-            <strong>进入真实案例：让任务开始流动</strong>
-            <span>办公、文件、远程、资讯、知识、会议、投资和内容增长。</span>
-            <em><b>11 个案例</b><b>任务驱动</b></em>
+            <small>TIER 02 · 进阶版</small>
+            <strong>全功能与行业工作流</strong>
+            <span>让输出可控，把重复劳动交给自动化，跑通三条行业工作流。</span>
+            <em><b>输出可控</b><b>自动化任务</b></em>
           </span>
           <PixelIcon name="arrow-right" class="wb-reading-card__arrow" />
         </a>
 
-        <a class="wb-reading-card" href="/bluebook/第三篇%20进阶篇：把案例变成自己的工作系统/">
+        <a class="wb-reading-card" href="/course/t3">
           <span class="wb-reading-card__icon"><PixelIcon name="sitemap" /></span>
           <span class="wb-reading-card__content">
-            <small>PART 03 · CH. 23—26</small>
-            <strong>把案例变成可复用的工作系统</strong>
-            <span>打造 Skill、多 Agent 系统设计与可靠的自动化工作流。</span>
-            <em><b>系统进阶</b><b>可靠自动化</b></em>
+            <small>TIER 03 · 私享家版</small>
+            <strong>工程底座与双轨专精</strong>
+            <span>上下文、任务、可靠性、评测打底，再选 A 轨行业场景或 B 轨系统底层。</span>
+            <em><b>能自己造</b><b>A / B 双轨</b></em>
           </span>
           <PixelIcon name="arrow-right" class="wb-reading-card__arrow" />
         </a>
 
-        <a class="wb-reading-card" href="/bluebook/第四篇%20岗位与行业落地/">
+        <a class="wb-reading-card" href="/course/t4">
           <span class="wb-reading-card__icon"><PixelIcon name="users" /></span>
           <span class="wb-reading-card__content">
-            <small>PART 04 · CH. 27—28</small>
-            <strong>落到岗位与行业，组建 AI 团队</strong>
-            <span>从通用能力出发，设计适合不同岗位和行业的工作流。</span>
-            <em><b>团队落地</b><b>行业路线</b></em>
+            <small>TIER 04 · 擒龙尊享版</small>
+            <strong>组织级系统落地</strong>
+            <span>诊断、开发、部署、运维四阶段，把个人工作流升级为组织级系统。</span>
+            <em><b>项目制</b><b>面向组织</b></em>
           </span>
           <PixelIcon name="arrow-right" class="wb-reading-card__arrow" />
         </a>

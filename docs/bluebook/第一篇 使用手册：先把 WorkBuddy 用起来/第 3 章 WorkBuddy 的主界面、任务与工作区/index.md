@@ -1,5 +1,9 @@
 # 第 3 章 WorkBuddy 的主界面、任务与工作区
 
+::: tip 课程定位 · T1 基础版 L05 ／ T2 进阶版 L07
+对应 [[[[T1-L05 WorkBuddy 初见：装好它，跑通第一件事](../../T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L05%20WorkBuddy%20%E5%88%9D%E8%A7%81/) WorkBuddy 初见：装好它，跑通第一件事](../../T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L05%20WorkBuddy%20%E5%88%9D%E8%A7%81/) WorkBuddy 初见：安装、界面与第一个任务](../../T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L05%20WorkBuddy%20%E5%88%9D%E8%A7%81/) WorkBuddy 初见：安装、界面与第一个任务](../../T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L05%20WorkBuddy%20%E5%88%9D%E8%A7%81/)、[T2-L07 主界面、任务与工作区](../../T2%20%E8%BF%9B%E9%98%B6%E7%89%88%EF%BC%9A%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%8F%AF%E6%8E%A7%E8%BE%93%E5%87%BA/L07%20%E4%B8%BB%E7%95%8C%E9%9D%A2%E3%80%81%E4%BB%BB%E5%8A%A1%E4%B8%8E%E5%B7%A5%E4%BD%9C%E5%8C%BA/)；T3 合班 L01／L04 可回查。
+:::
+
 WorkBuddy 主界面可以理解为三个区域：左侧（侧边栏）管理任务，中间（对话区）下达和追踪任务，右侧（结果区）查看文件、变更、预览和最终产物。
 
 ![](assets/001_image_MuLCbdPyDo.png)

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="四种编排模式：串行、并行、看板、汇聚">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .m  { font-size: 13px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .n  { font-size: 11px; font-weight: 700; }
+  </style>
+
+  <rect width="520" height="300" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">四种编排模式</text>
+  <text class="t nt" x="30" y="53">编排只回答一件事：这些角色按什么次序被叫起来</text>
+
+  <text class="t m" x="30" y="86">串行</text>
+  <text class="t ds" x="30" y="103">上一个的输出是下一个的输入</text>
+  <rect x="30" y="112" width="66" height="30" rx="6" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t n" x="50" y="131" fill="#1D4ED8">A</text>
+  <path d="M100 127 L118 127" stroke="#94A3B8" stroke-width="1.4"/>
+  <rect x="122" y="112" width="66" height="30" rx="6" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t n" x="142" y="131" fill="#1D4ED8">B</text>
+  <path d="M192 127 L210 127" stroke="#94A3B8" stroke-width="1.4"/>
+  <rect x="214" y="112" width="66" height="30" rx="6" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t n" x="234" y="131" fill="#1D4ED8">C</text>
+  <text class="t ds" x="296" y="131" fill="#0F766E">稳：每一步都能被验收</text>
+
+  <text class="t m" x="30" y="168">并行</text>
+  <text class="t ds" x="30" y="185">子任务真互不依赖才能并</text>
+  <rect x="30" y="194" width="76" height="30" rx="6" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t n" x="50" y="213" fill="#7C3AED">素材</text>
+  <rect x="30" y="230" width="76" height="30" rx="6" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t n" x="50" y="249" fill="#7C3AED">剪辑准备</text>
+  <path d="M110 209 L142 209 L142 227" fill="none" stroke="#0EA5E9" stroke-width="1.4"/>
+  <path d="M110 245 L142 245 L142 227" fill="none" stroke="#0EA5E9" stroke-width="1.4"/>
+  <circle cx="142" cy="227" r="4" fill="#0EA5E9"/>
+  <text class="t ds" x="158" y="231" fill="#0EA5E9">汇合点</text>
+  <text class="t ds" x="234" y="222">快：等待时间被压掉</text>
+  <text class="t ds" x="234" y="242" fill="#C2410C">前提：有依赖还并行必打架</text>
+
+  <text class="t m" x="30" y="288">看板</text>
+  <text class="t ds" x="112" y="288">不预排顺序，料齐谁先动</text>
+  <text class="t m" x="316" y="288">汇聚</text>
+  <text class="t ds" x="378" y="288">末尾合并，规则要先定</text>
+</svg>

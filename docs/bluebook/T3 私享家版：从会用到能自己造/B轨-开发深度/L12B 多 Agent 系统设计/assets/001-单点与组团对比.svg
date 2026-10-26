@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-label="单点与组团六个维度对照">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .hd { font-size: 13px; font-weight: 700; fill: #0F172A; }
+    .kk { font-size: 11.5px; fill: #64748B; }
+    .l  { font-size: 12px; fill: #475569; }
+    .v  { font-size: 12px; font-weight: 700; }
+    .nt { font-size: 12px; fill: #64748B; }
+  </style>
+
+  <rect width="520" height="330" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">同一个活，交给一个还是交给一队</text>
+  <text class="t nt" x="30" y="53">值钱的是中间三行 —— 上下文、工具权限、复核独立</text>
+
+  <rect x="30" y="70" width="110" height="30" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t kk" x="46" y="89">维度</text>
+  <rect x="144" y="70" width="160" height="30" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text class="t hd" x="160" y="89">单执行体</text>
+  <rect x="308" y="70" width="182" height="30" rx="6" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t hd" x="324" y="89" fill="#1D4ED8">组团（多执行体）</text>
+
+  <rect x="30" y="104" width="460" height="26" rx="4" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text class="t l" x="46" y="121">上下文</text>
+  <text class="t l" x="160" y="121">全部信息塞在一条链</text>
+  <text class="t v" x="324" y="121" fill="#1D4ED8">角色只拿必要那一块</text>
+
+  <rect x="30" y="134" width="460" height="26" rx="4" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t l" x="46" y="151">工具与权限</text>
+  <text class="t l" x="160" y="151">同一组权限</text>
+  <text class="t v" x="324" y="151" fill="#1D4ED8">可按角色隔离</text>
+
+  <rect x="30" y="164" width="460" height="26" rx="4" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text class="t l" x="46" y="181">质量检查</text>
+  <text class="t l" x="160" y="181">自己生成、自己检查</text>
+  <text class="t v" x="324" y="181" fill="#1D4ED8">设独立复核者</text>
+
+  <rect x="30" y="194" width="460" height="26" rx="4" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t l" x="46" y="211">执行方式</text>
+  <text class="t l" x="160" y="211">串行一路跑到底</text>
+  <text class="t l" x="324" y="211">并行或接力，看依赖</text>
+
+  <rect x="30" y="224" width="460" height="26" rx="4" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text class="t l" x="46" y="241">代价</text>
+  <text class="t l" x="160" y="241">成本较低</text>
+  <text class="t l" x="324" y="241" fill="#C2410C">协调与调用更多，错误会跨角色传播</text>
+
+  <rect x="30" y="254" width="460" height="26" rx="4" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text class="t l" x="46" y="271">适合</text>
+  <text class="t l" x="160" y="271">改一封邮件、总结一份文档</text>
+  <text class="t l" x="324" y="271">判断与表达要分开、要有人把关的活</text>
+
+  <text class="t nt" x="30" y="308">价值来自专业分工、并行、权限隔离和独立复核 —— 不来自角色数量</text>
+</svg>

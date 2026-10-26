@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" width="520" height="250" role="img" aria-label="断点续跑五步流程：新建会话、读进度文件、AI复述四问、确认放行、推进并回写">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .b  { font-size: 12.5px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+  </style>
+
+  <rect width="520" height="250" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">断点续跑：五步，十分钟</text>
+  <text class="t nt" x="30" y="55">第三步是整套方法里最容易被跳过的一步，但它把纠错成本从几十分钟降到两分钟</text>
+
+  <!-- 五个步骤 -->
+  <rect x="30" y="72" width="88" height="70" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t b" x="42" y="94">1 新建会话</text>
+  <text class="t ds" x="42" y="113">干净的空对话</text>
+  <text class="t ds" x="42" y="129">不翻旧记录</text>
+
+  <line x1="120" y1="107" x2="134" y2="107" stroke="#2563EB" stroke-width="1.6"/>
+  <polygon points="134,107 129,103 129,111" fill="#2563EB"/>
+
+  <rect x="138" y="72" width="88" height="70" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t b" x="150" y="94">2 读进度文件</text>
+  <text class="t ds" x="150" y="113">给文件名，或把</text>
+  <text class="t ds" x="150" y="129">正文整段贴进去</text>
+
+  <line x1="228" y1="107" x2="242" y2="107" stroke="#2563EB" stroke-width="1.6"/>
+  <polygon points="242,107 237,103 237,111" fill="#2563EB"/>
+
+  <rect x="246" y="72" width="88" height="70" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t b" x="258" y="94">3 AI 复述</text>
+  <text class="t ds" x="258" y="113">状态 / 问题 /</text>
+  <text class="t ds" x="258" y="129">下一步 + 判定</text>
+
+  <line x1="336" y1="107" x2="350" y2="107" stroke="#2563EB" stroke-width="1.6"/>
+  <polygon points="350,107 345,103 345,111" fill="#2563EB"/>
+
+  <rect x="354" y="72" width="88" height="70" rx="8" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text class="t b" x="366" y="94">4 你确认</text>
+  <text class="t ds" x="366" y="113">复述对了才放行</text>
+  <text class="t ds" x="366" y="129">错了当场纠</text>
+
+  <rect x="452" y="72" width="38" height="70" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t b" x="461" y="94">5</text>
+  <text class="t b" x="461" y="112">推进</text>
+  <text class="t b" x="461" y="130">回写</text>
+
+  <!-- 指令句式 -->
+  <rect x="30" y="160" width="460" height="52" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t ds" x="46" y="181" font-weight="700" fill="#0F172A">指令句式（固定三段）：读哪份文件 → 继续哪个里程碑 → 先复述什么</text>
+  <text class="t ds" x="46" y="202">「请读取《项目名-进度.md》，然后继续里程碑 M3。开始前，先复述当前状态、当前问题，以及下一步和它的完成判定。」</text>
+
+  <text class="t ds" x="30" y="232" fill="#0F766E">复述这一步同时在检验你的进度文件：复述不出来，说明那一栏写得太虚；复述出来的不是你想要的，说明判定没写清</text>
+  <text class="t ds" x="30" y="248" fill="#B91C1C">跳过复述 = 把纠错成本从两分钟抬到几十分钟，外加一个已经被污染的成果文件</text>
+</svg>

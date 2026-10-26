@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 350" width="520" height="350" role="img" aria-label="角色契约骨架六栏：Role、Profile、Skills、Rules、Workflow、Initialization">
+  <style>
+    .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .h2 { font-size: 12px; fill: #64748B; }
+    .bt { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .en { font-size: 10.5px; fill: #94A3B8; }
+    .q  { font-size: 11.5px; fill: #334155; }
+    .n  { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    .bad{ font-size: 11.5px; fill: #B91C1C; }
+  </style>
+  <rect width="520" height="350" fill="#FFFFFF"/>
+
+  <text class="t h1" x="24" y="30">角色契约骨架</text>
+  <text class="t h2" x="24" y="50">母版只有一副 —— 换的是内容，骨架不动</text>
+
+  <!-- Role -->
+  <rect x="24" y="66" width="290" height="34" rx="8" fill="#0F172A"/>
+  <text class="t bt" x="40" y="88" fill="#FFFFFF"># Role</text>
+  <text class="t en" x="100" y="88" fill="#94A3B8">角色名称，全局生效</text>
+
+  <line x1="169" y1="100" x2="169" y2="112" stroke="#94A3B8" stroke-width="1.5"/>
+
+  <!-- Profile -->
+  <rect x="24" y="114" width="290" height="70" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t bt" x="40" y="134" fill="#2563EB">## Profile</text>
+  <text class="t en" x="130" y="134">身份档案</text>
+  <text class="t q" x="40" y="152">Author 提示词作者名，保护原作权益</text>
+  <text class="t q" x="40" y="167">Version 版本号，改坏了能回滚</text>
+  <text class="t q" x="40" y="180">Language 默认语言　Description 一两句角色概览</text>
+
+  <line x1="169" y1="184" x2="169" y2="196" stroke="#94A3B8" stroke-width="1.5"/>
+
+  <!-- Skills -->
+  <rect x="24" y="198" width="290" height="48" rx="8" fill="#F0F9FF" stroke="#0EA5E9"/>
+  <text class="t bt" x="40" y="218" fill="#0EA5E9">### Skills</text>
+  <text class="t q" x="40" y="236">这个角色会做什么 —— 写到能转成一个动作</text>
+
+  <line x1="169" y1="246" x2="169" y2="258" stroke="#94A3B8" stroke-width="1.5"/>
+
+  <!-- Rules -->
+  <rect x="24" y="260" width="290" height="46" rx="8" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t bt" x="40" y="280" fill="#8B5CF6">## Rules</text>
+  <text class="t q" x="40" y="298">只写能用「是 / 否」验证的硬约束</text>
+
+  <!-- 右侧：Workflow + Initialization -->
+  <rect x="330" y="66" width="166" height="112" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t bt" x="346" y="88">## Workflow</text>
+  <text class="t q" x="346" y="106">执行顺序</text>
+  <text class="t q" x="346" y="122">1. 第一步做什么</text>
+  <text class="t q" x="346" y="138">2. 第二步做什么</text>
+  <text class="t q" x="346" y="158">有序的任务比无限定的输出整齐</text>
+
+  <rect x="330" y="190" width="166" height="116" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t bt" x="346" y="212">## Initialization</text>
+  <text class="t q" x="346" y="230">开场行为约定</text>
+  <text class="t q" x="346" y="246">问候 → 自我介绍</text>
+  <text class="t q" x="346" y="262">→ 介绍工作流</text>
+  <text class="t q" x="346" y="284">每次体验都稳定可预期，</text>
+  <text class="t q" x="346" y="300">这是角色扮演的通用收尾</text>
+
+  <!-- 底部两条警告 -->
+  <rect x="24" y="316" width="472" height="22" rx="6" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t bad" x="38" y="332">最易填坏：Skills 写成形容词（「精通各种知识」）—— 模型无法执行　｜　母版里绝不能留上一份角色的残留</text>
+</svg>

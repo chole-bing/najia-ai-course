@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-label="进度文件四问结构：当前状态、当前问题、下一步、决策记录">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .q  { font-size: 13.5px; font-weight: 700; fill: #1D4ED8; }
+    .c  { font-size: 13px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+  </style>
+
+  <rect width="520" height="330" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="36">进度文件四问：一份文件，四行就够</text>
+  <text class="t nt" x="30" y="57">前三栏是当下状态（一直变），第四栏是历史（只追加不修改）</text>
+
+  <rect x="30" y="74" width="460" height="42" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t q" x="46" y="93">我们在哪</text>
+  <text class="t c" x="130" y="93">当前状态</text>
+  <text class="t ds" x="240" y="93">哪些里程碑已完成、哪个进行中、到百分之几</text>
+  <text class="t ds" x="46" y="110" fill="#B91C1C">写到里程碑粒度：「已完成 M1、M2；M3 进行中，预算估算完成 2/3」而不是「做了点分析」</text>
+
+  <rect x="30" y="122" width="460" height="42" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t q" x="46" y="141">卡在哪</text>
+  <text class="t c" x="130" y="141">当前问题</text>
+  <text class="t ds" x="240" y="141">一句最具体的当前障碍，需要谁拍板就写谁</text>
+  <text class="t ds" x="46" y="158" fill="#B91C1C">越具体越好：「售后回访专项预算来源还没定：走客服预算还是申请专项经费」</text>
+
+  <rect x="30" y="170" width="460" height="46" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t q" x="46" y="189">下一步做什么</text>
+  <text class="t c" x="130" y="189">下一步</text>
+  <text class="t ds" x="240" y="189">只写一条，且必须带完成判定</text>
+  <text class="t ds" x="46" y="206">判定 = 能拿出什么 + 数量 + 验收句</text>
+  <text class="t ds" x="46" y="212" fill="#0F766E">写两条，续跑时就得替你选；AI 会替你选，选的未必是你想的</text>
+
+  <rect x="30" y="222" width="460" height="42" rx="8" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text class="t q" x="46" y="241">之前怎么决定的</text>
+  <text class="t c" x="160" y="241">决策记录</text>
+  <text class="t ds" x="250" y="241">日期 + 决定了什么 + 因为什么</text>
+  <text class="t ds" x="46" y="258" fill="#7C3AED">只记被否掉的决定：正向决定能推出来，被否的理由推不出来</text>
+
+  <text class="t ds" x="30" y="292">收尾动作固定三句：哪个里程碑完成了 · 下一步变成什么 · 路上做了什么新决定（带日期和理由）</text>
+  <text class="t ds" x="30" y="312" fill="#B91C1C">不过度回写的话，下次读到的是过期文件 —— 而你不会发现它过期，因为格式摆在那里看着挺完整</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="幻觉的三种来源与对症下药：知识型幻觉靠联网检索或喂资料，材料型幻觉靠要求标出处并允许回答无法确认，推演型幻觉靠拆成分步写">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 20px; font-weight: 700; fill: #0f172a; }
+    .h2  { font-size: 13px; fill: #64748b; }
+    .hd  { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .ty  { font-size: 14.5px; font-weight: 700; }
+    .ds  { font-size: 12.5px; fill: #334155; }
+    .rx  { font-size: 12.5px; fill: #0f172a; }
+    .nm  { font-size: 13px; font-weight: 700; fill: #ffffff; }
+    .lc  { font-size: 12.5px; fill: #b45309; }
+  </style>
+
+  <rect width="960" height="470" fill="#ffffff"/>
+  <text class="t h1" x="40" y="42">幻觉的三种来源，三种药</text>
+  <text class="t h2" x="40" y="66">“它编了”背后至少藏着三种不同的病—— 先分辨属于哪一种，再决定怎么治</text>
+
+  <!-- 表头 -->
+  <rect x="40" y="88" width="880" height="34" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text class="t hd" x="60" y="110">幻觉类型</text>
+  <text class="t hd" x="250" y="110">机制</text>
+  <text class="t hd" x="520" y="110">典型表现</text>
+  <text class="t hd" x="740" y="110">对症的药</text>
+
+  <!-- 第 1 行 -->
+  <rect x="40" y="132" width="880" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="40" y="132" width="5" height="96" rx="2.5" fill="#2563eb"/>
+  <text class="t ty" x="60" y="156" fill="#2563eb">知识型</text>
+  <text class="t ds" x="250" y="156">训练语料里根本没有，</text>
+  <text class="t ds" x="250" y="176">或者语料到某个时间就截止了</text>
+  <text class="t ds" x="520" y="156">问它昨天的事，它给一个</text>
+  <text class="t ds" x="520" y="176">“看起来很像”的答案</text>
+  <text class="t rx" x="740" y="156" font-weight="700">接上联网检索</text>
+  <text class="t rx" x="740" y="176">或直接喂给它资料</text>
+  <text class="t lc" x="740" y="202">只有这一种能靠联网解决</text>
+
+  <!-- 第 2 行 -->
+  <rect x="40" y="238" width="880" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="40" y="238" width="5" height="96" rx="2.5" fill="#0ea5e9"/>
+  <text class="t ty" x="60" y="262" fill="#0369a1">材料型</text>
+  <text class="t ds" x="250" y="262">你给的资料里没写，</text>
+  <text class="t ds" x="250" y="282">而它不愿说“我不知道”</text>
+  <text class="t ds" x="520" y="262">你上传一份报告让总结，</text>
+  <text class="t ds" x="520" y="282">它补出原文没有的数据</text>
+  <text class="t rx" x="740" y="262" font-weight="700">要求“标注在原文位置”</text>
+  <text class="t rx" x="740" y="282">并允许它回答“无法确认”</text>
+  <text class="t lc" x="740" y="308">这一种必须先把材料给它</text>
+
+  <!-- 第 3 行 -->
+  <rect x="40" y="344" width="880" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="40" y="344" width="5" height="96" rx="2.5" fill="#8b5cf6"/>
+  <text class="t ty" x="60" y="368" fill="#6d28d9">推演型</text>
+  <text class="t ds" x="250" y="368">推理链中间某一步崩了，</text>
+  <text class="t ds" x="250" y="388">但整段表述依然流畅</text>
+  <text class="t ds" x="520" y="368">多步推理、精确计算，</text>
+  <text class="t ds" x="520" y="388">最后一步悄悄错了</text>
+  <text class="t rx" x="740" y="368" font-weight="700">拆成分步写</text>
+  <text class="t rx" x="740" y="388">或让它先给中间过程</text>
+  <text class="t lc" x="740" y="414">这一种只能靠拆步骤挡住</text>
+
+  <!-- 结论 -->
+  <rect x="40" y="448" width="880" height="0" fill="none"/>
+  <text class="t ds" x="40" y="458" font-size="13.5" font-weight="700" fill="#0f172a">连着换五轮提示词都没用，通常是因为药不对症 —— 先认类型，再选办法。</text>
+</svg>

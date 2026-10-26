@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="坏问法与好问法对比：同一个任务两种问法，输出差一整档">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .bd  { font-size: 14px; font-weight: 700; fill: #b91c1c; }
+    .gd  { font-size: 14px; font-weight: 700; fill: #0f766e; }
+    .code{ font-family: Consolas, Menlo, monospace; font-size: 13px; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .out { font-size: 12.5px; fill: #334155; }
+  </style>
+
+  <rect width="960" height="400" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">同一件事，两种问法，输出差一整档</text>
+  <text class="t nt" x="40" y="68">先看结果，不讲道理</text>
+
+  <!-- 左：坏问法 -->
+  <rect x="40" y="90" width="420" height="246" rx="12" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t bd" x="64" y="120">坏问法</text>
+  <rect x="64" y="134" width="372" height="44" rx="8" fill="#ffffff" stroke="#fecaca"/>
+  <text class="t code" x="80" y="162">帮我写个请假条</text>
+
+  <text class="t ds" x="64" y="204" font-weight="700" fill="#0f172a">出来的是什么：</text>
+  <rect x="64" y="216" width="372" height="88" rx="8" fill="#ffffff" stroke="#f1f5f9"/>
+  <text class="t out" x="80" y="240">尊敬的领导：</text>
+  <text class="t out" x="80" y="262">我因______，需要请假______天，</text>
+  <text class="t out" x="80" y="284">望批准。</text>
+  <text class="t ds" x="80" y="300" fill="#b91c1c">空格还得你自己填</text>
+
+  <!-- 右：好问法 -->
+  <rect x="500" y="90" width="420" height="246" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text class="t gd" x="524" y="120">好问法</text>
+  <rect x="524" y="134" width="372" height="118" rx="8" fill="#ffffff" stroke="#ccfbf1"/>
+  <text class="t code" x="540" y="158">你是帮我处理日常办公文书的助手。</text>
+  <text class="t code" x="540" y="180">帮我写一段请假申请，发给直属领导。</text>
+  <text class="t code" x="540" y="202">要求：明天上午因家事请假半天；</text>
+  <text class="t code" x="540" y="224">语气正式但不生硬；三句话以内，</text>
+  <text class="t code" x="540" y="246">微信上能直接发。</text>
+
+  <text class="t ds" x="524" y="276" font-weight="700" fill="#0f172a">出来的是什么：</text>
+  <rect x="524" y="288" width="372" height="34" rx="8" fill="#ffffff" stroke="#ccfbf1"/>
+  <text class="t out" x="540" y="310" fill="#0f766e">能直接发出去的成品</text>
+
+  <!-- 结论 -->
+  <rect x="40" y="352" width="880" height="34" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="60" y="374" font-size="14">问的是同一件事 —— 差别不在运气，<tspan font-weight="700" fill="#0f172a">在你怎么问</tspan></text>
+</svg>

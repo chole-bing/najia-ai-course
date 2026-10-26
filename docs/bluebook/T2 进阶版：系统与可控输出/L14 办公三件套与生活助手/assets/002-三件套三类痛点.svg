@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 268" width="520" height="268" role="img" aria-label="三件套三类痛点对比：写得太顺不等于能用，图表漂亮不等于回答了问题，页面漂亮不等于有决策">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .bt  { font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11.5px; fill: #475569; }
+    .vs  { font-size: 15px; font-weight: 700; fill: #8b5cf6; }
+  </style>
+
+  <rect width="520" height="268" fill="#ffffff"/>
+  <text class="t h" x="20" y="28">写得太顺，不等于能用</text>
+  <text class="t sub" x="20" y="48">三件套各有各的翻车方式，问题都不在"AI 不会做"</text>
+
+  <!-- 行 1：Word -->
+  <g>
+    <rect x="20" y="66" width="205" height="56" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+    <text class="t bt" x="32" y="86">万能模板</text>
+    <text class="t ds" x="32" y="104">句句通顺、看不出是谁写的</text>
+
+    <rect x="243" y="82" width="34" height="24" rx="6" fill="#f5f3ff" stroke="#ddd6fe"/>
+    <text class="t vs" x="260" y="99" text-anchor="middle">VS</text>
+
+    <rect x="295" y="66" width="205" height="56" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text class="t bt" x="307" y="86">结构稳定的初稿</text>
+    <text class="t ds" x="307" y="104">语气一致、可继续改</text>
+  </g>
+
+  <!-- 行 2：Excel -->
+  <g>
+    <rect x="20" y="136" width="205" height="56" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+    <text class="t bt" x="32" y="156">精致的无用图表</text>
+    <text class="t ds" x="32" y="174">看着专业，没回答任何问题</text>
+
+    <rect x="243" y="152" width="34" height="24" rx="6" fill="#f5f3ff" stroke="#ddd6fe"/>
+    <text class="t vs" x="260" y="169" text-anchor="middle">VS</text>
+
+    <rect x="295" y="136" width="205" height="56" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text class="t bt" x="307" y="156">先定业务问题</text>
+    <text class="t ds" x="307" y="174">口径明确、数字能回溯</text>
+  </g>
+
+  <!-- 行 3：PPT -->
+  <g>
+    <rect x="20" y="206" width="205" height="56" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+    <text class="t bt" x="32" y="226">一堆高级感空话</text>
+    <text class="t ds" x="32" y="244">页面越漂亮，越掩盖逻辑</text>
+
+    <rect x="243" y="222" width="34" height="24" rx="6" fill="#f5f3ff" stroke="#ddd6fe"/>
+    <text class="t vs" x="260" y="239" text-anchor="middle">VS</text>
+
+    <rect x="295" y="206" width="205" height="56" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text class="t bt" x="307" y="226">一条决策叙事线</text>
+    <text class="t ds" x="307" y="244">给谁看、听完拍什么板</text>
+  </g>
+</svg>

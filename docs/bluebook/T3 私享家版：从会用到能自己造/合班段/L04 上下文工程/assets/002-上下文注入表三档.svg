@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-label="上下文注入表三档分类：必给、可选给、不给，每档带理由">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="330" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">信息分级注入：必给 / 可选给 / 不给</text>
+  <text class="t nt" x="30" y="55">喂之前先分类，喂的时候不出错 —— 每一条都要写给的理由或不给的理由</text>
+
+  <rect x="30" y="72" width="460" height="70" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t g" x="46" y="96">必给 · 缺一不可</text>
+  <text class="t ds" x="46" y="117">角色（用什么口吻）　·　任务（产出什么）　·　关键事实（这次真正的靶子）</text>
+  <text class="t ds" x="46" y="135" fill="#1D4ED8">少了任何一样，它只能从通用知识里编</text>
+
+  <rect x="30" y="150" width="460" height="70" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t g" x="46" y="174">可选给 · 按需才给</text>
+  <text class="t ds" x="46" y="195">背景　·　示例　·　格式要求</text>
+  <text class="t ds" x="46" y="213" fill="#0F766E">不是「可有可无」，判断标准是：这次任务用不用得上</text>
+
+  <rect x="30" y="228" width="460" height="70" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text class="t g" x="46" y="252">不给 · 占位置不干活</text>
+  <text class="t ds" x="46" y="273">无关信息　·　该外置的长资料　·　你的情绪</text>
+  <text class="t ds" x="46" y="291" fill="#B91C1C">它们不增加正确性，只抢注意力</text>
+
+  <text class="t ds" x="30" y="318" font-weight="700" fill="#0F172A">写理由是关键动作：把「我觉得该给」变成「我判断该给」</text>
+  <text class="t ds" x="30" y="330" fill="#0F172A">不写理由，下次遇到相似任务只能重新猜一遍</text>
+</svg>

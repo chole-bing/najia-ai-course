@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-label="长文四档递进：一句话速览、要素拆解、批判性分析、三轮阅读法，每档对应不同目的">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .n   { font-size: 11.5px; font-weight: 700; fill: #ffffff; }
+    .bt  { font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11px; fill: #475569; }
+    .lb  { font-size: 11px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="520" height="330" fill="#ffffff"/>
+  <text class="t h" x="20" y="26">长文四档递进：越深越有立场</text>
+  <text class="t sub" x="20" y="46">深到哪一档，由你拿它来干什么决定</text>
+
+  <!-- 阶梯：四档逐级抬高 -->
+  <g>
+    <rect x="20" y="238" width="110" height="60" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="20" y="238" width="110" height="17" rx="7" fill="#64748b"/>
+    <text class="t n" x="75" y="250" text-anchor="middle">档一</text>
+    <text class="t bt" x="30" y="270">一句话速览</text>
+    <text class="t ds" x="30" y="286">150 字摘要加要点</text>
+    <text class="t ds" x="30" y="300">只答：值得细读吗</text>
+  </g>
+
+  <g>
+    <rect x="140" y="196" width="110" height="102" rx="7" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="140" y="196" width="110" height="17" rx="7" fill="#2563eb"/>
+    <text class="t n" x="195" y="208" text-anchor="middle">档二</text>
+    <text class="t bt" x="150" y="228">要素拆解</text>
+    <text class="t ds" x="150" y="246">问题 / 方法 / 结论</text>
+    <text class="t ds" x="150" y="262">创新点 / 图表</text>
+    <text class="t ds" x="150" y="278">局限</text>
+    <text class="t ds" x="150" y="294">拆成一张能归档的表</text>
+  </g>
+
+  <g>
+    <rect x="260" y="154" width="110" height="144" rx="7" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="260" y="154" width="110" height="17" rx="7" fill="#0ea5e9"/>
+    <text class="t n" x="315" y="166" text-anchor="middle">档三</text>
+    <text class="t bt" x="270" y="186">批判性分析</text>
+    <text class="t ds" x="270" y="204">优点与局限分列</text>
+    <text class="t ds" x="270" y="222">作者声称的</text>
+    <text class="t ds" x="270" y="240">与模型推断的</text>
+    <text class="t ds" x="270" y="258">必须分开标注</text>
+    <text class="t ds" x="270" y="276">推断项一律前置</text>
+    <text class="t ds" x="270" y="292">走到这档才真在读</text>
+  </g>
+
+  <g>
+    <rect x="380" y="112" width="120" height="186" rx="7" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <rect x="380" y="112" width="120" height="17" rx="7" fill="#8b5cf6"/>
+    <text class="t n" x="440" y="124" text-anchor="middle">档四</text>
+    <text class="t bt" x="390" y="144">三轮阅读法</text>
+    <text class="t ds" x="390" y="164">第一轮 5 分钟：</text>
+    <text class="t ds" x="390" y="180">标题、摘要、结论、图表</text>
+    <text class="t ds" x="390" y="200">第二轮 通读正文：</text>
+    <text class="t ds" x="390" y="216">抓论证链条</text>
+    <text class="t ds" x="390" y="236">第三轮 复现细节：</text>
+    <text class="t ds" x="390" y="252">列出还缺什么</text>
+    <text class="t ds" x="390" y="274">要照着落地就必须</text>
+    <text class="t ds" x="390" y="290">走完这一档</text>
+  </g>
+
+  <!-- 底部硬规矩 -->
+  <rect x="20" y="306" width="480" height="18" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text class="t lb" x="32" y="319">四档共用一条硬规矩：结论必须能回到原文定位，定位不了的一律视为不可用</text>
+</svg>

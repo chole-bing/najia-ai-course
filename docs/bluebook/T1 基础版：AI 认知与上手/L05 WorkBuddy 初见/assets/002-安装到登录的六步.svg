@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-label="从下载到跑通第一件事的六步流程">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .no  { font-size: 13px; font-weight: 700; fill: #ffffff; }
+    .nm  { font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11.5px; fill: #475569; }
+    .ar  { font-size: 15px; fill: #94a3b8; }
+  </style>
+
+  <rect width="960" height="340" fill="#ffffff"/>
+  <text class="t h1" x="40" y="42">从下载到跑通第一件事</text>
+  <text class="t nt" x="40" y="66">六步里有五步是照着做就行的，只有两步需要你自己判断</text>
+
+  <!-- 步骤条 -->
+  <g>
+    <!-- 1 -->
+    <rect x="40" y="96" width="132" height="112" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="62" cy="118" r="12" fill="#2563eb"/>
+    <text class="t no" x="58" y="123">1</text>
+    <text class="t nm" x="60" y="152">官方入口下载</text>
+    <text class="t ds" x="60" y="172">站点自动识别</text>
+    <text class="t ds" x="60" y="188">你的设备类型</text>
+
+    <!-- 2 -->
+    <rect x="196" y="96" width="132" height="112" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="218" cy="118" r="12" fill="#2563eb"/>
+    <text class="t no" x="214" y="123">2</text>
+    <text class="t nm" x="216" y="152">安装</text>
+    <text class="t ds" x="216" y="172">Windows 走向导</text>
+    <text class="t ds" x="216" y="188">macOS 拖入应用程序</text>
+
+    <!-- 3 -->
+    <rect x="352" y="96" width="132" height="112" rx="10" fill="#ffffff" stroke="#0ea5e9" stroke-width="1.5"/>
+    <circle cx="374" cy="118" r="12" fill="#0ea5e9"/>
+    <text class="t no" x="370" y="123">3</text>
+    <text class="t nm" x="372" y="152">登录</text>
+    <text class="t ds" x="372" y="172">扫码或手机号</text>
+    <text class="t ds" x="372" y="188">留意授权了什么</text>
+
+    <!-- 4 -->
+    <rect x="508" y="96" width="132" height="112" rx="10" fill="#ffffff" stroke="#0ea5e9" stroke-width="1.5"/>
+    <circle cx="530" cy="118" r="12" fill="#0ea5e9"/>
+    <text class="t no" x="526" y="123">4</text>
+    <text class="t nm" x="528" y="152">建任务</text>
+    <text class="t ds" x="528" y="172">选独立练习目录</text>
+    <text class="t ds" x="528" y="188">判断用哪种模式</text>
+
+    <!-- 5 -->
+    <rect x="664" y="96" width="132" height="112" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5"/>
+    <circle cx="686" cy="118" r="12" fill="#8b5cf6"/>
+    <text class="t no" x="682" y="123">5</text>
+    <text class="t nm" x="684" y="152">盯着它跑</text>
+    <text class="t ds" x="684" y="172">看了哪些文件</text>
+    <text class="t ds" x="684" y="188">改了什么，事后追不回</text>
+
+    <!-- 6 -->
+    <rect x="820" y="96" width="100" height="112" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5"/>
+    <circle cx="842" cy="118" r="12" fill="#8b5cf6"/>
+    <text class="t no" x="838" y="123">6</text>
+    <text class="t nm" x="840" y="152">预览验收</text>
+    <text class="t ds" x="840" y="172">对照你要的</text>
+    <text class="t ds" x="840" y="188">东西逐条核</text>
+  </g>
+
+  <text class="t ar" x="176" y="158">›</text>
+  <text class="t ar" x="332" y="158">›</text>
+  <text class="t ar" x="488" y="158">›</text>
+  <text class="t ar" x="644" y="158">›</text>
+  <text class="t ar" x="796" y="158">›</text>
+
+  <!-- 需要判断的两步 -->
+  <rect x="40" y="228" width="880" height="52" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text class="t ds" x="64" y="250" font-weight="700" fill="#92400e">只有两步要你自己判断</text>
+  <text class="t ds" x="64" y="270">第 1 步的"从官方入口"（网盘和不明镜像一律不用）；第 2 步系统弹安全提示时"核对发布者与下载来源再决定是否继续"（别直接点继续，也别随手关安全功能）</text>
+
+  <rect x="40" y="290" width="880" height="34" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="64" y="312">卡住时按现象查：安装包损坏 → 重下并核对芯片版本｜登录没反应 → 查浏览器回跳、代理、系统时间｜读写不了文件 → 查工作目录、系统权限、文件占用</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-label="蒸馏产物结构：说明、一组 Skill 文件、关系索引、测试用例；单个 Skill 含五样东西">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="330" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">蒸馏产物不是一个文件，是一套有结构的目录</text>
+  <text class="t nt" x="30" y="55">测试用例跟着 Skill 一起走 —— 因为 Skill 不是写完就定稿的文档</text>
+
+  <rect x="30" y="72" width="212" height="106" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t g" x="46" y="96" fill="#1D4ED8">说明</text>
+  <text class="t ds" x="46" y="120">书目信息</text>
+  <text class="t ds" x="46" y="140">蒸馏说明</text>
+  <text class="t ds" x="46" y="160">适用场景</text>
+
+  <rect x="254" y="72" width="236" height="106" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t g" x="270" y="96" fill="#0F766E">一组 Skill 文件</text>
+  <text class="t ds" x="270" y="120">一个 Skill 一个独立文件</text>
+  <text class="t ds" x="270" y="140">互不依赖，可单独取用</text>
+  <text class="t ds" x="270" y="160">可分享、可二次改造</text>
+
+  <rect x="30" y="188" width="212" height="106" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text class="t g" x="46" y="212" fill="#7C3AED">关系索引</text>
+  <text class="t ds" x="46" y="236">谁依赖谁</text>
+  <text class="t ds" x="46" y="256">谁和谁方向相反</text>
+  <text class="t ds" x="46" y="276">谁和谁一起用更好</text>
+
+  <rect x="254" y="188" width="236" height="106" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t g" x="270" y="212">一组测试用例</text>
+  <text class="t ds" x="270" y="236">一个 Skill 一份测试</text>
+  <text class="t ds" x="270" y="256">改了触发条件也知道</text>
+  <text class="t ds" x="270" y="276">有没有改坏</text>
+
+  <text class="t ok" x="30" y="318">测试用例做成通用兼容格式，产物就能交给自动优化工具接手，持续回归</text>
+</svg>

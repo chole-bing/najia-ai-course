@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" width="520" height="290" role="img" aria-label="知识用不起来的两种形态：人读完记不住何时用，AI 知道书里有什么但不知道何时调出哪个框架">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="290" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">同一个毛病的两种形态：知道有什么，却调不出来</text>
+  <text class="t nt" x="30" y="55">缺的不是知识，是从「遇到场景」通往「调出框架」的那条路径</text>
+
+  <rect x="30" y="72" width="222" height="120" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t g" x="46" y="96">人的版本</text>
+  <text class="t ds" x="46" y="120">读完做了笔记、划了线</text>
+  <text class="t ds" x="46" y="140">三周后遇到真问题</text>
+  <text class="t ds" x="46" y="160">想不起来书上说过什么</text>
+  <line x1="46" y1="172" x2="236" y2="172" stroke="#E2E8F0"/>
+  <text class="t ds" x="46" y="188" fill="#B91C1C">不是记性问题</text>
+
+  <rect x="268" y="72" width="222" height="120" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t g" x="284" y="96" fill="#1D4ED8">AI 的版本</text>
+  <text class="t ds" x="284" y="120">训练时摄入过海量著作</text>
+  <text class="t ds" x="284" y="140">问它，给一套滴水不漏的框架</text>
+  <text class="t ds" x="284" y="160">每字都对，没有一条能照着做</text>
+  <line x1="284" y1="172" x2="474" y2="172" stroke="#93C5FD"/>
+  <text class="t ds" x="284" y="188" fill="#B91C1C">不是幻觉，是调用机制</text>
+
+  <rect x="30" y="208" width="460" height="52" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t g" x="46" y="230">所以解法不在「再读一遍」，在于补上激活路径</text>
+  <text class="t ds" x="46" y="250">把方法论提纯成带触发条件的执行单元 —— 遇到场景，它自己知道该调哪个</text>
+
+  <text class="t ok" x="30" y="280">补上这条路，知识才从「记着的」变成「用得上的」</text>
+</svg>

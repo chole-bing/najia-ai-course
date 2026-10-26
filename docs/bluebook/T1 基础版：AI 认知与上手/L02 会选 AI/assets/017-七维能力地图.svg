@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="七维能力地图：七把尺子归成语言组、生成组、工程组三组，4+2+1，难度与用法各不相同">
+  <style>
+    .t  { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 20px; font-weight: 700; fill: #0f172a; }
+    .h2 { font-size: 13px; fill: #64748b; }
+    .gh { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .ct { font-size: 12px; font-weight: 700; fill: #ffffff; }
+    .nm { font-size: 13px; font-weight: 600; fill: #0f172a; }
+    .ds { font-size: 12px; fill: #475569; }
+    .us { font-size: 12.5px; font-weight: 700; }
+  </style>
+
+  <rect width="960" height="470" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">七维能力地图：先给自己标坐标</text>
+  <text class="t h2" x="40" y="68">七把尺子归成三组（4 + 2 + 1）—— 难度完全不同，用法也完全不同</text>
+
+  <!-- ============ 组 1：语言组（4 维） ============ -->
+  <rect x="40" y="90" width="288" height="310" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <path d="M40 102 a12 12 0 0 1 12 -12 h264 a12 12 0 0 1 12 12 v24 h-288 z" fill="#2563eb"/>
+  <text class="t gh" x="58" y="116">语言组</text>
+  <rect x="252" y="98" width="60" height="22" rx="11" fill="#ffffff" fill-opacity="0.25"/>
+  <text class="t ct" x="282" y="113" text-anchor="middle">4 维</text>
+
+  <rect x="58" y="142" width="252" height="30" rx="6" fill="#ffffff" stroke="#bfdbfe"/>
+  <text class="t nm" x="74" y="162">文本</text>
+  <rect x="58" y="180" width="252" height="30" rx="6" fill="#ffffff" stroke="#bfdbfe"/>
+  <text class="t nm" x="74" y="200">视觉</text>
+  <rect x="58" y="218" width="252" height="30" rx="6" fill="#ffffff" stroke="#bfdbfe"/>
+  <text class="t nm" x="74" y="238">搜索</text>
+  <rect x="58" y="256" width="252" height="30" rx="6" fill="#ffffff" stroke="#bfdbfe"/>
+  <text class="t nm" x="74" y="276">代码助手</text>
+
+  <text class="t ds" x="58" y="306">难度：读懂材料 → 组织输出</text>
+  <text class="t ds" x="58" y="324">是大模型的舒适区</text>
+
+  <rect x="58" y="342" width="252" height="44" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <text class="t us" x="74" y="362" fill="#1d4ed8">→ 可以放心托付</text>
+  <text class="t ds" x="74" y="378">精力花在核对上，不用返工</text>
+
+  <!-- ============ 组 2：生成组（2 维） ============ -->
+  <rect x="336" y="90" width="288" height="310" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <path d="M336 102 a12 12 0 0 1 12 -12 h264 a12 12 0 0 1 12 12 v24 h-288 z" fill="#8b5cf6"/>
+  <text class="t gh" x="354" y="116">生成组</text>
+  <rect x="548" y="98" width="60" height="22" rx="11" fill="#ffffff" fill-opacity="0.25"/>
+  <text class="t ct" x="578" y="113" text-anchor="middle">2 维</text>
+
+  <rect x="354" y="142" width="252" height="30" rx="6" fill="#ffffff" stroke="#ddd6fe"/>
+  <text class="t nm" x="370" y="162">文生图</text>
+  <rect x="354" y="180" width="252" height="30" rx="6" fill="#ffffff" stroke="#ddd6fe"/>
+  <text class="t nm" x="370" y="200">图像编辑</text>
+
+  <text class="t ds" x="354" y="240">难度：质量波动大</text>
+  <text class="t ds" x="354" y="258">同一句话，两次结果不一样</text>
+  <text class="t ds" x="354" y="276">好不好看，很难事前判断</text>
+
+  <rect x="354" y="342" width="252" height="44" rx="8" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text class="t us" x="370" y="362" fill="#6d28d9">→ 要留预期，多出几版</text>
+  <text class="t ds" x="370" y="378">不满意，立刻再要五个版本</text>
+
+  <!-- ============ 组 3：工程组（1 维） ============ -->
+  <rect x="632" y="90" width="288" height="310" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <path d="M632 102 a12 12 0 0 1 12 -12 h264 a12 12 0 0 1 12 12 v24 h-288 z" fill="#0ea5e9"/>
+  <text class="t gh" x="650" y="116">工程组</text>
+  <rect x="844" y="98" width="60" height="22" rx="11" fill="#ffffff" fill-opacity="0.25"/>
+  <text class="t ct" x="874" y="113" text-anchor="middle">1 维</text>
+
+  <rect x="650" y="142" width="252" height="30" rx="6" fill="#ffffff" stroke="#bae6fd"/>
+  <text class="t nm" x="666" y="162">WebDev</text>
+
+  <text class="t ds" x="650" y="202">难度：产物必须真能跑起来</text>
+  <text class="t ds" x="650" y="220">跑不起来，就是零分</text>
+  <text class="t ds" x="650" y="238" fill="#b91c1c" font-weight="700">别被「看起来对」骗了</text>
+
+  <rect x="650" y="342" width="252" height="44" rx="8" fill="#f0f9ff" stroke="#7dd3fc"/>
+  <text class="t us" x="666" y="362" fill="#0369a1">→ 必须验货</text>
+  <text class="t ds" x="666" y="378">能跑起来才算数，好看不算</text>
+
+  <!-- 底部收束 -->
+  <text class="t h2" x="40" y="438">同一句话，该放心托付、还是该盯死验收 —— 看它在哪一组。</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="长文档实测流程四步：上传脱敏长文档、提问要结论加出处、追问验证原文、核对关键事实">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .n   { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .q   { font-size: 12.5px; fill: #0f766e; }
+  </style>
+
+  <rect width="960" height="420" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">完整走一遍：上传长文 → 读透 → 追问验证</text>
+  <text class="t nt" x="40" y="68">长上下文能读整本书，但关键处要“原文定位”来证</text>
+
+  <!-- 步骤 1 -->
+  <rect x="40" y="92" width="880" height="66" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="76" cy="125" r="15" fill="#0f766e"/>
+  <text class="t n" x="76" y="131" text-anchor="middle">1</text>
+  <text class="t st" x="104" y="120">上传长文档（先脱敏）</text>
+  <text class="t ds" x="104" y="142">一整本书、一份长合同、一场长会议记录，一次丢进去读</text>
+
+  <!-- 步骤 2 -->
+  <rect x="40" y="168" width="880" height="66" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="76" cy="201" r="15" fill="#0f766e"/>
+  <text class="t n" x="76" y="207" text-anchor="middle">2</text>
+  <text class="t st" x="104" y="196">提问：要结论，也要出处</text>
+  <text class="t q" x="104" y="218">“列出 3 个核心结论，并标注各自在原文的位置”</text>
+
+  <!-- 步骤 3 -->
+  <rect x="40" y="244" width="880" height="66" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <circle cx="76" cy="277" r="15" fill="#0f766e"/>
+  <text class="t n" x="76" y="283" text-anchor="middle">3</text>
+  <text class="t st" x="104" y="272">追问一句：验证它真读到了</text>
+  <text class="t q" x="104" y="294">“第 ② 点的原文原话是怎么说的？”　←　能回引原文 = 真读到；引不出来 = 没读进去</text>
+
+  <!-- 步骤 4 -->
+  <rect x="40" y="320" width="880" height="66" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="76" cy="353" r="15" fill="#0f766e"/>
+  <text class="t n" x="76" y="359" text-anchor="middle">4</text>
+  <text class="t st" x="104" y="348">核对关键数字与事实</text>
+  <text class="t ds" x="104" y="370">它是猜的 —— 数字、日期、人名这三类，先核对再用</text>
+
+  <!-- 底部提醒 -->
+  <text class="t ds" x="40" y="408" fill="#b91c1c" font-size="13">注意：含隐私、含公司内部信息的材料不要上传；界面与按钮位置以实机为准</text>
+</svg>

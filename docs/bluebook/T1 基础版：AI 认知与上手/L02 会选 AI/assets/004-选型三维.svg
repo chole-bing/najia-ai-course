@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 448" width="960" height="448" role="img" aria-label="选型三维：能力、场景、数据边界，并用三个任务示例走一遍">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .n   { font-size: 13px; font-weight: 700; fill: #ffffff; }
+    .tk  { font-size: 13px; font-weight: 700; fill: #0f766e; }
+    .cell{ font-size: 12.5px; fill: #334155; }
+  </style>
+
+  <rect width="960" height="430" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">选型三维：七维是尺子，三维是用法</text>
+  <text class="t nt" x="40" y="68">真正做决定时要过三道关</text>
+
+  <!-- 三维 -->
+  <g>
+    <rect x="40" y="90" width="280" height="96" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="72" cy="122" r="15" fill="#0f766e"/>
+    <text class="t n" x="72" y="128" text-anchor="middle">1</text>
+    <text class="t st" x="98" y="128">能力</text>
+    <text class="t ds" x="64" y="154">这活考七维里的哪一把？</text>
+    <text class="t ds" x="64" y="174">对应哪类模型强？</text>
+
+    <rect x="340" y="90" width="280" height="96" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="372" cy="122" r="15" fill="#0f766e"/>
+    <text class="t n" x="372" y="128" text-anchor="middle">2</text>
+    <text class="t st" x="398" y="128">场景</text>
+    <text class="t ds" x="364" y="154">一次性问答，还是要连着</text>
+    <text class="t ds" x="364" y="174">干一串、调工具、出文件？</text>
+
+    <rect x="640" y="90" width="280" height="96" rx="10" fill="#fef2f2" stroke="#fecaca"/>
+    <circle cx="672" cy="122" r="15" fill="#b91c1c"/>
+    <text class="t n" x="672" y="128" text-anchor="middle">3</text>
+    <text class="t st" x="698" y="128">数据边界</text>
+    <text class="t ds" x="664" y="154">数据敏不敏感？</text>
+    <text class="t ds" x="664" y="174">能不能出内网、上云？</text>
+  </g>
+
+  <text class="t nt" x="40" y="212">前两维决定“选得好不好”，第三维决定“能不能选”。<tspan font-weight="700" fill="#b91c1c">数据边界是硬红线。</tspan></text>
+
+  <!-- 三任务示例 -->
+  <rect x="40" y="228" width="880" height="176" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text class="t tk" x="60" y="256">拿三个任务走一遍</text>
+
+  <g>
+    <!-- 表头 -->
+    <text class="t ds" x="60" y="284" font-weight="700" fill="#0f172a">任务</text>
+    <text class="t ds" x="250" y="284" font-weight="700" fill="#0f172a">能力 → 看哪把尺子</text>
+    <text class="t ds" x="520" y="284" font-weight="700" fill="#0f172a">场景</text>
+    <text class="t ds" x="720" y="284" font-weight="700" fill="#0f172a">数据边界</text>
+
+    <line x1="60" y1="294" x2="900" y2="294" stroke="#e2e8f0"/>
+
+    <text class="t cell" x="60" y="318" font-weight="700" fill="#0f172a">写周报</text>
+    <text class="t cell" x="250" y="318">文本能力</text>
+    <text class="t cell" x="520" y="318">常规场景</text>
+    <text class="t cell" x="720" y="318">可云端</text>
+
+    <line x1="60" y1="328" x2="900" y2="328" stroke="#f1f5f9"/>
+
+    <text class="t cell" x="60" y="352" font-weight="700" fill="#0f172a">做海报</text>
+    <text class="t cell" x="250" y="352">文生图能力</text>
+    <text class="t cell" x="520" y="352">需要出图</text>
+    <text class="t cell" x="720" y="352">素材注意版权</text>
+
+    <line x1="60" y1="362" x2="900" y2="362" stroke="#f1f5f9"/>
+
+    <text class="t cell" x="60" y="386" font-weight="700" fill="#0f172a">查最新政策</text>
+    <text class="t cell" x="250" y="386">搜索能力（要能溯源）</text>
+    <text class="t cell" x="520" y="386">要最新信息</text>
+    <text class="t cell" x="720" y="386">数据不敏感</text>
+  </g>
+
+  <text class="t tk" x="60" y="424" font-size="14">口诀：先认尺子，再认车，数据红线不踩</text>
+</svg>

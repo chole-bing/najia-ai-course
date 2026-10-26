@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" width="520" height="260" role="img" aria-label="从通用能力到行业工作流的四层：行业对象、专业流程、系统与数据、责任与监管边界">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .n  { font-size: 11.5px; fill: #475569; }
+    .ok  { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="260" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">行业化不是换一个行业名称</text>
+  <text class="t nt" x="30" y="52">把「生成周报」改叫「生成行业周报」不叫行业化 —— 至少要过这四层</text>
+
+  <rect x="30" y="70" width="224" height="70" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t g" x="46" y="92">① 行业对象</text>
+  <text class="t n" x="46" y="112">你的工作对象是什么：订单、设备、</text>
+  <text class="t n" x="46" y="130">病例、合同、课程，还是内容素材</text>
+
+  <rect x="266" y="70" width="224" height="70" rx="10" fill="#ECFDF5" stroke="#0EA5E9"/>
+  <text class="t g" x="282" y="92">② 专业流程</text>
+  <text class="t n" x="282" y="112">这个流程由哪些岗位和系统</text>
+  <text class="t n" x="282" y="130">共同完成，中间有哪些交接点</text>
+
+  <rect x="30" y="150" width="224" height="70" rx="10" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t g" x="46" y="172">③ 系统与数据</text>
+  <text class="t n" x="46" y="192">哪些字段、口径或版本</text>
+  <text class="t n" x="46" y="210">必须保持一致</text>
+
+  <rect x="266" y="150" width="224" height="70" rx="10" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text class="t g" x="282" y="172">④ 责任与监管边界</text>
+  <text class="t n" x="282" y="192">错误会造成什么后果，</text>
+  <text class="t n" x="282" y="210">谁拥有最终责任</text>
+
+  <text class="t ok" x="30" y="244">你的立项卡上必须有一行：哪一步永远留给人签字 —— 这一行不是妥协，是这份卡能被签字的前提</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" role="img" aria-label="提示词框架选择树：按任务性质选 CO-STAR、ICIO、CRISPE、RTGO">
+  <style>
+    .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .h2 { font-size: 12px; fill: #64748B; }
+    .bt { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 11.5px; fill: #475569; }
+    .lv { font-size: 13px; font-weight: 700; fill: #0F172A; }
+    .ln { stroke: #94A3B8; stroke-width: 1.6; fill: none; }
+  </style>
+  <rect width="520" height="340" fill="#FFFFFF"/>
+
+  <text class="t h1" x="24" y="30">怎么选框架</text>
+  <text class="t h2" x="24" y="50">三秒判断：这件事是一次性问答，还是有明确交付物的活？</text>
+
+  <!-- 根 -->
+  <rect x="170" y="66" width="180" height="34" rx="17" fill="#0F172A"/>
+  <text class="t lv" x="260" y="88" text-anchor="middle" fill="#FFFFFF">这次要交什么？</text>
+
+  <!-- 一分 -->
+  <line class="ln" x1="260" y1="100" x2="130" y2="128"/>
+  <line class="ln" x1="260" y1="100" x2="390" y2="128"/>
+
+  <!-- 左：写文章 -->
+  <rect x="30" y="128" width="200" height="34" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t bt" x="130" y="150" text-anchor="middle">写一篇有读者的东西</text>
+
+  <line class="ln" x1="130" y1="162" x2="130" y2="188"/>
+  <rect x="30" y="188" width="200" height="42" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t bt" x="44" y="208" fill="#2563EB">CO-STAR 六格</text>
+  <text class="t q" x="44" y="224">上下文 / 目标 / 风格 / 语气 / 受众 / 响应</text>
+
+  <line class="ln" x1="130" y1="230" x2="130" y2="252"/>
+  <rect x="30" y="252" width="200" height="42" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t bt" x="44" y="272">S 这一格可以写平台调性</text>
+  <text class="t q" x="44" y="288">「小红书种草风」一句话带出一整套规则</text>
+
+  <!-- 右：交付物 -->
+  <rect x="290" y="128" width="200" height="34" rx="8" fill="#F0F9FF" stroke="#0EA5E9"/>
+  <text class="t bt" x="390" y="150" text-anchor="middle">要一份结构化交付物</text>
+
+  <!-- 分叉 1 -->
+  <line class="ln" x1="390" y1="162" x2="330" y2="188"/>
+  <line class="ln" x1="390" y1="162" x2="470" y2="188"/>
+
+  <rect x="240" y="188" width="180" height="52" rx="8" fill="#F0F9FF" stroke="#0EA5E9"/>
+  <text class="t bt" x="254" y="208" fill="#0EA5E9">ICIO 四栏</text>
+  <text class="t q" x="254" y="224">任务 / 背景 / 输入数据 / 输出要求</text>
+  <text class="t q" x="254" y="236">要稳、要可追溯的交付</text>
+
+  <rect x="430" y="188" width="60" height="52" rx="8" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t bt" x="460" y="210" text-anchor="middle" fill="#8B5CF6">CRISPE</text>
+  <text class="t q" x="460" y="228" text-anchor="middle">五栏</text>
+
+  <!-- 右侧三段细分 -->
+  <rect x="418" y="252" width="72" height="60" rx="8" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t q" x="426" y="270">比 ICIO 多</text>
+  <text class="t q" x="426" y="284">「个性」与</text>
+  <text class="t q" x="426" y="298">「多版备选」</text>
+  <line class="ln" x1="460" y1="240" x2="460" y2="252"/>
+
+  <!-- RTGO 底部横条 -->
+  <rect x="24" y="252" width="200" height="60" rx="8" fill="#F8FAFC" stroke="#94A3B8"/>
+  <text class="t bt" x="38" y="272">RTGO 挑要素</text>
+  <text class="t q" x="38" y="288">四步 / 背景 / 参考 / 附件 /</text>
+  <text class="t q" x="38" y="304">问题查找 / 分步拆解 等公式</text>
+  <line class="ln" x1="200" y1="100" x2="200" y2="124"/>
+  <line class="ln" x1="200" y1="124" x2="124" y2="124"/>
+  <line class="ln" x1="124" y1="124" x2="124" y2="252"/>
+</svg>

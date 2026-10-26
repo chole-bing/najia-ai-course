@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="用 Skill 干活的三步：安装后用斜杠调出来、引用 Skill 把活给它、它按 Skill 规则执行并交付结果">
+  <style>
+    .t  { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt { font-size: 13px; fill: #64748b; }
+    .bx { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .ds { font-size: 12.5px; fill: #475569; }
+    .n  { font-size: 14px; font-weight: 700; fill: #ffffff; }
+    .code { font-size: 13px; fill: #0369a1; font-family: ui-monospace, Menlo, Consolas, monospace; }
+  </style>
+
+  <rect width="960" height="360" fill="#ffffff"/>
+  <text class="t h1" x="40" y="40">用 Skill 干一件活：正确用法是“给它活儿”，不是“给它规矩”</text>
+  <text class="t nt" x="40" y="64">以「文章去 AI 味工具」为例 —— 规则已在 Skill 里，你不用再念一遍</text>
+
+  <!-- 步骤 -->
+  <rect x="40" y="88" width="270" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="68" cy="116" r="15" fill="#2563eb"/>
+  <text class="t n" x="68" y="122" text-anchor="middle">1</text>
+  <text class="t bx" x="94" y="121">安装并调出来</text>
+  <text class="t ds" x="60" y="150">左侧「专家·技能·连接器」找到它</text>
+  <text class="t ds" x="60" y="170">安装后，输入框里输 “/”</text>
+  <text class="t ds" x="60" y="190">就能把它调出来</text>
+
+  <path d="M316 148 L340 148" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="346" y="88" width="270" height="120" rx="10" fill="#f0f9ff" stroke="#0ea5e9"/>
+  <circle cx="374" cy="116" r="15" fill="#0ea5e9"/>
+  <text class="t n" x="374" y="122" text-anchor="middle">2</text>
+  <text class="t bx" x="400" y="121">引用 Skill，给出材料</text>
+  <text class="t ds" x="366" y="150">引用 Skill 内容，把文章贴进去</text>
+  <text class="t ds" x="366" y="170">它会先加载这个 Skill 的内容</text>
+  <rect x="366" y="180" width="230" height="22" rx="5" fill="#ffffff"/>
+  <text class="t code" x="378" y="196">/  +  文章正文</text>
+
+  <path d="M622 148 L646 148" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="652" y="88" width="268" height="120" rx="10" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <circle cx="680" cy="116" r="15" fill="#8b5cf6"/>
+  <text class="t n" x="680" y="122" text-anchor="middle">3</text>
+  <text class="t bx" x="706" y="121">按 Skill 规则执行</text>
+  <text class="t ds" x="672" y="150">去掉“不是……而是……”句式</text>
+  <text class="t ds" x="672" y="170">去掉双引号里的强调表达</text>
+  <text class="t ds" x="672" y="190" fill="#5b21b6">规则在 Skill 里，你不必再说一遍</text>
+
+  <!-- 对照 -->
+  <rect x="40" y="228" width="880" height="112" rx="10" fill="#fef2f2" stroke="#dc2626"/>
+  <text x="62" y="254" font-size="15" font-weight="700" fill="#991b1b" font-family="-apple-system, 'PingFang SC', sans-serif">用错的样子长什么样</text>
+  <text x="62" y="282" font-size="13" fill="#7f1d1d" font-family="-apple-system, 'PingFang SC', sans-serif">“请帮我去掉 AI 味，不要用不是而是的句式，不要用双引号强调，句子长短结合，不要过度点列……”</text>
+  <text x="62" y="306" font-size="13" fill="#7f1d1d" font-family="-apple-system, 'PingFang SC', sans-serif">规则被你抄进了 Prompt —— 而这些规则本来就在 Skill 里，等于白写了一遍</text>
+  <text x="62" y="328" font-size="13" font-weight="700" fill="#991b1b" font-family="-apple-system, 'PingFang SC', sans-serif">你要做的只是给它活儿：材料 + 目标，剩下的交给 Skill。</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380" role="img" aria-label="四列规格表：输入、输出、边界、验收，每列正反例">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 12px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; fill: #B91C1C; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="380" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">四列规格表：输入 / 输出 / 边界 / 验收</text>
+  <text class="t nt" x="30" y="55">提示技巧解决「怎么说」，任务工程解决「说什么才算数」</text>
+
+  <rect x="30" y="70" width="222" height="106" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t g" x="46" y="94">① 输入 · 给什么材料</text>
+  <text class="t no" x="46" y="116">反例：帮我写一个产品介绍（空）</text>
+  <text class="t ok" x="46" y="136">正例：产品说明文档 + 锁定的三句卖点</text>
+  <text class="t ds" x="46" y="158" fill="#1D4ED8">AI 不知道的，就是不存在的；</text>
+  <text class="t ds" x="46" y="174" fill="#1D4ED8">你不给，它就编</text>
+
+  <rect x="268" y="70" width="222" height="106" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t g" x="284" y="94">② 输出 · 要什么形态</text>
+  <text class="t no" x="284" y="116">反例：写一份调研报告</text>
+  <text class="t ok" x="284" y="136">正例：一页内、四标题、每标题≤5 条、≤600 字</text>
+  <text class="t ds" x="284" y="158" fill="#0F766E">「调研报告」可以是一页，</text>
+  <text class="t ds" x="284" y="174" fill="#0F766E">也可以是五十页</text>
+
+  <rect x="30" y="186" width="222" height="106" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text class="t g" x="46" y="210">③ 边界 · 别做什么</text>
+  <text class="t no" x="46" y="232">反例：完全不写</text>
+  <text class="t ok" x="46" y="252">正例：不编数据、缺失写待补充、不写口号</text>
+  <text class="t ds" x="46" y="274" fill="#7C3AED">边界像球场边线 ——</text>
+  <text class="t ds" x="46" y="290" fill="#7C3AED">没有它，它会跑到别人场地里</text>
+
+  <rect x="268" y="186" width="222" height="106" rx="10" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text class="t g" x="284" y="210">④ 验收 · 怎样算合格</text>
+  <text class="t no" x="284" y="232">反例：写得好一点</text>
+  <text class="t ok" x="284" y="252">正例：三项成果、每项带数据、结论可落地</text>
+  <text class="t ds" x="284" y="274" fill="#C2410C">标准：能数、能测、能打分</text>
+  <text class="t ds" x="284" y="290" fill="#C2410C">「好」是主观的，谁看都不一样</text>
+
+  <rect x="30" y="304" width="460" height="60" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t q" x="46" y="326">最常犯的错：输出和验收写成同一句话</text>
+  <text class="t ds" x="46" y="346">输出回答「长什么样」，验收回答「怎样才算够格」—— 写成一样，验收等于没写</text>
+  <text class="t ds" x="46" y="360">写成一模一样 = 没写验收</text>
+</svg>

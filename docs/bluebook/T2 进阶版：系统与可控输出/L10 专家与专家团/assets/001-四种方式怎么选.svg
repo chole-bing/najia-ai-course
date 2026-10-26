@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="四种执行方式怎么选：普通任务、Skill、专家、专家团各自的判据与差别">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .nm  { font-size: 14.5px; font-weight: 700; fill: #1d4ed8; }
+    .bg  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .v   { font-size: 12.5px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="960" height="420" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">四种执行方式，四条判据</text>
+  <text class="t nt" x="40" y="68">别混用。选错一层，任务要么被绕复杂，要么被压扁</text>
+
+  <!-- 普通任务 -->
+  <g>
+    <rect x="40" y="92" width="212" height="120" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="40" y="92" width="212" height="6" rx="3" fill="#94a3b8"/>
+    <text class="t st" x="60" y="128">普通任务</text>
+    <text class="t ds" x="60" y="152">通用理解与执行</text>
+    <text class="t ds" x="60" y="174">判据：<tspan class="v">一次说清就能做完</tspan></text>
+    <text class="t ds" x="60" y="196">例：把这段话翻译成英文</text>
+  </g>
+
+  <!-- Skill -->
+  <g>
+    <rect x="266" y="92" width="212" height="120" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="266" y="92" width="212" height="6" rx="3" fill="#0ea5e9"/>
+    <text class="t st" x="286" y="128">Skill</text>
+    <text class="t ds" x="286" y="152">特定工具能力</text>
+    <text class="t ds" x="286" y="174">判据：<tspan class="v">每次都要一模一样</tspan></text>
+    <text class="t ds" x="286" y="196">例：按固定模板出一张表</text>
+  </g>
+
+  <!-- 专家 -->
+  <g>
+    <rect x="492" y="92" width="212" height="120" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="492" y="92" width="212" height="6" rx="3" fill="#2563eb"/>
+    <text class="t st" x="512" y="128">专家</text>
+    <text class="t ds" x="512" y="152">人设 + 方法论 + 工具链</text>
+    <text class="t ds" x="512" y="174">判据：<tspan class="v">要什么知道，怎么想不清楚</tspan></text>
+    <text class="t ds" x="512" y="196">例：分析这份销售数据</text>
+  </g>
+
+  <!-- 专家团 -->
+  <g>
+    <rect x="718" y="92" width="202" height="120" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="718" y="92" width="202" height="6" rx="3" fill="#8b5cf6"/>
+    <text class="t st" x="738" y="128">专家团</text>
+    <text class="t ds" x="738" y="152">多专家 + 协作流程</text>
+    <text class="t ds" x="738" y="174">判据：<tspan class="v">几种能力同时上</tspan></text>
+    <text class="t ds" x="738" y="196">例：一份完整上市推广方案</text>
+  </g>
+
+  <!-- 底层关系 -->
+  <text class="t st" x="40" y="252">一句话关系</text>
+  <rect x="40" y="268" width="880" height="60" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text class="t ds" x="60" y="292">Skill 是<tspan font-weight="700" fill="#0369a1">专家手册</tspan>，专家是<tspan font-weight="700" fill="#0369a1">拿着这本手册上班的人</tspan>，专家团是<tspan font-weight="700" fill="#0369a1">一支各有所长、有人分工的团队</tspan></text>
+  <text class="t ds" x="60" y="314">越往右，WorkBuddy 承担的比例越大，你承担的比例越小；越往左，你说得越细</text>
+
+  <!-- 落到实践 -->
+  <text class="t st" x="40" y="360">下一步动作</text>
+  <rect x="40" y="374" width="880" height="30" rx="8" fill="#faf5ff" stroke="#e9d5ff"/>
+  <text class="t ds" x="60" y="394">拿你手上<tspan font-weight="700" fill="#6d28d9">最近反复做的三件事</tspan>各判一次属于哪一层 —— 落在前两层的，先改提示词；落在后两层的，再往下看</text>
+</svg>

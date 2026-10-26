@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="MCP 标准化三类能力：工具、资源、提示词模板">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .m  { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 12.5px; font-weight: 700; }
+    .a  { font-size: 11.5px; fill: #475569; }
+    .nt { font-size: 12px; fill: #64748B; }
+  </style>
+
+  <rect width="520" height="300" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">协议标准化了三类能力</text>
+  <text class="t nt" x="30" y="53">区分它们的理由不是学术讲究 —— 它直接决定权限该怎么配</text>
+
+  <rect x="30" y="76" width="150" height="140" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t m" x="46" y="100">工具</text>
+  <text class="t q" x="46" y="122" fill="#1D4ED8">让它能做事</text>
+  <text class="t a" x="46" y="144">· 跑一段代码</text>
+  <text class="t a" x="46" y="162">· 建一条任务</text>
+  <text class="t a" x="46" y="180">· 写入一条记录</text>
+  <text class="t a" x="46" y="204" fill="#B91C1C">有副作用，管严</text>
+
+  <rect x="185" y="76" width="150" height="140" rx="10" fill="#ECFDF5" stroke="#10B981"/>
+  <text class="t m" x="201" y="100">资源</text>
+  <text class="t q" x="201" y="122" fill="#0F766E">让它能看数据</text>
+  <text class="t a" x="201" y="144">· 列出文件清单</text>
+  <text class="t a" x="201" y="162">· 查到某一段资料</text>
+  <text class="t a" x="201" y="180">· 取某个字段的值</text>
+  <text class="t a" x="201" y="204" fill="#0F766E">只读，可宽松</text>
+
+  <rect x="340" y="76" width="150" height="140" rx="10" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t m" x="356" y="100">提示词模板</text>
+  <text class="t q" x="356" y="122" fill="#7C3AED">让它按套路出牌</text>
+  <text class="t a" x="356" y="144">· 预定义的交互模板</text>
+  <text class="t a" x="356" y="162">· 标准方式触发</text>
+  <text class="t a" x="356" y="180">· 跑一段复杂固定流程</text>
+  <text class="t a" x="356" y="204" fill="#7C3AED">能不触发就不触发</text>
+
+  <rect x="30" y="234" width="460" height="46" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t a" x="46" y="254" fill="#0F172A">配之前先问一句：这个能力会不会改变外部世界的状态？</text>
+  <text class="t a" x="46" y="272">会，就按工具管；不会，当资源。判断错类，权限就配错了</text>
+</svg>

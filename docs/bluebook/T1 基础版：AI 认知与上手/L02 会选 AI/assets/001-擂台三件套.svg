@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-label="擂台原理三件套：匿名对战、真人投票、ELO 算分">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 13px; fill: #475569; }
+    .nm  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <rect width="960" height="350" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">排行榜为什么比广告可信：三件套</text>
+  <text class="t nt" x="40" y="68">厂商自己说强不算数，用户闭着眼睛投出来的才算</text>
+
+  <!-- 三件套 -->
+  <g>
+    <rect x="40" y="92" width="280" height="176" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="76" cy="128" r="18" fill="#0f766e"/>
+    <text class="t nm" x="76" y="134" text-anchor="middle">1</text>
+    <text class="t st" x="106" y="134">匿名对战</text>
+    <text class="t ds" x="64" y="168">同一个问题，两个模型</text>
+    <text class="t ds" x="64" y="190">同时作答</text>
+    <rect x="64" y="206" width="232" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text class="t ds" x="80" y="224" font-weight="700" fill="#0f172a">但不告诉你谁是谁</text>
+    <text class="t ds" x="80" y="242">去掉品牌偏见</text>
+  </g>
+
+  <g>
+    <rect x="340" y="92" width="280" height="176" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="376" cy="128" r="18" fill="#0f766e"/>
+    <text class="t nm" x="376" y="134" text-anchor="middle">2</text>
+    <text class="t st" x="406" y="134">真人投票</text>
+    <text class="t ds" x="364" y="168">真实用户只看答案质量</text>
+    <text class="t ds" x="364" y="190">投出哪个更好</text>
+    <rect x="364" y="206" width="232" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text class="t ds" x="380" y="224" font-weight="700" fill="#0f172a">不看牌子，只看表现</text>
+    <text class="t ds" x="380" y="242">保证真实体验</text>
+  </g>
+
+  <g>
+    <rect x="640" y="92" width="280" height="176" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="676" cy="128" r="18" fill="#0f766e"/>
+    <text class="t nm" x="676" y="134" text-anchor="middle">3</text>
+    <text class="t st" x="706" y="134">ELO 算分</text>
+    <text class="t ds" x="664" y="168">像下棋段位一样算分</text>
+    <text class="t ds" x="664" y="190">赢强的加得多，输给弱的扣得多</text>
+    <rect x="664" y="206" width="232" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text class="t ds" x="680" y="224" font-weight="700" fill="#0f172a">打得多才准</text>
+    <text class="t ds" x="680" y="242">分数经得起累积</text>
+  </g>
+
+  <!-- 底部 -->
+  <rect x="40" y="288" width="880" height="46" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text class="t ds" x="60" y="308" font-size="14">三件套合起来 = 一份<tspan font-weight="700" fill="#0f172a">不看牌子、只看表现</tspan>的排行榜</text>
+  <text class="t nt" x="60" y="326">界面路径与实时排名以当前平台为准</text>
+</svg>

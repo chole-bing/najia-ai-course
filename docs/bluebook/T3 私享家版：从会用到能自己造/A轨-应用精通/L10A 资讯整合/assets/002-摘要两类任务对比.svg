@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-label="摘要的两类任务对比：压缩已有材料靠原文，检索外部信息靠联网">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .hd  { font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11.5px; fill: #475569; }
+    .lb  { font-size: 11px; font-weight: 700; fill: #64748b; }
+    .bd  { font-size: 11.5px; font-weight: 700; fill: #b91c1c; }
+    .vs  { font-size: 13px; font-weight: 700; fill: #8b5cf6; }
+  </style>
+
+  <rect width="520" height="330" fill="#ffffff"/>
+  <text class="t h" x="20" y="26">摘要听起来是一件事，其实是两类</text>
+  <text class="t sub" x="20" y="46">可靠性来源完全不同，用错期待就会拿到废品</text>
+
+  <!-- 左：压缩已有材料 -->
+  <rect x="20" y="62" width="222" height="212" rx="9" fill="#eff6ff" stroke="#2563eb"/>
+  <text class="t hd" x="36" y="86">压缩已有材料</text>
+  <text class="t ds" x="36" y="106">原文已经在你手里，只是太长</text>
+  <line x1="36" y1="116" x2="226" y2="116" stroke="#bfdbfe"/>
+  <text class="t lb" x="36" y="136">模型默认</text>
+  <text class="t ds" x="36" y="152">老实压缩</text>
+  <text class="t lb" x="36" y="176">要写死的约束</text>
+  <text class="t ds" x="36" y="192">只依据给它的文件</text>
+  <text class="t ds" x="36" y="208">不引入文件外信息</text>
+  <text class="t lb" x="36" y="232">主要风险</text>
+  <text class="t ds" x="36" y="248">压过头，信息失真</text>
+  <rect x="36" y="256" width="190" height="2" fill="#2563eb"/>
+
+  <!-- 右：检索外部信息 -->
+  <rect x="278" y="62" width="222" height="212" rx="9" fill="#f0f9ff" stroke="#0ea5e9"/>
+  <text class="t hd" x="294" y="86">检索外部信息</text>
+  <text class="t ds" x="294" y="106">问的是当下世界怎么样</text>
+  <line x1="294" y1="116" x2="484" y2="116" stroke="#bae6fd"/>
+  <text class="t lb" x="294" y="136">模型默认</text>
+  <text class="t bd" x="294" y="152">拿过期记忆编一份</text>
+  <text class="t lb" x="294" y="176">要写死的约束</text>
+  <text class="t ds" x="294" y="192">必须开检索</text>
+  <text class="t ds" x="294" y="208">每条标来源与日期</text>
+  <text class="t lb" x="294" y="232">主要风险</text>
+  <text class="t bd" x="294" y="248">幻觉，且看着最像真的</text>
+  <rect x="294" y="256" width="190" height="2" fill="#0ea5e9"/>
+
+  <!-- VS -->
+  <rect x="246" y="146" width="28" height="28" rx="14" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <text class="t vs" x="260" y="165" text-anchor="middle">VS</text>
+
+  <!-- 底部结论 -->
+  <rect x="20" y="288" width="480" height="30" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="34" y="308">压缩靠原文，检索靠联网 —— 两者都要它说清"依据在哪"，摘要有刻度才好用</text>
+</svg>

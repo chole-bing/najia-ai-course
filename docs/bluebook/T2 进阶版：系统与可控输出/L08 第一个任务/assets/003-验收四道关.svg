@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-label="验收四道关：文件名与路径、数字与事实、约束是否越界、有没有漏，每道关对应具体动作">
+  <style>
+    .t  { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt { font-size: 13px; fill: #64748b; }
+    .bx { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .ds { font-size: 12.5px; fill: #475569; }
+    .n  { font-size: 13.5; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <rect width="960" height="330" fill="#ffffff"/>
+  <text class="t h1" x="40" y="40">验收四道关：过了才谈交付</text>
+  <text class="t nt" x="40" y="64">它输出的是草稿，草稿转成交付物之间，隔的就是这四关</text>
+
+  <!-- 关1 -->
+  <rect x="40" y="88" width="440" height="92" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="70" cy="118" r="15" fill="#2563eb"/>
+  <text class="t n" x="70" y="124" text-anchor="middle">1</text>
+  <text class="t bx" x="96" y="123">文件名和路径</text>
+  <text class="t ds" x="60" y="150">产物放对地方了吗？名字对吗？</text>
+  <text class="t ds" x="60" y="170" fill="#94a3b8">“报告_final_v2_真的最终版”这种，三个月后你自己都分不清</text>
+
+  <!-- 关2 -->
+  <rect x="500" y="88" width="420" height="92" rx="10" fill="#fef2f2" stroke="#dc2626"/>
+  <circle cx="530" cy="118" r="15" fill="#dc2626"/>
+  <text class="t n" x="530" y="124" text-anchor="middle">2</text>
+  <text class="t bx" x="556" y="123">数字和事实</text>
+  <text class="t ds" x="520" y="150">金额、比例、日期、人名 —— 逐个核</text>
+  <text class="t ds" x="520" y="170" fill="#991b1b">这四类最容易生成得像真的却不是</text>
+
+  <!-- 关3 -->
+  <rect x="40" y="192" width="440" height="92" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="70" cy="222" r="15" fill="#2563eb"/>
+  <text class="t n" x="70" y="228" text-anchor="middle">3</text>
+  <text class="t bx" x="96" y="227">约束是否越界</text>
+  <text class="t ds" x="60" y="254">你交代过的限制，逐条对一遍</text>
+  <text class="t ds" x="60" y="274" fill="#94a3b8">说过“不要自行补全”，补出来的就得处理掉</text>
+
+  <!-- 关4 -->
+  <rect x="500" y="192" width="420" height="92" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="530" cy="222" r="15" fill="#2563eb"/>
+  <text class="t n" x="530" y="228" text-anchor="middle">4</text>
+  <text class="t bx" x="556" y="227">有没有漏</text>
+  <text class="t ds" x="520" y="254">交代过的每一项都在吗</text>
+  <text class="t ds" x="520" y="274" fill="#94a3b8">纪要里最容易漏待办的负责人和时间状态</text>
+
+  <!-- 底部三问 -->
+  <rect x="40" y="296" width="880" height="24" rx="7" fill="#f5f3ff"/>
+  <text x="58" y="313" font-size="12.5" fill="#5b21b6" font-family="-apple-system, 'PingFang SC', sans-serif">三个验收问法：给谁用？　数字我敢不敢签字？　出了错谁承担后果？</text>
+</svg>

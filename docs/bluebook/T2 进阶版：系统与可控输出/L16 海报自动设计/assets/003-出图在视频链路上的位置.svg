@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 236" width="520" height="236" role="img" aria-label="出图在视频生产链上的位置：画面是视频的前置，分镜每格、封面、字幕卡都要先有一张图">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .bt  { font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11px; fill: #475569; }
+    .tag { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <rect width="520" height="236" fill="#ffffff"/>
+  <text class="t h" x="20" y="28">出图是视频的前置</text>
+  <text class="t sub" x="20" y="48">视频由一帧帧画面组成，图像能力接在采集之后、成片之前</text>
+
+  <!-- 流水线五格 -->
+  <g>
+    <rect x="20" y="76" width="86" height="56" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text class="t bt" x="63" y="100" text-anchor="middle">信息采集</text>
+    <text class="t ds" x="63" y="118" text-anchor="middle">热点、来源表</text>
+
+    <rect x="118" y="76" width="86" height="56" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text class="t bt" x="161" y="100" text-anchor="middle">内容策划</text>
+    <text class="t ds" x="161" y="118" text-anchor="middle">脚本、分镜</text>
+
+    <rect x="216" y="66" width="88" height="76" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <rect x="216" y="66" width="88" height="18" rx="8" fill="#2563eb"/>
+    <text class="t tag" x="260" y="79" text-anchor="middle">关键环节</text>
+    <text class="t bt" x="260" y="100" text-anchor="middle">画面生成</text>
+    <text class="t ds" x="260" y="118" text-anchor="middle">分镜、封面</text>
+    <text class="t ds" x="260" y="132" text-anchor="middle">字幕卡</text>
+
+    <rect x="316" y="76" width="86" height="56" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <text class="t bt" x="359" y="100" text-anchor="middle">视频制作</text>
+    <text class="t ds" x="359" y="118" text-anchor="middle">配音、渲染</text>
+
+    <rect x="414" y="76" width="86" height="56" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <text class="t bt" x="457" y="100" text-anchor="middle">成片验收</text>
+    <text class="t ds" x="457" y="118" text-anchor="middle">字幕、口播</text>
+  </g>
+
+  <g stroke="#94a3b8" stroke-width="1.2" fill="none">
+    <path d="M106 104 L116 104"/>
+    <path d="M204 104 L214 104"/>
+    <path d="M304 104 L314 104"/>
+    <path d="M402 104 L412 104"/>
+  </g>
+
+  <!-- 底部：交接原则 -->
+  <rect x="20" y="158" width="480" height="58" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t bt" x="32" y="178">多角色协作的关键不是角色多，是每个角色输入输出清晰</text>
+  <text class="t ds" x="32" y="198">信息采集员不直接写成片脚本，策划师不重新编造热点，制作师不重写事实。</text>
+  <text class="t ds" x="32" y="212">每个角色只守自己那一段——这和发票流程、海报流程是同一种自觉。</text>
+</svg>

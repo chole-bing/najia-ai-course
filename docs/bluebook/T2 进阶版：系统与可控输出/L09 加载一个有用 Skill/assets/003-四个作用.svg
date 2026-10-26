@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-label="Skill 的四个作用：补充程序性知识、固定复杂工作流、减少重复 Prompt、把经验资产化">
+  <style>
+    .t  { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt { font-size: 13px; fill: #64748b; }
+    .bx { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .ds { font-size: 12.5px; fill: #475569; }
+    .n  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <rect width="960" height="340" fill="#ffffff"/>
+  <text class="t h1" x="40" y="40">Skill 的四个作用：按你重复的频率排序</text>
+  <text class="t nt" x="40" y="64">第一个最紧急，最后一个层级最高 —— 但没有哪个能跳过</text>
+
+  <!-- 1 -->
+  <rect x="40" y="86" width="430" height="112" rx="10" fill="#eff6ff" stroke="#2563eb"/>
+  <circle cx="72" cy="116" r="16" fill="#2563eb"/>
+  <text class="t n" x="72" y="122" text-anchor="middle">1</text>
+  <text class="t bx" x="100" y="121">补充程序性知识</text>
+  <text class="t ds" x="62" y="150">它知道 SQL，但不知道你们公司的规矩：</text>
+  <text class="t ds" x="62" y="170">canonical user_id 在哪张表</text>
+  <text class="t ds" x="62" y="188">哪张表是 append-only</text>
+  <text class="t ds" x="62" y="206" fill="#1e3a8a">大模型再强也不可能知道 —— 它没接触过你们的库</text>
+
+  <!-- 2 -->
+  <rect x="490" y="86" width="430" height="112" rx="10" fill="#f0f9ff" stroke="#0ea5e9"/>
+  <circle cx="522" cy="116" r="16" fill="#0ea5e9"/>
+  <text class="t n" x="522" y="122" text-anchor="middle">2</text>
+  <text class="t bx" x="550" y="121">固定复杂工作流</text>
+  <text class="t ds" x="512" y="150">“详细调研一下” —— 每次都重新想一遍七件事</text>
+  <text class="t ds" x="512" y="170">去哪儿找、先查什么、怎么验证、跟谁对比…</text>
+  <text class="t ds" x="512" y="196">价值不是更聪明，是每次按同一个路子来</text>
+  <text class="t ds" x="512" y="214" fill="#075985">要交出去的东西，稳定性比聪明重要得多</text>
+
+  <!-- 3 -->
+  <rect x="40" y="208" width="430" height="112" rx="10" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <circle cx="72" cy="238" r="16" fill="#8b5cf6"/>
+  <text class="t n" x="72" y="244" text-anchor="middle">3</text>
+  <text class="t bx" x="100" y="243">减少重复 Prompt</text>
+  <text class="t ds" x="62" y="272">“不要写得太 AI”“长短句结合”“不要过度点列”…</text>
+  <text class="t ds" x="62" y="292">这六句你每次都在重复说</text>
+  <text class="t ds" x="62" y="312" fill="#5b21b6">做成 writing-style 之后，Prompt 只需“写一篇文章”</text>
+
+  <!-- 4 -->
+  <rect x="490" y="208" width="430" height="112" rx="10" fill="#f0fdf4" stroke="#059669"/>
+  <circle cx="522" cy="238" r="16" fill="#059669"/>
+  <text class="t n" x="522" y="244" text-anchor="middle">4</text>
+  <text class="t bx" x="550" y="243">把经验资产化</text>
+  <text class="t ds" x="512" y="272">散落在聊天记录、飞书文档、个人脑子里</text>
+  <text class="t ds" x="512" y="292">写成文件，就能 Git 管理、回滚、共享、持续更新</text>
+  <text class="t ds" x="512" y="312" fill="#065f46">散落的规矩只能帮到当时那一次</text>
+</svg>

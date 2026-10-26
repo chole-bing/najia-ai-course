@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 830" width="960" height="830" role="img" aria-label="AI 走过的五段路：奠基与推理期、专家系统期、机器学习期、深度学习期、大模型期，各含年份、标志突破、例子与局限">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 20px; font-weight: 700; fill: #0f172a; }
+    .h2  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .yr  { font-size: 12.5px; fill: #64748b; }
+    .kw  { font-size: 13px; font-weight: 700; fill: #0f766e; }
+    .ds  { font-size: 12.5px; fill: #334155; }
+    .lc  { font-size: 12.5px; fill: #b91c1c; }
+    .n   { font-size: 14px; font-weight: 700; fill: #ffffff; }
+    .ft  { font-size: 14px; font-weight: 700; fill: #0f172a; }
+  </style>
+
+  <rect width="960" height="830" fill="#ffffff"/>
+  <text class="t h1" x="40" y="42">AI 走过的五段路</text>
+  <text class="t h2" x="40" y="66">每段记一个标志性突破 —— 年份不用背，记住「每段想解决什么、卡在哪」就够了</text>
+
+  <!-- ===== 第 1 段 ===== -->
+  <rect x="40" y="86" width="880" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="74" cy="118" r="14" fill="#0f766e"/>
+  <text class="t n" x="74" y="123" text-anchor="middle">1</text>
+  <text class="t st" x="100" y="116">奠基与推理期</text>
+  <text class="t yr" x="100" y="136">1950 年</text>
+  <text class="t kw" x="300" y="116">关键词：图灵之问 —— 机器能思考吗？</text>
+  <text class="t ds" x="300" y="144">1950 图灵《计算机器与智能》　｜　1956 达特茅斯会议，AI 学科正式定名</text>
+  <text class="t ds" x="300" y="168">这一阶段基本只有理论，没有能落地干活的 AI —— 像先画一张蓝图，还没盖房子</text>
+  <text class="t yr" x="300" y="192">代表：论文与讨论，没有产品</text>
+
+  <!-- ===== 第 2 段 ===== -->
+  <rect x="40" y="214" width="880" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="74" cy="246" r="14" fill="#0f766e"/>
+  <text class="t n" x="74" y="251" text-anchor="middle">2</text>
+  <text class="t st" x="100" y="244">专家系统期</text>
+  <text class="t yr" x="100" y="264">1960–1980 年代</text>
+  <text class="t kw" x="300" y="244">关键词：规则写死</text>
+  <text class="t ds" x="300" y="272">把专家经验一条条写成固定 IF-THEN 规则，机器严格照规则判断</text>
+  <text class="t ds" x="300" y="296">经典案例 MYCIN（70 年代斯坦福）：发烧 ＋ 血液指标 → 怀疑败血症，推荐抗生素</text>
+  <text class="t lc" x="300" y="320">缺陷：规则写不完，碰到清单外的新情况直接罢工 → 80 年代后期遇冷，第一次 AI 寒冬</text>
+
+  <!-- ===== 第 3 段 ===== -->
+  <rect x="40" y="342" width="880" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="74" cy="374" r="14" fill="#0f766e"/>
+  <text class="t n" x="74" y="379" text-anchor="middle">3</text>
+  <text class="t st" x="100" y="372">机器学习期</text>
+  <text class="t yr" x="100" y="392">1990 年代–2011</text>
+  <text class="t kw" x="300" y="372">关键词：从数据找规律</text>
+  <text class="t ds" x="300" y="400">思路大转弯：不写全部规则，让机器从大量数据里自己总结规律，人只负责“喂数据”</text>
+  <text class="t ds" x="300" y="424">例子：短视频 / 电商个性化推荐、银行信用卡盗刷风险预警</text>
+  <text class="t lc" x="300" y="448">局限：需要人工提前帮数据提取特征，复杂场景效果有限</text>
+
+  <!-- ===== 第 4 段 ===== -->
+  <rect x="40" y="470" width="880" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="74" cy="502" r="14" fill="#0f766e"/>
+  <text class="t n" x="74" y="507" text-anchor="middle">4</text>
+  <text class="t st" x="100" y="500">深度学习期</text>
+  <text class="t yr" x="100" y="520">2012 年</text>
+  <text class="t kw" x="300" y="500">关键词：AlexNet，神经网络层层堆叠</text>
+  <text class="t ds" x="300" y="528">2012 AlexNet 在 ImageNet 大赛上大幅降低识别错误率，碾压传统机器学习方案</text>
+  <text class="t ds" x="300" y="552">原理：仿人脑神经元，多层网络自动提取特征 —— 底层识别线条边缘，上层识别轮廓物体</text>
+  <text class="t lc" x="300" y="576">局限：单任务 AI —— 会看图的不会写字，能力专一不能跨界（例子：相册识别人脸）</text>
+
+  <!-- ===== 第 5 段 ===== -->
+  <rect x="40" y="598" width="880" height="132" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+  <circle cx="74" cy="630" r="14" fill="#0f172a"/>
+  <text class="t n" x="74" y="635" text-anchor="middle">5</text>
+  <text class="t st" x="100" y="628">大模型期</text>
+  <text class="t yr" x="100" y="648">2020 至今</text>
+  <text class="t kw" x="300" y="628">关键词：万模大战 —— 一个模型什么都能干</text>
+  <text class="t ds" x="300" y="656" font-weight="700" fill="#0f766e">2017 Transformer 论文（底层地基，时间点单独记住）→ 自注意力机制，读懂长文本</text>
+  <text class="t ds" x="300" y="680">2020 GPT-3 → 2022 ChatGPT 发布，大模型正式走到大众眼前</text>
+  <text class="t ds" x="300" y="704">例子：豆包、GPT、文心一言、通义千问 —— 写周报、整理纪要、画图、写代码都干</text>
+  <text class="t yr" x="300" y="724">多任务通吃，不再是“一个模型只能干一件事”</text>
+
+  <!-- ===== 底部地基 ===== -->
+  <rect x="40" y="744" width="880" height="66" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text class="t ft" x="64" y="770">今天所有大模型踩的是同一批砖</text>
+  <text class="t ds" x="64" y="794" font-size="14">神经网络 　＋　<tspan font-weight="700" fill="#0f766e">Transformer 架构（2017，真正的地基）</tspan>　＋　 海量数据</text>
+</svg>

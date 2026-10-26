@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="视频蒸馏链路：输入链接、下载、提取音频、转写成文、进入六阶段蒸馏、输出 Skill 集合">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .n  { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+    .st { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+  </style>
+
+  <rect width="520" height="300" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">视频蒸馏：多一步前置，但后面完全复用</text>
+  <text class="t nt" x="30" y="55">蒸馏的所有步骤都建立在文本上，所以视频必须先落到文字才能进流水线</text>
+
+  <rect x="30" y="76" width="76" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t st" x="68" y="102" text-anchor="middle">视频</text>
+  <text class="t st" x="68" y="120" text-anchor="middle">链接</text>
+
+  <rect x="116" y="76" width="76" height="62" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <circle cx="142" cy="98" r="11" fill="#2563EB"/>
+  <text class="t n" x="142" y="103" text-anchor="middle">1</text>
+  <text class="t st" x="154" y="110">下载</text>
+  <text class="t ds" x="132" y="130">有平台限制</text>
+
+  <rect x="202" y="76" width="76" height="62" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <circle cx="228" cy="98" r="11" fill="#2563EB"/>
+  <text class="t n" x="228" y="103" text-anchor="middle">2</text>
+  <text class="t st" x="240" y="110">提音频</text>
+  <text class="t ds" x="218" y="130">去掉画面</text>
+
+  <rect x="288" y="76" width="88" height="62" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <circle cx="314" cy="98" r="11" fill="#0EA5E9"/>
+  <text class="t n" x="314" y="103" text-anchor="middle">3</text>
+  <text class="t st" x="326" y="110">转写成文</text>
+  <text class="t ds" x="304" y="130">耗时最长</text>
+
+  <rect x="386" y="76" width="104" height="62" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <circle cx="412" cy="98" r="11" fill="#8B5CF6"/>
+  <text class="t n" x="412" y="103" text-anchor="middle">4</text>
+  <text class="t st" x="424" y="110">六阶段蒸馏</text>
+  <text class="t ds" x="438" y="130">完全复用</text>
+
+  <path d="M108 107 L114 107" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M194 107 L200 107" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M280 107 L286 107" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M378 107 L384 107" stroke="#94A3B8" stroke-width="2"/>
+
+  <rect x="30" y="154" width="460" height="52" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t st" x="46" y="176">产出一组 Skill 集合 —— 之后和书蒸馏的产物可以混在一起用</text>
+  <text class="t ds" x="46" y="196">同一主题的多个视频应合并蒸馏，重复原则会被自动归并成一个</text>
+
+  <rect x="30" y="222" width="222" height="60" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text class="t st" x="46" y="244" fill="#B91C1C">转写的两个成本</text>
+  <text class="t ds" x="46" y="264">一小时内容，本地转写接近一小时</text>
+  <text class="t ds" x="46" y="278">专业术语错字会连累后面所有阶段</text>
+
+  <rect x="268" y="222" width="222" height="60" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t st" x="284" y="244" fill="#0F766E">下载的平台限制</text>
+  <text class="t ds" x="284" y="264">主流平台大多有开源工具可覆盖</text>
+  <text class="t ds" x="284" y="278">视频号目前不支持自动化获取</text>
+</svg>

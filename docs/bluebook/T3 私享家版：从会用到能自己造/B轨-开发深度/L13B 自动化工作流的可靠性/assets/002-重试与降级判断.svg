@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" width="520" height="320" role="img" aria-label="重试与降级的判断路径：先看故障类型再定手段">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 12.5px; font-weight: 700; fill: #0F172A; }
+    .a  { font-size: 11.5px; fill: #475569; }
+    .nt { font-size: 12px; fill: #64748B; }
+  </style>
+
+  <rect width="520" height="320" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">重试只治临时性故障</text>
+  <text class="t nt" x="30" y="53">输入问题和配置问题重试一万次也是错的 —— 先分类，再决定用哪一招</text>
+
+  <rect x="180" y="72" width="160" height="34" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t q" x="194" y="94" fill="#1D4ED8">这次失败是哪一类？</text>
+
+  <path d="M180 89 L112 89 L112 128" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+  <path d="M340 89 L408 89 L408 128" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+  <text class="t a" x="150" y="82" fill="#0F766E">临时的</text>
+  <text class="t a" x="360" y="82" fill="#C2410C">结构性的</text>
+
+  <rect x="30" y="128" width="164" height="34" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <text class="t q" x="44" y="150" fill="#0F766E">等一等就能好</text>
+  <text class="t a" x="44" y="180">超时、限流、推送通道不通</text>
+  <text class="t a" x="44" y="198">手段：退避重试，次数设上限</text>
+  <text class="t a" x="44" y="216" fill="#0F766E">超过上限就降级</text>
+
+  <rect x="326" y="128" width="164" height="34" rx="8" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text class="t q" x="340" y="150" fill="#C2410C">等多久都一样</text>
+  <text class="t a" x="340" y="180">认证失效、参数配错、无内容</text>
+  <text class="t a" x="340" y="198">手段：不重试，直接转人工</text>
+  <text class="t a" x="340" y="216" fill="#C2410C">重试只会刷满失败记录</text>
+
+  <rect x="30" y="238" width="460" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t q" x="46" y="258">降级的三档：带着已知的不完整继续干，并把不完整写出来</text>
+  <text class="t a" x="46" y="278">三源正常 → 出清单并标注缺失｜两源正常 → 出简化清单｜零源 → 只推说明</text>
+
+  <text class="t nt" x="30" y="312">无上限重试会把小抖动放大成雪崩： 你本来只想救一个来源，最后四个都垮</text>
+</svg>

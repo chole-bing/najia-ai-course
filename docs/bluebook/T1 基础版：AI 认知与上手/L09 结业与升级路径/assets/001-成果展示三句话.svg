@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="成果展示三句话模板：我展示的是什么、它过了哪几步门禁、我改了哪一项因为什么">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .q   { font-size: 14px; fill: #0f172a; }
+    .tag { font-size: 12px; font-weight: 700; fill: #0f766e; }
+  </style>
+
+  <rect width="960" height="360" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">展示一件成品，三句话就够</text>
+  <text class="t nt" x="40" y="68">这三句不是形式 —— 循环五步全在里面</text>
+
+  <g>
+    <rect x="40" y="92" width="880" height="56" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text class="t tag" x="64" y="116">第一句</text>
+    <text class="t q" x="150" y="116">我展示的是</text>
+    <rect x="278" y="102" width="240" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+    <text class="t ds" x="290" y="120" fill="#94a3b8">（成品名称）</text>
+    <text class="t ds" x="540" y="116">说清它是什么</text>
+    <text class="t ds" x="64" y="138">对应循环的：产出</text>
+
+    <rect x="40" y="160" width="880" height="56" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text class="t tag" x="64" y="184">第二句</text>
+    <text class="t q" x="150" y="184">它过了这几步门禁</text>
+    <rect x="368" y="170" width="280" height="26" rx="4" fill="#ffffff" stroke="#99f6e4"/>
+    <text class="t ds" x="380" y="188" fill="#94a3b8">（哪几步、哪几项）</text>
+    <text class="t ds" x="680" y="184">考的是「自检」</text>
+    <text class="t ds" x="64" y="206">说得出过了哪几步，说明你真照清单打钩了</text>
+
+    <rect x="40" y="228" width="880" height="56" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+    <text class="t tag" x="64" y="252" fill="#92400e">第三句</text>
+    <text class="t q" x="150" y="252">我改的是第</text>
+    <rect x="285" y="238" width="60" height="26" rx="4" fill="#ffffff" stroke="#fde68a"/>
+    <text class="t ds" x="300" y="256" fill="#94a3b8">__项</text>
+    <text class="t q" x="360" y="252">，因为</text>
+    <rect x="424" y="238" width="280" height="26" rx="4" fill="#ffffff" stroke="#fde68a"/>
+    <text class="t ds" x="436" y="256" fill="#94a3b8">（为什么这么改）</text>
+    <text class="t ds" x="64" y="274" fill="#92400e">考的是「修正」+「回归」—— 说得出具体改哪项，才算真走了循环</text>
+  </g>
+
+  <rect x="40" y="300" width="880" height="46" rx="10" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t ds" x="64" y="320" font-weight="700" fill="#b91c1c">照妖镜</text>
+  <text class="t ds" x="64" y="338"><tspan font-weight="700" fill="#0f172a">说得出具体改哪一项 = 你真走了循环；说不出来 = 那五步是抄的</tspan></text>
+</svg>

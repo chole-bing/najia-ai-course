@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" role="img" aria-label="交给机器守门禁前的三道门槛，以及部分环节失败时的降级出路">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12.5px; fill: #64748B; }
+    .st { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 12px; fill: #475569; }
+    .n  { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+
+  <rect width="520" height="400" fill="#FFFFFF"/>
+  <text class="t h1" x="24" y="32">交给机器守门禁之前</text>
+  <text class="t nt" x="24" y="52">三道门槛全过才谈得上定时；一个环节坏了，不能把整件事拖死</text>
+
+  <!-- 三道门槛 -->
+  <rect x="24" y="70" width="150" height="118" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
+  <circle cx="46" cy="94" r="11" fill="#2563EB"/>
+  <text class="t n" x="46" y="98" text-anchor="middle">1</text>
+  <text class="t st" x="64" y="99">跑过三次</text>
+  <text class="t ds" x="38" y="124">同一个任务说明手动</text>
+  <text class="t ds" x="38" y="141">跑过至少三次，输出</text>
+  <text class="t ds" x="38" y="158">质量与格式基本稳定</text>
+
+  <rect x="185" y="70" width="150" height="118" rx="10" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <circle cx="207" cy="94" r="11" fill="#8B5CF6"/>
+  <text class="t n" x="207" y="98" text-anchor="middle">2</text>
+  <text class="t st" x="225" y="99">说得清</text>
+  <text class="t ds" x="199" y="124">什么时候跑、依赖什么</text>
+  <text class="t ds" x="199" y="141">来源、交什么格式，三件</text>
+  <text class="t ds" x="199" y="158">都要能一句话讲明</text>
+
+  <rect x="346" y="70" width="150" height="118" rx="10" fill="#EFF6FF" stroke="#0EA5E9"/>
+  <circle cx="368" cy="94" r="11" fill="#0EA5E9"/>
+  <text class="t n" x="368" y="98" text-anchor="middle">3</text>
+  <text class="t st" x="386" y="99">有人管</text>
+  <text class="t ds" x="360" y="124">出事谁处理、怎么告警</text>
+  <text class="t ds" x="360" y="141">、怎么临时停用而不影响</text>
+  <text class="t ds" x="360" y="158">其他流程</text>
+
+  <text class="t ds" x="260" y="212" text-anchor="middle">只满足第一条就急着自动化，是大多数失败的起点</text>
+
+  <!-- 分隔 -->
+  <line x1="24" y1="228" x2="496" y2="228" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- 降级 -->
+  <text class="t st" x="24" y="256">一个环节坏了，不该全盘停摆</text>
+
+  <rect x="24" y="272" width="232" height="104" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text class="t ds" x="40" y="296" font-weight="700" fill="#0F172A">抓取阶段：部分来源失败</text>
+  <rect x="40" y="306" width="200" height="26" rx="6" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t ds" x="52" y="324" fill="#B91C1C">全盘失败 —— 不合格</text>
+  <rect x="40" y="340" width="200" height="26" rx="6" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t ds" x="52" y="358" fill="#1D4ED8">标记该来源缺失，继续聚合其余</text>
+
+  <rect x="264" y="272" width="232" height="104" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text class="t ds" x="280" y="296" font-weight="700" fill="#0F172A">推送阶段：目标不可达</text>
+  <rect x="280" y="306" width="200" height="26" rx="6" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t ds" x="292" y="324" fill="#B91C1C">内容丢失 —— 不合格</text>
+  <rect x="280" y="340" width="200" height="26" rx="6" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t ds" x="292" y="358" fill="#1D4ED8">保留已生成内容，告警待处理</text>
+</svg>

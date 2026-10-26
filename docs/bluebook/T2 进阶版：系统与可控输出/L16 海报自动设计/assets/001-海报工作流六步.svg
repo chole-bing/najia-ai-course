@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="海报工作流六步：从需求结构化、视觉规格定义、生成主视觉、多尺寸适配、风格一致性检查到批量导出，两道人工关口">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .bt  { font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11px; fill: #475569; }
+    .tag { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    .wn  { font-size: 11px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text class="t h" x="20" y="28">海报工作流六步</text>
+  <text class="t sub" x="20" y="48">核心不是出图，是先把"好看"翻译成规格</text>
+
+  <!-- 上排三个 -->
+  <g>
+    <rect x="20" y="76" width="146" height="70" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="20" y="76" width="146" height="18" rx="8" fill="#64748b"/>
+    <text class="t tag" x="93" y="89" text-anchor="middle">人 + AI</text>
+    <text class="t bt" x="32" y="112">1 需求结构化</text>
+    <text class="t ds" x="32" y="130">主题/卖点/渠道/尺寸</text>
+    <text class="t ds" x="32" y="144">缺字段就回问，不猜</text>
+  </g>
+
+  <g>
+    <rect x="186" y="76" width="146" height="70" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="186" y="76" width="146" height="18" rx="8" fill="#2563eb"/>
+    <text class="t tag" x="259" y="89" text-anchor="middle">AI</text>
+    <text class="t bt" x="198" y="112">2 视觉规格定义</text>
+    <text class="t ds" x="198" y="130">把"好看"翻译成</text>
+    <text class="t ds" x="198" y="144">色值/字号/比例/留白</text>
+  </g>
+
+  <g>
+    <rect x="352" y="76" width="148" height="70" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="352" y="76" width="148" height="18" rx="8" fill="#2563eb"/>
+    <text class="t tag" x="426" y="89" text-anchor="middle">AI</text>
+    <text class="t bt" x="364" y="112">3 生成主视觉</text>
+    <text class="t ds" x="364" y="130">按规格，不按感觉</text>
+    <text class="t ds" x="364" y="144">不符合就逐条比对返工</text>
+  </g>
+
+  <!-- 下排三个 -->
+  <g>
+    <rect x="20" y="172" width="146" height="70" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="20" y="172" width="146" height="18" rx="8" fill="#0ea5e9"/>
+    <text class="t tag" x="93" y="185" text-anchor="middle">AI</text>
+    <text class="t bt" x="32" y="208">4 多尺寸适配</text>
+    <text class="t ds" x="32" y="226">不是简单缩放，</text>
+    <text class="t ds" x="32" y="240">每个尺寸独立排版</text>
+  </g>
+
+  <g>
+    <rect x="186" y="172" width="146" height="70" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="186" y="172" width="146" height="18" rx="8" fill="#0ea5e9"/>
+    <text class="t tag" x="259" y="185" text-anchor="middle">AI + 人</text>
+    <text class="t bt" x="198" y="208">5 风格一致性检查</text>
+    <text class="t ds" x="198" y="226">按风格三问核对：</text>
+    <text class="t ds" x="198" y="240">配色/字体/留白</text>
+  </g>
+
+  <g>
+    <rect x="352" y="172" width="148" height="70" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <rect x="352" y="172" width="148" height="18" rx="8" fill="#8b5cf6"/>
+    <text class="t tag" x="426" y="185" text-anchor="middle">AI + 人</text>
+    <text class="t bt" x="364" y="208">6 导出与合规校对</text>
+    <text class="t ds" x="364" y="226">按渠道尺寸命名，</text>
+    <text class="t ds" x="364" y="240">标识与字体来源逐张核</text>
+  </g>
+
+  <!-- 人工关口 -->
+  <rect x="332" y="150" width="70" height="20" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text class="t wn" x="367" y="164" text-anchor="middle">人工关口</text>
+
+  <!-- 底部总结 -->
+  <rect x="20" y="258" width="480" height="30" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="32" y="277">和发票流程同构：AI 跑完全程，但规格拍板与最终交付都留给人</text>
+</svg>

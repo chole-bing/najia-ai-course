@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="两支团队的闭环：拆解学习规律、形成拍摄手册、生成生产、人工验收发布、数据复盘、再回到拆解">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .bt  { font-size: 12px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 10.5px; fill: #475569; }
+    .ar  { font-size: 14px; font-weight: 700; fill: #8b5cf6; }
+    .wn  { font-size: 10.5px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text class="t h" x="20" y="26">学习 → 生产 → 发布 → 复盘 → 再学习</text>
+  <text class="t sub" x="20" y="46">闭环成立与否，取决于数据能不能回到第一步</text>
+
+  <!-- 上排三个 -->
+  <g>
+    <rect x="20" y="62" width="146" height="72" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="20" y="62" width="146" height="18" rx="8" fill="#0ea5e9"/>
+    <text class="t ds" x="93" y="75" text-anchor="middle" fill="#ffffff" font-weight="700">1 拆解团队</text>
+    <text class="t bt" x="32" y="98">从作品里学规律</text>
+    <text class="t ds" x="32" y="116">景别、运镜、节奏、</text>
+    <text class="t ds" x="32" y="130">色调、镜头时长</text>
+  </g>
+
+  <line x1="168" y1="98" x2="182" y2="98" stroke="#8b5cf6" stroke-width="1.5"/>
+  <path d="M180 94 L186 98 L180 102" fill="none" stroke="#8b5cf6" stroke-width="1.5"/>
+
+  <g>
+    <rect x="187" y="62" width="146" height="72" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="187" y="62" width="146" height="18" rx="8" fill="#64748b"/>
+    <text class="t ds" x="260" y="75" text-anchor="middle" fill="#ffffff" font-weight="700">2 拍摄手册</text>
+    <text class="t bt" x="199" y="98">把规律固化下来</text>
+    <text class="t ds" x="199" y="116">开场景别与秒数、</text>
+    <text class="t ds" x="199" y="130">信息点密度、镜头时长</text>
+  </g>
+
+  <line x1="335" y1="98" x2="349" y2="98" stroke="#8b5cf6" stroke-width="1.5"/>
+  <path d="M347 94 L353 98 L347 102" fill="none" stroke="#8b5cf6" stroke-width="1.5"/>
+
+  <g>
+    <rect x="354" y="62" width="146" height="72" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="354" y="62" width="146" height="18" rx="8" fill="#2563eb"/>
+    <text class="t ds" x="427" y="75" text-anchor="middle" fill="#ffffff" font-weight="700">3 生成团队</text>
+    <text class="t bt" x="366" y="98">按手册生产新片</text>
+    <text class="t ds" x="366" y="116">热点、脚本、分镜、</text>
+    <text class="t ds" x="366" y="130">渲染</text>
+  </g>
+
+  <!-- 下排两个，从右往左 -->
+  <line x1="427" y1="136" x2="427" y2="150" stroke="#8b5cf6" stroke-width="1.5"/>
+  <path d="M423 148 L427 154 L431 148" fill="none" stroke="#8b5cf6" stroke-width="1.5"/>
+
+  <g>
+    <rect x="354" y="156" width="146" height="72" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <rect x="354" y="156" width="146" height="18" rx="8" fill="#8b5cf6"/>
+    <text class="t ds" x="427" y="169" text-anchor="middle" fill="#ffffff" font-weight="700">4 人工验收与发布</text>
+    <text class="t bt" x="366" y="192">四问过一遍</text>
+    <text class="t ds" x="366" y="210">画面、音乐、字体、</text>
+    <text class="t ds" x="366" y="224">肖像授权</text>
+  </g>
+
+  <line x1="352" y1="192" x2="338" y2="192" stroke="#8b5cf6" stroke-width="1.5"/>
+  <path d="M340 188 L334 192 L340 196" fill="none" stroke="#8b5cf6" stroke-width="1.5"/>
+
+  <g>
+    <rect x="187" y="156" width="146" height="72" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <rect x="187" y="156" width="146" height="18" rx="8" fill="#8b5cf6"/>
+    <text class="t ds" x="260" y="169" text-anchor="middle" fill="#ffffff" font-weight="700">5 数据复盘</text>
+    <text class="t bt" x="199" y="192">统一口径再比</text>
+    <text class="t ds" x="199" y="210">播放完成率、互动率</text>
+    <text class="t ds" x="199" y="224">要看趋势不看单条</text>
+  </g>
+
+  <!-- 回到第一步 -->
+  <line x1="185" y1="192" x2="93" y2="192" stroke="#8b5cf6" stroke-width="1.5"/>
+  <line x1="93" y1="192" x2="93" y2="136" stroke="#8b5cf6" stroke-width="1.5"/>
+  <path d="M89 138 L93 132 L97 138" fill="none" stroke="#8b5cf6" stroke-width="1.5"/>
+  <rect x="20" y="180" width="60" height="24" rx="5" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <text class="t wn" x="50" y="196" text-anchor="middle">闭环在这</text>
+
+  <!-- 底部 -->
+  <rect x="20" y="244" width="480" height="42" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="34" y="261">如果复盘数据不回到第 1 步，拆解团队就永远在模仿一个固定的、不更新的样本，</text>
+  <text class="t ds" x="34" y="277">团队会一直停在"模仿"，而不是"迭代"。</text>
+</svg>

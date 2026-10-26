@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 372" width="520" height="372" role="img" aria-label="投资分析四步链路：拉取、清洗、分析、简报，标注每步AI做什么人把关什么">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .n   { font-size: 11.5px; font-weight: 700; fill: #ffffff; }
+    .bt  { font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11px; fill: #475569; }
+    .wn  { font-size: 10.5px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="520" height="372" fill="#ffffff"/>
+  <text class="t h" x="20" y="26">一条每天能重复跑的链路</text>
+  <text class="t sub" x="20" y="46">四步：拉取 → 清洗 → 分析 → 简报　　仅用于辅助研究</text>
+
+  <g>
+    <rect x="20" y="62" width="480" height="52" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="20" y="62" width="34" height="52" rx="8" fill="#64748b"/>
+    <text class="t n" x="37" y="93" text-anchor="middle">1</text>
+    <text class="t bt" x="66" y="82">拉取</text>
+    <text class="t ds" x="66" y="100">AI：识别字段、说明口径　　人：数据源可不可信</text>
+    <rect x="360" y="74" width="128" height="20" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text class="t ds" x="424" y="88" text-anchor="middle">先认字段，别急着算</text>
+  </g>
+
+  <g>
+    <rect x="20" y="122" width="480" height="52" rx="8" fill="#fffbeb" stroke="#f59e0b"/>
+    <rect x="20" y="122" width="34" height="52" rx="8" fill="#f59e0b"/>
+    <text class="t n" x="37" y="153" text-anchor="middle">2</text>
+    <text class="t bt" x="66" y="142">清洗</text>
+    <text class="t ds" x="66" y="160">AI：诊断并给改前改后对照　　人：它有没有擅自改数</text>
+    <rect x="352" y="134" width="136" height="20" rx="5" fill="#ffffff" stroke="#fcd34d"/>
+    <text class="t wn" x="420" y="148" text-anchor="middle">最容易翻车的一步</text>
+  </g>
+
+  <g>
+    <rect x="20" y="182" width="480" height="52" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="20" y="182" width="34" height="52" rx="8" fill="#2563eb"/>
+    <text class="t n" x="37" y="213" text-anchor="middle">3</text>
+    <text class="t bt" x="66" y="202">分析</text>
+    <text class="t ds" x="66" y="220">AI：出描述性结论句式　　人：结论里有没有预测色彩</text>
+    <rect x="346" y="194" width="142" height="20" rx="5" fill="#ffffff" stroke="#bfdbfe"/>
+    <text class="t ds" x="417" y="208" text-anchor="middle">只描述，不预测</text>
+  </g>
+
+  <g>
+    <rect x="20" y="242" width="480" height="52" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="20" y="242" width="34" height="52" rx="8" fill="#0ea5e9"/>
+    <text class="t n" x="37" y="273" text-anchor="middle">4</text>
+    <text class="t bt" x="66" y="262">简报</text>
+    <text class="t ds" x="66" y="280">AI：排版与归纳　　人：风险提示写没写、写没写具体</text>
+    <rect x="340" y="254" width="148" height="20" rx="5" fill="#ffffff" stroke="#bae6fd"/>
+    <text class="t ds" x="414" y="268" text-anchor="middle">无风险提示不成简报</text>
+  </g>
+
+  <line x1="120" y1="294" x2="120" y2="306" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="300" y1="294" x2="300" y2="306" stroke="#cbd5e1" stroke-width="1.5"/>
+  <path d="M120 306 L300 306" stroke="#cbd5e1" stroke-width="1.5" fill="none"/>
+  <line x1="210" y1="306" x2="210" y2="316" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <rect x="20" y="318" width="480" height="38" rx="6" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t wn" x="34" y="333">五条线：不预测涨跌、不写金额与收益率、不当投资依据、</text>
+  <text class="t wn" x="34" y="349">不判断拐点与价格见底、识别结果必须交叉验证</text>
+</svg>

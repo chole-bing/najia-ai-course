@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="三行进度表填写样例：目标、里程碑、下一个任务">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .k   { font-size: 14px; font-weight: 700; fill: #0f766e; }
+    .v   { font-size: 13.5px; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .ck  { font-size: 13px; fill: #0f766e; font-weight: 700; }
+  </style>
+
+  <rect width="960" height="360" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">三行进度表：把进度写到纸面上</text>
+  <text class="t nt" x="40" y="68">跨天的活你会忘，AI 也不记得你上次说到哪 —— 这是你和 AI 之间唯一的共享记忆</text>
+
+  <rect x="40" y="90" width="880" height="146" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+
+  <text class="t k" x="64" y="124">目标</text>
+  <text class="t v" x="150" y="124">一份部门年度总结，能直接提交</text>
+
+  <line x1="64" y1="140" x2="896" y2="140" stroke="#f1f5f9"/>
+
+  <text class="t k" x="64" y="166">里程碑</text>
+  <text class="t v" x="150" y="166">① 素材收齐</text>
+  <text class="t ck" x="262" y="166">✔ 已完成</text>
+  <text class="t v" x="360" y="166">② 结构定好</text>
+  <text class="t v" x="470" y="166">③ 正文写完</text>
+  <text class="t v" x="580" y="166">④ 通读定稿</text>
+
+  <line x1="64" y1="182" x2="896" y2="182" stroke="#f1f5f9"/>
+
+  <text class="t k" x="64" y="210">下一个任务</text>
+  <rect x="180" y="192" width="700" height="32" rx="6" fill="#fffbeb" stroke="#fde68a"/>
+  <text class="t v" x="192" y="213" font-weight="700">把今年 12 个月的月报找出来，汇总成一份素材清单</text>
+
+  <text class="t ds" x="64" y="230">只写“下一件能立刻动手的小事”，不要写成大指令</text>
+
+  <!-- 检验标准 -->
+  <rect x="40" y="252" width="880" height="72" rx="10" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t ds" x="64" y="276" font-weight="700" fill="#b91c1c">第三行的检验标准</text>
+  <text class="t ds" x="64" y="298" font-size="13.5">这一行必须<tspan font-weight="700" fill="#0f172a">能直接发给 AI</tspan>。如果写的还是“把年度总结写好”这种大指令，说明还没拆到位 —— 再切一片。</text>
+  <text class="t ds" x="64" y="316">拆到“能立刻动手”为止，就不拆了</text>
+</svg>

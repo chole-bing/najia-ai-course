@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" width="520" height="260" role="img" aria-label="失败回退三步：识别、定位、回退">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .m  { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .a  { font-size: 11.5px; fill: #475569; }
+    .nt { font-size: 12px; fill: #64748B; }
+  </style>
+
+  <rect width="520" height="260" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">故障处置：固定三步</text>
+  <text class="t nt" x="30" y="53">前两步照着做就行，第二步是唯一需要判断力的一步</text>
+
+  <rect x="30" y="76" width="132" height="60" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t m" x="46" y="100" fill="#1D4ED8">一 识别</text>
+  <text class="t a" x="46" y="120">告警响，界面异常</text>
+
+  <path d="M162 106 L188 106" stroke="#0EA5E9" stroke-width="1.6"/>
+  <path d="M182 102 L188 106 L182 110" fill="none" stroke="#0EA5E9" stroke-width="1.6"/>
+
+  <rect x="192" y="76" width="132" height="60" rx="8" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t m" x="208" y="100" fill="#7C3AED">二 定位</text>
+  <text class="t a" x="208" y="120">看日志，判断错在哪</text>
+
+  <path d="M324 106 L350 106" stroke="#0EA5E9" stroke-width="1.6"/>
+  <path d="M344 102 L350 106 L344 110" fill="none" stroke="#0EA5E9" stroke-width="1.6"/>
+
+  <rect x="354" y="76" width="136" height="60" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <text class="t m" x="370" y="100" fill="#0F766E">三 回退</text>
+  <text class="t a" x="370" y="120">退回上一可用版本</text>
+
+  <rect x="30" y="154" width="460" height="66" rx="8" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t m" x="46" y="178" fill="#B91C1C">什么时候立刻放弃重试</text>
+  <text class="t a" x="46" y="198">重试次数到了上限，或者错误码指向结构性问题而不是临时抖动 —— 立即回退</text>
+  <text class="t a" x="46" y="214">回退不是失败，是成熟的表现：你早就准备好了上一个可用版本</text>
+</svg>

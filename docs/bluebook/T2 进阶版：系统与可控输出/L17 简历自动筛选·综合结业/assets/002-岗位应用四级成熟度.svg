@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="岗位应用四级成熟度：L1单次辅助、L2固定模板、L3工作流、L4团队能力，每级有各自的进入下一级条件">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .bt  { font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11.5px; fill: #475569; }
+    .lv  { font-size: 13px; font-weight: 700; fill: #ffffff; }
+    .nx  { font-size: 10.5px; font-weight: 700; fill: #64748b; }
+  </style>
+
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text class="t h" x="20" y="28">岗位应用的四级成熟度</text>
+  <text class="t sub" x="20" y="48">判断依据不是"会多少技巧"，而是"活做到什么程度"</text>
+
+  <!-- L1 -->
+  <rect x="20" y="72" width="112" height="106" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="20" y="72" width="112" height="24" rx="8" fill="#64748b"/>
+  <text class="t lv" x="76" y="89" text-anchor="middle">L1 单次辅助</text>
+  <text class="t ds" x="32" y="114">人给完整材料</text>
+  <text class="t ds" x="32" y="130">AI 出草稿</text>
+  <text class="t ds" x="32" y="152">纪要、摘要、表格</text>
+
+  <!-- L2 -->
+  <rect x="144" y="72" width="112" height="106" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+  <rect x="144" y="72" width="112" height="24" rx="8" fill="#2563eb"/>
+  <text class="t lv" x="200" y="89" text-anchor="middle">L2 固定模板</text>
+  <text class="t ds" x="156" y="114">用任务卡和</text>
+  <text class="t ds" x="156" y="130">标准输出</text>
+  <text class="t ds" x="156" y="152">周报、复盘、简报</text>
+
+  <!-- L3 -->
+  <rect x="268" y="72" width="112" height="106" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+  <rect x="268" y="72" width="112" height="24" rx="8" fill="#0ea5e9"/>
+  <text class="t lv" x="324" y="89" text-anchor="middle">L3 工作流</text>
+  <text class="t ds" x="280" y="114">技能、资料库、</text>
+  <text class="t ds" x="280" y="130">连接器协作</text>
+  <text class="t ds" x="280" y="152">内容流、报表流</text>
+
+  <!-- L4 -->
+  <rect x="392" y="72" width="108" height="106" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <rect x="392" y="72" width="108" height="24" rx="8" fill="#8b5cf6"/>
+  <text class="t lv" x="446" y="89" text-anchor="middle">L4 团队能力</text>
+  <text class="t ds" x="404" y="114">项目、专家团、</text>
+  <text class="t ds" x="404" y="130">自动化运行</text>
+  <text class="t ds" x="404" y="152">部门级数字员工</text>
+
+  <!-- 上升箭头 -->
+  <g stroke="#94a3b8" stroke-width="1.2" fill="none">
+    <path d="M76 182 L76 196"/>
+    <path d="M200 182 L200 196"/>
+    <path d="M324 182 L324 196"/>
+  </g>
+  <g stroke="#94a3b8" stroke-width="1.2" fill="none" marker-end="url(#ar)">
+    <path d="M72 186 L80 194"/>
+  </g>
+
+  <!-- 进入下一级的条件 -->
+  <rect x="20" y="200" width="480" height="52" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t bt" x="32" y="220">进入下一级的条件</text>
+  <text class="t ds" x="32" y="240">L1→L2 输出可验收，连续成功三次 ｜ L2→L3 输入字段与验收规则稳定 ｜ L3→L4 有负责人、日志和异常处理</text>
+
+  <!-- 底部 -->
+  <rect x="20" y="262" width="480" height="26" rx="6" fill="#fffbeb" stroke="#fbbf24"/>
+  <text class="t ds" x="32" y="279" fill="#92400e" font-weight="700">低频、差异大、责任重的活停在 L1 更合理——成熟度是标尺，不是目标</text>
+</svg>

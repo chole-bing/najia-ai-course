@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 356" width="520" height="356" role="img" aria-label="收藏整理五步：收集、清洗、归类、提炼、关联，第4步提炼标注为最关键">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .n   { font-size: 11.5px; font-weight: 700; fill: #ffffff; }
+    .bt  { font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11px; fill: #475569; }
+    .wn  { font-size: 10.5px; font-weight: 700; fill: #b45309; }
+    .gk  { font-size: 11px; font-weight: 700; fill: #0f766e; }
+  </style>
+
+  <rect width="520" height="356" fill="#ffffff"/>
+  <text class="t h" x="20" y="26">收藏整理五步范式</text>
+  <text class="t sub" x="20" y="46">顺序固定，每一步都有可检查的产出</text>
+
+  <g>
+    <rect x="20" y="62" width="146" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="20" y="62" width="146" height="19" rx="8" fill="#64748b"/>
+    <text class="t n" x="93" y="76" text-anchor="middle">第1 步</text>
+    <text class="t bt" x="32" y="100">收集</text>
+    <text class="t ds" x="32" y="120">把散落的归拢到一处</text>
+    <text class="t ds" x="32" y="136">这一步先不分类</text>
+    <text class="t ds" x="32" y="152">只解决"散"这一个字</text>
+  </g>
+
+  <g>
+    <rect x="187" y="62" width="146" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="187" y="62" width="146" height="19" rx="8" fill="#64748b"/>
+    <text class="t n" x="260" y="76" text-anchor="middle">第 2 步</text>
+    <text class="t bt" x="199" y="100">清洗</text>
+    <text class="t ds" x="199" y="120">重复合并，无效弃掉</text>
+    <text class="t ds" x="199" y="136">小步快跑，别一次清空</text>
+    <text class="t ds" x="199" y="152">每天十条，一周见底</text>
+  </g>
+
+  <g>
+    <rect x="354" y="62" width="146" height="96" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="354" y="62" width="146" height="19" rx="8" fill="#2563eb"/>
+    <text class="t n" x="427" y="76" text-anchor="middle">第 3 步</text>
+    <text class="t bt" x="366" y="100">归类</text>
+    <text class="t ds" x="366" y="120">打主题级标签</text>
+    <text class="t ds" x="366" y="136">先粗后细，别一次三层</text>
+    <text class="t ds" x="366" y="152">标签是长出来的</text>
+  </g>
+
+  <g>
+    <rect x="20" y="178" width="240" height="112" rx="8" fill="#fffbeb" stroke="#f59e0b"/>
+    <rect x="20" y="178" width="240" height="19" rx="8" fill="#f59e0b"/>
+    <text class="t n" x="140" y="192" text-anchor="middle">第 4 步 · 最关键也最常被跳过</text>
+    <text class="t bt" x="32" y="216">提炼</text>
+    <text class="t ds" x="32" y="236">用一句话写出"这条能帮我做什么"</text>
+    <text class="t ds" x="32" y="254">记原话，不扩写、不评价</text>
+    <rect x="32" y="264" width="216" height="18" rx="5" fill="#ffffff" stroke="#fcd34d"/>
+    <text class="t wn" x="140" y="277" text-anchor="middle">不提炼的条目 = 永远不会再打开</text>
+  </g>
+
+  <g>
+    <rect x="281" y="178" width="219" height="112" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <rect x="281" y="178" width="219" height="19" rx="8" fill="#8b5cf6"/>
+    <text class="t n" x="390" y="192" text-anchor="middle">第 5 步</text>
+    <text class="t bt" x="293" y="216">关联</text>
+    <text class="t ds" x="293" y="236">挂到当前项目或已有条目上</text>
+    <text class="t ds" x="293" y="254">让它出现在你干活时会看到的地方</text>
+    <rect x="293" y="264" width="195" height="18" rx="5" fill="#ffffff" stroke="#ddd6fe"/>
+    <text class="t gk" x="390" y="277" text-anchor="middle">别省这步，检索路径靠它</text>
+  </g>
+
+  <rect x="20" y="306" width="480" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="34" y="322">五步做完，再问一次三问：</text>
+  <text class="t ds" x="34" y="336">可检索（想得起来在哪儿）、可理解（三秒知道讲什么）、可复用（能进正在做的事）</text>
+</svg>

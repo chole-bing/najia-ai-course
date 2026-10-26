@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="颗粒度判断：一条任务够不够小，看你现在能不能立刻动手">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .k   { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .cd  { font-family: Consolas, Menlo, monospace; font-size: 12.5px; fill: #0f172a; }
+    .lb  { font-size: 13.5px; font-weight: 700; }
+  </style>
+
+  <rect width="960" height="400" fill="#ffffff"/>
+  <text class="t h1" x="40" y="42">一条任务够不够小：看你现在能不能立刻动手</text>
+  <text class="t nt" x="40" y="66">不是"大致想清楚要做什么"，是"手已经放在键盘上了"</text>
+
+  <!-- 左：还太大 -->
+  <rect x="40" y="92" width="410" height="188" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="40" y="92" width="410" height="34" rx="12" fill="#eff6ff"/>
+  <text class="t lb" x="64" y="115" fill="#2563eb">还太大 —— 你还得先想</text>
+
+  <rect x="64" y="140" width="362" height="30" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t cd" x="78" y="160">整理今年的销售数据</text>
+
+  <text class="t ds" x="64" y="196">看着具体，其实还悬着三件事：</text>
+  <text class="t ds" x="80" y="218">· 整理成什么样、按什么维度分</text>
+  <text class="t ds" x="80" y="238">· 数据在哪个文件、字段叫什么</text>
+  <text class="t ds" x="80" y="258">· 做完了交出来的是个什么东西</text>
+
+  <!-- 右：够小 -->
+  <rect x="510" y="92" width="410" height="188" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-width="1.5"/>
+  <rect x="510" y="92" width="410" height="34" rx="12" fill="#f0f9ff"/>
+  <text class="t lb" x="534" y="115" fill="#0ea5e9">够小 —— 打开文件夹就能干</text>
+
+  <rect x="534" y="140" width="362" height="30" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text class="t cd" x="548" y="160">把 12 个月的月报找出来，汇总成清单</text>
+
+  <text class="t ds" x="534" y="196">不用再想，直接做：</text>
+  <text class="t ds" x="550" y="218">· 去指定目录翻文件</text>
+  <text class="t ds" x="550" y="238">· 按月份顺序排好</text>
+  <text class="t ds" x="550" y="258">· 每行记下文件名和要点</text>
+
+  <!-- 自查两问 -->
+  <rect x="40" y="296" width="880" height="88" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t k" x="64" y="320">再补两个自查问题</text>
+  <text class="t ds" x="64" y="342">一、做完之后，有没有一个能拿在手里的东西？　"分析一下数据"没有产物，"出一张按季度汇总的表"有</text>
+  <text class="t ds" x="64" y="362">二、做砸了，损失能不能承受？　练手阶段的任务，重做一遍的成本要低于正式任务</text>
+  <text class="t ds" x="64" y="382" fill="#b45309" font-weight="700">拆得太碎也有代价：十几步意味着十几轮介入和等待，总耗时可能超过你自己做</text>
+</svg>

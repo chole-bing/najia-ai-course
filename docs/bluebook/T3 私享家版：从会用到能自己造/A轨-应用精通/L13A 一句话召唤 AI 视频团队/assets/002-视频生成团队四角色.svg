@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 344" width="520" height="344" role="img" aria-label="视频生成团队的四个角色与交接关系：团长统筹、信息采集员、内容策划师、视频制作师">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .hd  { font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11px; fill: #475569; }
+    .lb  { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    .wn  { font-size: 10.5px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="520" height="344" fill="#ffffff"/>
+  <text class="t h" x="20" y="26">四个角色，一条有交接关系的生产线</text>
+  <text class="t sub" x="20" y="46">关键不是角色多，是每个角色输入输出都清晰</text>
+
+  <!-- 团长 -->
+  <rect x="150" y="62" width="220" height="44" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <rect x="150" y="62" width="220" height="17" rx="8" fill="#8b5cf6"/>
+  <text class="t lb" x="260" y="75" text-anchor="middle">团长 · 主理人</text>
+  <text class="t ds" x="164" y="96">拆解任务、安排并行与串行、汇总产物、处理检查点</text>
+
+  <!-- 箭头向下 -->
+  <line x1="260" y1="106" x2="260" y2="122" stroke="#cbd5e1" stroke-width="1.5"/>
+  <path d="M130 122 L390 122" stroke="#cbd5e1" stroke-width="1.5" fill="none"/>
+
+  <!-- 三个下游角色 -->
+  <line x1="130" y1="122" x2="130" y2="138" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="260" y1="122" x2="260" y2="138" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="390" y1="122" x2="390" y2="138" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <g>
+    <rect x="20" y="138" width="150" height="110" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="20" y="138" width="150" height="18" rx="8" fill="#2563eb"/>
+    <text class="t lb" x="95" y="151" text-anchor="middle">信息采集员 · 前段</text>
+    <text class="t hd" x="32" y="176">交付</text>
+    <text class="t ds" x="32" y="194">热点池</text>
+    <text class="t ds" x="32" y="210">来源表</text>
+    <text class="t ds" x="32" y="226">去重后的结构化摘要</text>
+    <text class="t ds" x="32" y="242">选题候选</text>
+  </g>
+
+  <g>
+    <rect x="185" y="138" width="150" height="110" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="185" y="138" width="150" height="18" rx="8" fill="#0ea5e9"/>
+    <text class="t lb" x="260" y="151" text-anchor="middle">内容策划师 · 中段</text>
+    <text class="t hd" x="197" y="176">交付</text>
+    <text class="t ds" x="197" y="194">选题判断、脚本</text>
+    <text class="t ds" x="197" y="210">分镜、旁白</text>
+    <text class="t ds" x="197" y="226">转场与素材清单</text>
+    <text class="t ds" x="197" y="242">字幕节奏</text>
+  </g>
+
+  <g>
+    <rect x="350" y="138" width="150" height="110" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <rect x="350" y="138" width="150" height="18" rx="8" fill="#8b5cf6"/>
+    <text class="t lb" x="425" y="151" text-anchor="middle">视频制作师 · 后段</text>
+    <text class="t hd" x="362" y="176">交付</text>
+    <text class="t ds" x="362" y="194">视频工程</text>
+    <text class="t ds" x="362" y="210">配音、字幕对齐</text>
+    <text class="t ds" x="362" y="226">转场动画、素材拼接</text>
+    <text class="t ds" x="362" y="242">渲染成片</text>
+  </g>
+
+  <!-- 人工检查点 -->
+  <rect x="185" y="256" width="150" height="20" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text class="t wn" x="260" y="270" text-anchor="middle">人工检查点：脚本不过关不进配音</text>
+  <rect x="350" y="284" width="150" height="20" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text class="t wn" x="425" y="298" text-anchor="middle">人工检查点：发布前默认停</text>
+  <line x1="260" y1="248" x2="260" y2="256" stroke="#f59e0b" stroke-width="1.5"/>
+
+  <rect x="20" y="284" width="150" height="20" rx="5" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t wn" x="95" y="298" text-anchor="middle">热度只排序，不核事实</text>
+
+  <rect x="20" y="314" width="480" height="22" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="34" y="329">职责一旦重叠，信息就在转手时损耗：三个角色各润色一遍，事实就走形了</text>
+</svg>

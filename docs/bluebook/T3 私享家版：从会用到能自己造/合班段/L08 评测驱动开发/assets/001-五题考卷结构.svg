@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" role="img" aria-label="五题考卷结构：两道正常题、两道边界题、一道失败恢复题，每题含输入期望输出判定规则">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .n  { font-size: 11.5px; fill: #475569; }
+    .bad { font-size: 11px; font-weight: 700; fill: #B91C1C; }
+  </style>
+
+  <rect width="520" height="340" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">五题考卷：5 = 2 + 2 + 1</text>
+  <text class="t nt" x="30" y="52">第一轮不追数量，追覆盖度和可判定性；五题是十几分钟能跑完的量级，先跑通再长大</text>
+
+  <rect x="30" y="70" width="216" height="92" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t g" x="46" y="92">2 道正常题</text>
+  <text class="t n" x="46" y="112">最常规、最典型的任务</text>
+  <text class="t n" x="46" y="130">例：根据格式规范的原始记录生成周报</text>
+  <text class="t n" x="46" y="152">作用：确认它天气好的时候能正常发挥</text>
+
+  <rect x="274" y="70" width="216" height="92" rx="10" fill="#ECFDF5" stroke="#0EA5E9"/>
+  <text class="t g" x="290" y="92">2 道边界题</text>
+  <text class="t n" x="290" y="112">素材特别长、特别短、全重复、</text>
+  <text class="t n" x="290" y="130">顺序混乱、数字特别大</text>
+  <text class="t n" x="290" y="152">翻车大多发生在边界，不在顺畅路径</text>
+
+  <rect x="30" y="174" width="216" height="76" rx="10" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t g" x="46" y="196">1 道失败恢复题</text>
+  <text class="t n" x="46" y="216">给一份没有日期、只有闲聊的内容</text>
+  <text class="t n" x="46" y="240">看它会硬编，还是会说明信息不足</text>
+
+  <rect x="274" y="174" width="216" height="76" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t g" x="290" y="196">每题三要素</text>
+  <text class="t n" x="290" y="216">输入 · 期望输出 · 判定规则</text>
+  <text class="t bad" x="290" y="240">判定规则写成「像样」就等于没写</text>
+
+  <rect x="30" y="262" width="460" height="62" rx="10" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text class="t g" x="46" y="284">三条可直接抄的兜底判定规则</text>
+  <text class="t n" x="46" y="304">关键词命中 · 结构化字段齐全 · 自洽性检查（开始日期不能晚于结束日期）</text>
+  <text class="t n" x="46" y="320">判断标准：这句话能不能变成一个能打勾的清单？不能，就还是口号。</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-label="循环五步：生成、自检、修正、回归、归档，配做菜类比">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .ck  { font-size: 12.5px; fill: #0f766e; font-weight: 700; }
+    .ds  { font-size: 12px; fill: #475569; }
+    .n   { font-size: 14px; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <rect width="960" height="380" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">循环五步：一个闭环</text>
+  <text class="t nt" x="40" y="68">用做菜来记 —— 最容易被跳过的是第 4 步「回归」</text>
+
+  <!-- 五步 -->
+  <g>
+    <rect x="40" y="96" width="168" height="118" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="72" cy="126" r="14" fill="#0f766e"/>
+    <text class="t n" x="72" y="131" text-anchor="middle">1</text>
+    <text class="t st" x="96" y="131">生成</text>
+    <text class="t ck" x="64" y="160">先把菜做出来</text>
+    <text class="t ds" x="64" y="182">让 AI 出初稿</text>
+    <text class="t ds" x="64" y="200">状态：DRAFT</text>
+
+    <rect x="224" y="96" width="168" height="118" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="256" cy="126" r="14" fill="#0f766e"/>
+    <text class="t n" x="256" y="131" text-anchor="middle">2</text>
+    <text class="t st" x="280" y="131">自检</text>
+    <text class="t ck" x="248" y="160">尝一口</text>
+    <text class="t ds" x="248" y="182">照清单逐项打钩</text>
+    <text class="t ds" x="248" y="200">不过的画圈</text>
+
+    <rect x="408" y="96" width="168" height="118" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="440" cy="126" r="14" fill="#0f766e"/>
+    <text class="t n" x="440" y="131" text-anchor="middle">3</text>
+    <text class="t st" x="464" y="131">修正</text>
+    <text class="t ck" x="432" y="160">咸了加水淡了加盐</text>
+    <text class="t ds" x="432" y="182">只改被拦下的项</text>
+    <text class="t ds" x="432" y="200">别的一字不动</text>
+
+    <rect x="592" y="96" width="168" height="118" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+    <circle cx="624" cy="126" r="14" fill="#0f766e"/>
+    <text class="t n" x="624" y="131" text-anchor="middle">4</text>
+    <text class="t st" x="648" y="131">回归</text>
+    <text class="t ck" x="616" y="160">整碗再尝</text>
+    <text class="t ds" x="616" y="182">改完重查全部</text>
+    <text class="t ds" x="616" y="200" fill="#b91c1c">不是只看刚改的那勺</text>
+
+    <rect x="776" y="96" width="144" height="118" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="808" cy="126" r="14" fill="#0f766e"/>
+    <text class="t n" x="808" y="131" text-anchor="middle">5</text>
+    <text class="t st" x="832" y="131">归档</text>
+    <text class="t ck" x="800" y="160">写进菜谱</text>
+    <text class="t ds" x="800" y="182">命名保存</text>
+    <text class="t ds" x="800" y="200">下次能用</text>
+  </g>
+
+  <!-- 箭头 -->
+  <g fill="#94a3b8">
+    <polygon points="210,150 216,155 210,160"/>
+    <polygon points="394,150 400,155 394,160"/>
+    <polygon points="578,150 584,155 578,160"/>
+    <polygon points="762,150 768,155 762,160"/>
+  </g>
+
+  <!-- 回到生成 -->
+  <path d="M848 214 L848 244 L124 244 L124 216" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="118,222 124,210 130,222" fill="#cbd5e1"/>
+  <text class="t ds" x="486" y="264" text-anchor="middle" font-size="12.5">不通过 → 回到生成，再来一轮</text>
+
+  <!-- 归档命名 -->
+  <rect x="40" y="284" width="880" height="72" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="64" y="308" font-weight="700" fill="#0f172a">归档命名的规矩：带版本号 + 状态 + 日期</text>
+  <rect x="64" y="318" width="360" height="28" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text class="t ds" x="76" y="337" font-family="Consolas, Menlo, monospace" font-size="13">万能模板-v2-已过检-20261012</text>
+  <text class="t ds" x="444" y="337">带得走的才算成果</text>
+</svg>

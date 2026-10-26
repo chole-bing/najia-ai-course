@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" role="img" aria-label="上下文是有限资源：每次追问都会把此前全部对话拼进去，桌面就那么大">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+  </style>
+
+  <rect width="520" height="340" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">上下文不是仓库，是一张每次重新铺开的桌面</text>
+  <text class="t nt" x="30" y="55">每次追问，系统都会把此前全部的对话一起拼进去，再交给模型</text>
+
+  <!-- 桌面示意 -->
+  <rect x="30" y="74" width="460" height="120" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t g" x="46" y="98">桌面有限</text>
+
+  <rect x="46" y="110" width="52" height="34" rx="5" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t ds" x="52" y="132">第 1 轮</text>
+  <rect x="102" y="110" width="52" height="34" rx="5" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t ds" x="108" y="132">第 2 轮</text>
+  <rect x="158" y="110" width="52" height="34" rx="5" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t ds" x="164" y="132">第 3 轮</text>
+  <rect x="214" y="110" width="52" height="34" rx="5" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t ds" x="220" y="132">…</text>
+  <rect x="270" y="110" width="52" height="34" rx="5" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t ds" x="276" y="132">第 9 轮</text>
+
+  <rect x="330" y="110" width="58" height="34" rx="5" fill="#FEF2F2" stroke="#FECACA"/>
+  <text class="t ds" x="337" y="132" fill="#B91C1C">第 10 轮</text>
+
+  <text class="t ds" x="46" y="166">问第 10 轮时，前 9 轮全部背着 —— 越聊越重，注意力被挤掉</text>
+  <text class="t ds" x="46" y="184" fill="#B91C1C">不是它变笨了，是它背的东西太重</text>
+
+  <!-- 塞满四后果 -->
+  <text class="t g" x="30" y="220">不加筛选地塞满，四个后果</text>
+
+  <rect x="30" y="232" width="222" height="38" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+  <text class="t ds" x="46" y="256">① 旧要求与新要求冲突</text>
+
+  <rect x="268" y="232" width="222" height="38" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+  <text class="t ds" x="284" y="256">② 关键资料被无关内容淹没</text>
+
+  <rect x="30" y="276" width="222" height="38" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+  <text class="t ds" x="46" y="300">③ 等待时间变长</text>
+
+  <rect x="268" y="276" width="222" height="38" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+  <text class="t ds" x="284" y="300">④ 它引用了过期版本</text>
+
+  <text class="t ds" x="30" y="332" fill="#0F172A">预算意识就一条自问：这条信息，值不值得占位置？　（不量化，只判断）</text>
+</svg>

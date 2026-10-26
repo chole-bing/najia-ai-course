@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="简历筛选六步：JD结构化、规则可执行化、批量解析、打分排序、歧义复核、输出存档，两道人工关口与一道合规门">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .bt  { font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11px; fill: #475569; }
+    .tag { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    .wn  { font-size: 11px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text class="t h" x="20" y="28">简历筛选六步</text>
+  <text class="t sub" x="20" y="48">规则由人确认，AI 只执行；歧义项停在"待定"，不进名单</text>
+
+  <!-- 上排三格 -->
+  <g>
+    <rect x="20" y="76" width="146" height="66" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="20" y="76" width="146" height="18" rx="8" fill="#64748b"/>
+    <text class="t tag" x="93" y="89" text-anchor="middle">人 + AI</text>
+    <text class="t bt" x="32" y="112">1 JD 结构化</text>
+    <text class="t ds" x="32" y="130">硬门槛 / 加分项</text>
+  </g>
+
+  <g>
+    <rect x="186" y="76" width="146" height="66" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="186" y="76" width="146" height="18" rx="8" fill="#2563eb"/>
+    <text class="t tag" x="259" y="89" text-anchor="middle">AI + 人</text>
+    <text class="t bt" x="198" y="112">2 规则可执行化</text>
+    <text class="t ds" x="198" y="130">模糊说法改成打分项</text>
+  </g>
+
+  <g>
+    <rect x="352" y="76" width="148" height="66" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="352" y="76" width="148" height="18" rx="8" fill="#2563eb"/>
+    <text class="t tag" x="426" y="89" text-anchor="middle">AI</text>
+    <text class="t bt" x="364" y="112">3 批量解析</text>
+    <text class="t ds" x="364" y="130">读不到标无法解析</text>
+  </g>
+
+  <!-- 下排三格 -->
+  <g>
+    <rect x="20" y="170" width="146" height="66" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="20" y="170" width="146" height="18" rx="8" fill="#0ea5e9"/>
+    <text class="t tag" x="93" y="183" text-anchor="middle">AI</text>
+    <text class="t bt" x="32" y="206">4 打分排序</text>
+    <text class="t ds" x="32" y="224">歧义给暂定分但必标注</text>
+  </g>
+
+  <g>
+    <rect x="186" y="170" width="146" height="66" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="186" y="170" width="146" height="18" rx="8" fill="#0ea5e9"/>
+    <text class="t tag" x="259" y="183" text-anchor="middle">AI + 人</text>
+    <text class="t bt" x="198" y="206">5 歧义复核</text>
+    <text class="t ds" x="198" y="224">给具体到可执行的核查点</text>
+  </g>
+
+  <g>
+    <rect x="352" y="170" width="148" height="66" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <rect x="352" y="170" width="148" height="18" rx="8" fill="#8b5cf6"/>
+    <text class="t tag" x="426" y="183" text-anchor="middle">AI + 人</text>
+    <text class="t bt" x="364" y="206">6 输出与存档</text>
+    <text class="t ds" x="364" y="224">规则版本留痕</text>
+  </g>
+
+  <!-- 合规门 -->
+  <rect x="192" y="146" width="134" height="20" rx="5" fill="#fef2f2" stroke="#ef4444"/>
+  <text class="t wn" x="259" y="160" text-anchor="middle" fill="#b91c1c">合规门：含受保护属性即删除</text>
+
+  <!-- 人工关口 -->
+  <rect x="192" y="240" width="66" height="20" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text class="t wn" x="225" y="254" text-anchor="middle">人工关口</text>
+  <rect x="352" y="240" width="66" height="20" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text class="t wn" x="385" y="254" text-anchor="middle">人工关口</text>
+
+  <!-- 底部 -->
+  <rect x="20" y="268" width="480" height="22" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="32" y="283">打分表里只有编号、无真实姓名；四条结果里只有一条状态是"符合"</text>
+</svg>

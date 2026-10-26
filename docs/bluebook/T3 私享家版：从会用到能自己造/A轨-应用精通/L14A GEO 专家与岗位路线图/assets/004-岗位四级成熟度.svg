@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" role="img" aria-label="岗位应用四级成熟度阶梯：L1 单次辅助、L2 固定模板、L3 工作流、L4 团队能力，每级有进入下一级的条件">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .lv { font-size: 12.5px; font-weight: 700; fill: #FFFFFF; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+  </style>
+
+  <rect width="520" height="340" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">岗位应用四级成熟度：每一级都有门槛</text>
+  <text class="t nt" x="30" y="55">从「我自己会用」到「这是岗位资产」—— 中间隔着两跳</text>
+
+  <rect x="30" y="222" width="104" height="62" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <rect x="42" y="240" width="34" height="26" rx="6" fill="#2563EB"/>
+  <text class="t lv" x="59" y="259" text-anchor="middle">L1</text>
+  <text class="t ds" x="84" y="252">单次辅助</text>
+  <text class="t ds" x="42" y="278">给全材料出草稿</text>
+
+  <rect x="142" y="180" width="104" height="104" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <rect x="154" y="198" width="34" height="26" rx="6" fill="#2563EB"/>
+  <text class="t lv" x="171" y="217" text-anchor="middle">L2</text>
+  <text class="t ds" x="196" y="210">固定模板</text>
+  <text class="t ds" x="154" y="240">任务卡 + 标准输出</text>
+  <text class="t ds" x="154" y="258">周报、复盘、简报</text>
+  <text class="t ds" x="154" y="276" fill="#1D4ED8">门槛：输入与验收稳定</text>
+
+  <rect x="254" y="136" width="104" height="148" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <rect x="266" y="154" width="34" height="26" rx="6" fill="#0EA5E9"/>
+  <text class="t lv" x="283" y="173" text-anchor="middle">L3</text>
+  <text class="t ds" x="308" y="166">工作流</text>
+  <text class="t ds" x="266" y="196">Skill + 资料库协作</text>
+  <text class="t ds" x="266" y="214">内容流、报表流</text>
+  <text class="t ds" x="266" y="242" fill="#0F766E">门槛：有负责人、有日志</text>
+  <text class="t ds" x="266" y="260">有异常处理</text>
+  <text class="t g" x="266" y="280" fill="#0F766E">← 关键一跃</text>
+
+  <rect x="366" y="92" width="104" height="192" rx="8" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <rect x="378" y="110" width="34" height="26" rx="6" fill="#8B5CF6"/>
+  <text class="t lv" x="395" y="129" text-anchor="middle">L4</text>
+  <text class="t ds" x="420" y="122">团队能力</text>
+  <text class="t ds" x="378" y="152">项目 + 专家团</text>
+  <text class="t ds" x="378" y="170">自动化运行</text>
+  <text class="t ds" x="378" y="198" fill="#7C3AED">门槛：权限、成本、</text>
+  <text class="t ds" x="378" y="216" fill="#7C3AED">资产治理到位</text>
+  <text class="t ds" x="378" y="248">不是每个任务都</text>
+  <text class="t ds" x="378" y="266">需要走到这一级</text>
+
+  <text class="t no" x="30" y="312">判断依据不是「能不能自动化」，而是「该不该自动化」</text>
+  <text class="t ds" x="30" y="331">低频、差异大、责任重的工作，停在「AI 辅助 + 人工决策」更合理</text>
+</svg>

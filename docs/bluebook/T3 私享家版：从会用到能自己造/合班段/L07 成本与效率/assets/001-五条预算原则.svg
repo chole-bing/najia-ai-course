@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380" role="img" aria-label="五条方向性预算原则：够用即可、按需注入、就近复用、先重后轻、链路聚合">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .n  { font-size: 11.5px; fill: #475569; }
+    .bad { font-size: 11px; font-weight: 700; fill: #B91C1C; }
+    .ok  { font-size: 11px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="380" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">五条方向性原则：动手之前过一遍</text>
+  <text class="t nt" x="30" y="52">前两条解决「浪费」，后三条解决「重复」—— 而重复才是最拖时间的那个</text>
+
+  <rect x="30" y="70" width="224" height="70" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t g" x="46" y="92">① 够用即可</text>
+  <text class="t n" x="46" y="112">只给解决当前问题所需的最小信息</text>
+  <text class="t bad" x="46" y="132">不是把话说到最短，是没有冗余</text>
+
+  <rect x="266" y="70" width="224" height="70" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t g" x="282" y="92">② 按需注入</text>
+  <text class="t n" x="282" y="112">用的时候才给，不常驻</text>
+  <text class="t bad" x="282" y="132">背景长期挂着 = 每天搬一次图书馆</text>
+
+  <rect x="30" y="152" width="224" height="70" rx="10" fill="#ECFDF5" stroke="#0EA5E9"/>
+  <text class="t g" x="46" y="174">③ 就近复用</text>
+  <text class="t n" x="46" y="194">同一份背景注入一次，多条任务共享</text>
+  <text class="t ok" x="46" y="214">对速度提升最直接</text>
+
+  <rect x="266" y="152" width="224" height="70" rx="10" fill="#ECFDF5" stroke="#0EA5E9"/>
+  <text class="t g" x="282" y="174">④ 先重后轻</text>
+  <text class="t n" x="282" y="194">大块背景先固定，小块指令后追加</text>
+  <text class="t n" x="282" y="214">大背景固定，小指令灵活</text>
+
+  <rect x="30" y="234" width="460" height="70" rx="10" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t g" x="46" y="256">⑤ 链路聚合</text>
+  <text class="t n" x="46" y="276">能一次做完的不要拆成很多次往返 —— 五次往返就是五次重新读上下文</text>
+  <text class="t ok" x="46" y="296">对速度提升最直接：一次读入、一次生成、一次确认</text>
+
+  <rect x="30" y="316" width="460" height="48" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t g" x="46" y="338">判断标准只有一条</text>
+  <text class="t n" x="46" y="356">这条信息对当前任务是必需的吗？必需就留，不必需就删。够用 = 准，不等于少。</text>
+</svg>

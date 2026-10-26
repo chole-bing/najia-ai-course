@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" role="img" aria-label="三种记事方式对比：会话内存、摘要、进度文件的可靠性递减与结构完整度递增">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .ti { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 12px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="400" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="36">三种记事方式：越往上越不可靠</text>
+  <text class="t nt" x="30" y="57">记事方式不是习惯问题，是结构问题 —— 你为谁设计结构，决定了它能撑多久</text>
+
+  <!-- 行 1 -->
+  <rect x="30" y="76" width="460" height="86" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text class="t ti" x="48" y="100">会话内存</text>
+  <text class="t no" x="150" y="100">可靠性 ≈ 0</text>
+  <text class="t ds" x="48" y="122">什么都不做，进度就在当前对话框里。</text>
+  <text class="t ds" x="48" y="141">隐含前提：会话永不关闭、对话永不超长 —— 真实工作两条都不成立。</text>
+  <text class="t ds" x="48" y="158" fill="#B91C1C">失效点：关页面 / 换会话 / 上下文超长</text>
+
+  <!-- 行 2 -->
+  <rect x="30" y="172" width="460" height="96" rx="10" fill="#FFFBEB" stroke="#FDE68A"/>
+  <text class="t ti" x="48" y="196">会话摘要</text>
+  <text class="t no" x="150" y="196">丢关键信息</text>
+  <text class="t ds" x="48" y="218">让 AI 把刚才聊的浓缩成一段话，复制出来存着。</text>
+  <text class="t ds" x="48" y="237">摘要保留「讨论了什么」，不保留「为什么否掉某条路」。</text>
+  <text class="t ds" x="48" y="254">取舍在对话里是活的，落到摘要里只剩结论，理由蒸发了。</text>
+  <text class="t ds" x="48" y="269" fill="#B45309">读到的只剩一句「不用外部报告」，你会怀疑当时的自己</text>
+
+  <!-- 行 3 -->
+  <rect x="30" y="278" width="460" height="92" rx="10" fill="#F0FDFA" stroke="#5EEAD4"/>
+  <text class="t ti" x="48" y="302">进度文件</text>
+  <text class="t ok" x="150" y="302">唯一真源</text>
+  <text class="t ds" x="48" y="324">你主动规定文件里有哪几栏、每栏回答什么问题。</text>
+  <text class="t ds" x="48" y="343">写的时候就在想「这条信息以后谁会用」—— 读的人可能是隔天的你，</text>
+  <text class="t ds" x="48" y="360">也可能是新会话里的 AI。两者要的同样四样：我在哪、卡在哪、下一步、怎么定的。</text>
+  <text class="t ds" x="48" y="377" fill="#0F766E">关键升级：为「读的人」设计结构，而不是把对话倒出来</text>
+</svg>

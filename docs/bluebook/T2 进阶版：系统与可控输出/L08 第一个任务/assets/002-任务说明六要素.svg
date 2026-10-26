@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-label="任务说明六要素：目标、输入、动作、约束、输出、验收，其中验收标准会反向约束生成过程">
+  <style>
+    .t  { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt { font-size: 13px; fill: #64748b; }
+    .bx { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .ds { font-size: 12.5px; fill: #475569; }
+    .n  { font-size: 13px; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <rect width="960" height="350" fill="#ffffff"/>
+  <text class="t h1" x="40" y="40">一份合格的任务说明，要回答六个问题</text>
+  <text class="t nt" x="40" y="64">其中第六项最值钱 —— 它不是最后用来检查的，是往前约束生成过程的</text>
+
+  <!-- 上排三个 -->
+  <rect x="40" y="86" width="280" height="96" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="66" cy="112" r="13" fill="#2563eb"/>
+  <text class="t n" x="66" y="117" text-anchor="middle">1</text>
+  <text class="t bx" x="90" y="117">目标</text>
+  <text class="t ds" x="60" y="142">最终要解决什么问题</text>
+  <text class="t ds" x="60" y="164" fill="#94a3b8">写“处理数据”一定跑偏，要写回答哪个问题</text>
+
+  <rect x="340" y="86" width="280" height="96" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="366" cy="112" r="13" fill="#2563eb"/>
+  <text class="t n" x="366" y="117" text-anchor="middle">2</text>
+  <text class="t bx" x="390" y="117">输入</text>
+  <text class="t ds" x="360" y="142">哪些文件、目录或链接</text>
+  <text class="t ds" x="360" y="164" fill="#94a3b8">要具体到文件名，否则它得自己猜</text>
+
+  <rect x="640" y="86" width="280" height="96" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="666" cy="112" r="13" fill="#2563eb"/>
+  <text class="t n" x="666" y="117" text-anchor="middle">3</text>
+  <text class="t bx" x="690" y="117">动作</text>
+  <text class="t ds" x="660" y="142">分析、整理、转换还是生成</text>
+  <text class="t ds" x="660" y="164" fill="#94a3b8">同一个文件，“整理”和“生成”是两种活</text>
+
+  <!-- 下排三个 -->
+  <rect x="40" y="198" width="280" height="96" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="66" cy="224" r="13" fill="#2563eb"/>
+  <text class="t n" x="66" y="229" text-anchor="middle">4</text>
+  <text class="t bx" x="90" y="229">约束</text>
+  <text class="t ds" x="60" y="254">哪些不能改，用什么规范</text>
+  <text class="t ds" x="60" y="276" fill="#94a3b8">最容易漏、又最影响结果的一项</text>
+
+  <rect x="340" y="198" width="280" height="96" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="366" cy="224" r="13" fill="#2563eb"/>
+  <text class="t n" x="366" y="229" text-anchor="middle">5</text>
+  <text class="t bx" x="390" y="229">输出</text>
+  <text class="t ds" x="360" y="254">交付什么文件，放到哪里</text>
+  <text class="t ds" x="360" y="276" fill="#94a3b8">给到文件名和位置，别只说“一份 PPT”</text>
+
+  <rect x="640" y="198" width="280" height="96" rx="10" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <circle cx="666" cy="224" r="13" fill="#8b5cf6"/>
+  <text class="t n" x="666" y="229" text-anchor="middle">6</text>
+  <text class="t bx" x="690" y="229">验收</text>
+  <text class="t ds" x="660" y="254">用什么标准判断合格</text>
+  <text class="t ds" x="660" y="276" fill="#6d28d9">往前约束，不是往后检查</text>
+
+  <!-- 反向箭头 -->
+  <path d="M920 246 L938 246 L938 130 L300 130 L300 118" stroke="#8b5cf6" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#p)"/>
+  <text x="330" y="122" font-size="12" fill="#6d28d9" font-family="-apple-system, 'PingFang SC', sans-serif">验收标准写进去，它在生成时就带着这条要求去做</text>
+
+  <!-- 底部 -->
+  <rect x="40" y="308" width="880" height="30" rx="8" fill="#eff6ff"/>
+  <text x="60" y="328" font-size="13" fill="#1e3a8a" font-family="-apple-system, 'PingFang SC', sans-serif">多写半句验收标准，拿到的结果质量完全不同 —— 产出质量八成是在写说明时决定的</text>
+
+  <defs>
+    <marker id="p" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 z" fill="#8b5cf6"/>
+    </marker>
+  </defs>
+</svg>

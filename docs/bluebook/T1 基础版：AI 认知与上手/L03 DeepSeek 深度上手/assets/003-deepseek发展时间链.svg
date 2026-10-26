@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 272" width="960" height="272" role="img" aria-label="DeepSeek 2023 至 2026 发展时间链，标注每一代发布时国际上的对标模型">
+  <style>
+    .t  { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt { font-size: 13px; fill: #64748b; }
+    .tm { font-size: 10px; fill: #94a3b8; }
+    .vr { font-size: 12px; font-weight: 700; fill: #0f172a; }
+    .vrg{ font-size: 12px; font-weight: 400; fill: #64748b; }
+    .cp { font-size: 10px; fill: #64748b; }
+    .cpk{ font-size: 10px; font-weight: 700; fill: #0f766e; }
+    .ft { font-size: 13px; fill: #334155; }
+  </style>
+
+  <rect width="960" height="272" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">DeepSeek 发展时间链（2023—2026）</text>
+  <text class="t nt" x="40" y="68">每一代发布时，国际上站在最前面的是谁</text>
+
+  <line x1="90" y1="152" x2="870" y2="152" stroke="#e2e8f0" stroke-width="2"/>
+
+  <circle cx="90" cy="152" r="5" fill="#cbd5e1"/>
+  <text class="t tm" x="90" y="96" text-anchor="middle">2023.07</text>
+  <text class="t vrg" x="90" y="116" text-anchor="middle">公司成立</text>
+  <text class="t cp" x="90" y="180" text-anchor="middle">—</text>
+
+  <circle cx="201" cy="152" r="5" fill="#cbd5e1"/>
+  <text class="t tm" x="201" y="96" text-anchor="middle">2023.11</text>
+  <text class="t vrg" x="201" y="116" text-anchor="middle">DeepSeek Coder</text>
+  <text class="t cp" x="201" y="180" text-anchor="middle">—</text>
+
+  <circle cx="313" cy="152" r="7" fill="#0f766e"/>
+  <text class="t tm" x="313" y="96" text-anchor="middle">2024.05</text>
+  <text class="t vr" x="313" y="116" text-anchor="middle">V2</text>
+  <text class="t cpk" x="313" y="178" text-anchor="middle">GPT-4 Turbo</text>
+  <text class="t cpk" x="313" y="193" text-anchor="middle">Llama 3 70B</text>
+
+  <circle cx="424" cy="152" r="7" fill="#0f766e"/>
+  <text class="t tm" x="424" y="96" text-anchor="middle">2024.12</text>
+  <text class="t vr" x="424" y="116" text-anchor="middle">V3</text>
+  <text class="t cpk" x="424" y="178" text-anchor="middle">GPT-4o</text>
+  <text class="t cpk" x="424" y="193" text-anchor="middle">Claude 3.5 Sonnet</text>
+
+  <circle cx="536" cy="152" r="9" fill="#b45309"/>
+  <text class="t tm" x="536" y="96" text-anchor="middle">2025.01</text>
+  <text class="t vr" x="536" y="116" text-anchor="middle">R1</text>
+  <text class="t cpk" x="536" y="178" text-anchor="middle" fill="#b45309">OpenAI o1 正式版</text>
+
+  <circle cx="647" cy="152" r="5" fill="#cbd5e1"/>
+  <text class="t tm" x="647" y="96" text-anchor="middle">2025.08—12</text>
+  <text class="t vrg" x="647" y="116" text-anchor="middle">V3.1 → V3.2</text>
+  <text class="t cp" x="647" y="180" text-anchor="middle">国际旗舰思考模式</text>
+
+  <circle cx="759" cy="152" r="7" fill="#0f766e"/>
+  <text class="t tm" x="759" y="96" text-anchor="middle">2026.04</text>
+  <text class="t vr" x="759" y="116" text-anchor="middle">V4</text>
+  <text class="t cpk" x="759" y="180" text-anchor="middle">GPT-5.5</text>
+
+  <circle cx="870" cy="152" r="7" fill="#0f766e"/>
+  <text class="t tm" x="870" y="96" text-anchor="middle">2026.09</text>
+  <text class="t vr" x="870" y="116" text-anchor="middle">V4.1-Flash</text>
+  <text class="t cpk" x="870" y="180" text-anchor="middle">GPT-6 Sol</text>
+
+  <rect x="40" y="212" width="880" height="38" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ft" x="64" y="236">一条主线没变过：<tspan font-weight="700" fill="#0f172a">每一代都在把同等能力做得更便宜</tspan></text>
+</svg>

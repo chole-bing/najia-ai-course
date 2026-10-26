@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 376" width="960" height="376" role="img" aria-label="2024 年 5 月 DeepSeek V2 与 Llama 3 70B、GPT-4 Turbo 的接口价格对比：同样处理 100 万个 token，DeepSeek 花 1 元，Llama 3 70B 约 7 元，GPT-4 Turbo 约 70 元">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .nm  { font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #94a3b8; }
+    .pr  { font-size: 15px; font-weight: 700; }
+    .sm  { font-size: 12px; fill: #64748b; }
+    .ft  { font-size: 13px; fill: #334155; }
+  </style>
+
+  <rect width="960" height="376" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">同样处理 100 万个 token，各要花多少钱</text>
+  <text class="t nt" x="40" y="68">2024 年 5 月 DeepSeek V2 发布时，各家接口的公开报价</text>
+
+  <text class="t nm" x="168" y="120" text-anchor="end">DeepSeek V2</text>
+  <text class="t sub" x="168" y="138" text-anchor="end">基准 1 倍</text>
+  <rect x="180" y="104" width="10" height="34" rx="3" fill="#0f766e"/>
+  <text class="t pr" x="204" y="127" fill="#0f766e">1 元</text>
+
+  <text class="t nm" x="168" y="174" text-anchor="end">Llama 3 70B</text>
+  <text class="t sub" x="168" y="192" text-anchor="end">7 倍</text>
+  <rect x="180" y="158" width="70" height="34" rx="3" fill="#d97706"/>
+  <text class="t pr" x="264" y="181" fill="#b45309">约 7 元</text>
+
+  <text class="t nm" x="168" y="228" text-anchor="end">GPT-4 Turbo</text>
+  <text class="t sub" x="168" y="246" text-anchor="end">70 倍</text>
+  <rect x="180" y="212" width="700" height="34" rx="3" fill="#be123c"/>
+  <text class="t pr" x="862" y="235" text-anchor="end" fill="#ffffff">约 70 元</text>
+
+  <line x1="40" y1="270" x2="920" y2="270" stroke="#e2e8f0"/>
+  <text class="t sm" x="40" y="292">DeepSeek 那根条形只有这么细 —— 这就是这张图想说的全部</text>
+  <text class="t sm" x="40" y="312">同比口径：每百万 token 输入价。DeepSeek 为官方定价，另两档按当时媒体报道的 7 倍 / 70 倍换算，故记「约」</text>
+
+  <rect x="40" y="326" width="880" height="30" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ft" x="60" y="346">这个价格摆出来，当月字节、阿里、百度、腾讯、讯飞、智谱相继跟进降价，<tspan font-weight="700" fill="#0f172a">最高降幅 97%</tspan></text>
+</svg>

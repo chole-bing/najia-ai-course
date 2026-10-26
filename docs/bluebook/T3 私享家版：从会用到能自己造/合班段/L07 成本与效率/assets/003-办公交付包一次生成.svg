@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" width="520" height="250" role="img" aria-label="办公交付包一次生成：一次读入、一次生成大纲、一次确认、一次出三份文件">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 12.5px; font-weight: 700; fill: #0F172A; }
+    .n  { font-size: 11px; fill: #475569; }
+    .ok  { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+    .bad { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+  </style>
+
+  <rect width="520" height="250" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">一次读入、一次生成、一次确认</text>
+  <text class="t nt" x="30" y="52">三份交付物同源时，分三次问就是读三遍上下文；先出大纲再出文件，避免整包返工</text>
+
+  <rect x="30" y="72" width="104" height="52" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <text class="t g" x="46" y="94">① 一次读入</text>
+  <text class="t n" x="46" y="112">会议转写 + 纪要</text>
+
+  <path d="M138 98 L162 98" stroke="#94A3B8" stroke-width="1.4" fill="none"/>
+  <path d="M162 98 l-6 -4 l0 8 z" fill="#94A3B8"/>
+
+  <rect x="166" y="72" width="104" height="52" rx="8" fill="#ECFDF5" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text class="t g" x="182" y="94">② 出一轮大纲</text>
+  <text class="t n" x="182" y="112">文档大纲 + 字段预览</text>
+
+  <path d="M274 98 L298 98" stroke="#94A3B8" stroke-width="1.4" fill="none"/>
+  <path d="M298 98 l-6 -4 l0 8 z" fill="#94A3B8"/>
+
+  <rect x="302" y="72" width="104" height="52" rx="8" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.5"/>
+  <text class="t g" x="318" y="94">③ 一次确认</text>
+  <text class="t n" x="318" y="112">口径与缺项对齐</text>
+
+  <path d="M406 98 L430 98" stroke="#94A3B8" stroke-width="1.4" fill="none"/>
+  <path d="M430 98 l-6 -4 l0 8 z" fill="#94A3B8"/>
+
+  <rect x="434" y="72" width="56" height="52" rx="8" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
+  <text class="t g" x="446" y="94">④ 出文件</text>
+  <text class="t n" x="446" y="112">三份</text>
+
+  <rect x="30" y="146" width="224" height="82" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t g" x="46" y="168">这样省的是什么</text>
+  <text class="t n" x="46" y="188">· 上下文只读一遍，不分三次问</text>
+  <text class="t n" x="46" y="206">· 大纲先确认，口径错了只改一次</text>
+  <text class="t ok" x="46" y="222">质量与速度同时上去</text>
+
+  <rect x="266" y="146" width="224" height="82" rx="10" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text class="t g" x="282" y="168">这样浪费的是什么</text>
+  <text class="t bad" x="282" y="188">· 「全部自动完成，不用问我」</text>
+  <text class="t n" x="282" y="206">关键口径没确认，风险被放大</text>
+  <text class="t bad" x="282" y="222">返工比省下来的贵得多</text>
+</svg>

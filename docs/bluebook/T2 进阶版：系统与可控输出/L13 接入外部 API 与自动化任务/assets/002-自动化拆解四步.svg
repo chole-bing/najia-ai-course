@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-label="拆解自动化目标的四步：先对齐频道、搭骨架、逐块填、最后收尾，以及拆得过碎的反例">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .n   { font-size: 14px; font-weight: 700; fill: #ffffff; }
+    .st  { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .sm  { font-size: 12px; fill: #64748b; }
+    .v   { font-size: 12.5px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="960" height="340" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">拆自动化目标：四步</text>
+  <text class="t nt" x="40" y="68">拆的依据是「有没有阶段性交付物」，不是「这任务听起来有多复杂」</text>
+
+  <!-- 四步 -->
+  <g>
+    <rect x="40" y="92" width="212" height="112" rx="12" fill="#2563eb"/>
+    <circle cx="70" cy="122" r="14" fill="#ffffff" opacity="0.22"/>
+    <text class="t n" x="66" y="127" fill="#ffffff">1</text>
+    <text class="t st" x="94" y="127" fill="#ffffff">对齐频道</text>
+    <text class="t" x="58" y="154" font-size="12.5" fill="#dbeafe">先和模型确认它理解目标、</text>
+    <text class="t" x="58" y="174" font-size="12.5" fill="#dbeafe">能调哪些工具、从哪儿取数</text>
+    <text class="t" x="58" y="196" font-size="11.5" fill="#bfdbfe">看着像寒暄，其实是质量分水岭</text>
+
+    <path d="M 260 148 L 282 148" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+
+    <rect x="288" y="92" width="212" height="112" rx="12" fill="#0ea5e9"/>
+    <circle cx="318" cy="122" r="14" fill="#ffffff" opacity="0.22"/>
+    <text class="t n" x="314" y="127" fill="#ffffff">2</text>
+    <text class="t st" x="342" y="127" fill="#ffffff">搭骨架</text>
+    <text class="t" x="306" y="154" font-size="12.5" fill="#e0f2fe">先定结构，再填内容</text>
+    <text class="t" x="306" y="174" font-size="12.5" fill="#e0f2fe">列出规则大纲：分几步、</text>
+    <text class="t" x="306" y="196" font-size="11.5" fill="#bae6fd">每步产出什么</text>
+
+    <path d="M 508 148 L 530 148" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+
+    <rect x="536" y="92" width="212" height="112" rx="12" fill="#8b5cf6"/>
+    <circle cx="566" cy="122" r="14" fill="#ffffff" opacity="0.22"/>
+    <text class="t n" x="562" y="127" fill="#ffffff">3</text>
+    <text class="t st" x="590" y="127" fill="#ffffff">逐块填</text>
+    <text class="t" x="554" y="154" font-size="12.5" fill="#ede9fe">一次只写一块，可查可改</text>
+    <text class="t" x="554" y="196" font-size="11.5" fill="#ddd6fe">每步给可验收的中间产物</text>
+
+    <path d="M 756 148 L 778 148" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+
+    <rect x="784" y="92" width="136" height="112" rx="12" fill="#0f766e"/>
+    <circle cx="814" cy="122" r="14" fill="#ffffff" opacity="0.22"/>
+    <text class="t n" x="810" y="127" fill="#ffffff">4</text>
+    <text class="t st" x="838" y="127" fill="#ffffff">收尾</text>
+    <text class="t" x="802" y="154" font-size="12.5" fill="#ccfbf1">基于前面</text>
+    <text class="t" x="802" y="174" font-size="12.5" fill="#ccfbf1">积累收口</text>
+    <text class="t" x="802" y="196" font-size="11.5" fill="#99f6e4">写清验收与失败处理</text>
+  </g>
+
+  <!-- 心法 -->
+  <rect x="40" y="220" width="880" height="38" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text class="t ds" x="60" y="244">心法：<tspan font-weight="700" fill="#0369a1">先把骨架搭对，再往里填肉；永远别一口气许愿一整栋楼</tspan>。每块都能单独检查、单独返工，错误才不会一路带到结尾</text>
+
+  <!-- 两种翻车 -->
+  <text class="t st" x="40" y="288">两个方向都会翻车</text>
+
+  <rect x="40" y="298" width="440" height="34" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t sm" x="58" y="319">拆得过碎：<tspan font-weight="700" fill="#b91c1c">一句能说清的事拆成十步</tspan>，沟通成本比一次做完还高</text>
+
+  <rect x="490" y="298" width="430" height="34" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t sm" x="508" y="319">中途换会话：<tspan font-weight="700" fill="#b91c1c">后一步看不到前一步的成果</tspan>，前面积累全作废</text>
+
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+</svg>

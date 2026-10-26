@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="专家团的协作链路：你只说三件事，团长拆解派活，成员并行执行，团长整合交付">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .lb  { font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+    .st  { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .sm  { font-size: 12px; fill: #64748b; }
+    .v   { font-size: 12.5px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="960" height="360" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">专家团：只有团长是对接口</text>
+  <text class="t nt" x="40" y="68">你不用挑团员，也不用自己拆任务 —— 改方向也是找团长，不是找成员</text>
+
+  <!-- 你 -->
+  <rect x="40" y="98" width="180" height="66" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t st" x="130" y="126" text-anchor="middle">你</text>
+  <text class="t sm" x="130" y="148" text-anchor="middle">只给三件事</text>
+
+  <path d="M 226 131 L 268 131" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- 团长 -->
+  <rect x="274" y="98" width="412" height="66" rx="12" fill="#2563eb"/>
+  <text class="t lb" x="480" y="126" text-anchor="middle" font-size="15">团长（唯一对接口）</text>
+  <text class="t" x="480" y="150" text-anchor="middle" font-size="12.5" fill="#dbeafe">拆解任务 · 分配工作 · 最后整合交付</text>
+
+  <path d="M 692 131 L 734 131" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- 交付 -->
+  <rect x="740" y="98" width="180" height="66" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t st" x="830" y="126" text-anchor="middle">完整方案</text>
+  <text class="t sm" x="830" y="148" text-anchor="middle">一份，不是一堆</text>
+
+  <!-- 三位成员 -->
+  <path d="M 480 170 L 480 194" stroke="#8b5cf6" stroke-width="2"/>
+  <path d="M 180 194 L 780 194" stroke="#8b5cf6" stroke-width="2" fill="none"/>
+  <path d="M 180 194 L 180 216" stroke="#8b5cf6" stroke-width="2" marker-end="url(#b)"/>
+  <path d="M 480 194 L 480 216" stroke="#8b5cf6" stroke-width="2" marker-end="url(#b)"/>
+  <path d="M 780 194 L 780 216" stroke="#8b5cf6" stroke-width="2" marker-end="url(#b)"/>
+
+  <g>
+    <rect x="84" y="222" width="192" height="60" rx="10" fill="#faf5ff" stroke="#e9d5ff"/>
+    <text class="t st" x="180" y="248" text-anchor="middle">成员 · 内容</text>
+    <text class="t sm" x="180" y="270" text-anchor="middle">与上游并行，不等</text>
+
+    <rect x="384" y="222" width="192" height="60" rx="10" fill="#faf5ff" stroke="#e9d5ff"/>
+    <text class="t st" x="480" y="248" text-anchor="middle">成员 · 活动</text>
+    <text class="t sm" x="480" y="270" text-anchor="middle">与上游并行，不等</text>
+
+    <rect x="684" y="222" width="192" height="60" rx="10" fill="#faf5ff" stroke="#e9d5ff"/>
+    <text class="t st" x="780" y="248" text-anchor="middle">成员 · 分析</text>
+    <text class="t sm" x="780" y="270" text-anchor="middle">与上游并行，不等</text>
+  </g>
+
+  <!-- 回流 -->
+  <path d="M 180 286 L 180 302 L 480 302 L 480 170" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" fill="none"/>
+  <text class="t sm" x="500" y="306">成员交回团长，由团长统一口径、去重、再整合</text>
+
+  <!-- 底部 -->
+  <rect x="40" y="320" width="880" height="30" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+  <text class="t ds" x="60" y="340">方向性的决策留在你手上 —— 定价、对外口径、承诺什么，可以在任务里写「这一步先给方案，不要直接执行」</text>
+
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#8b5cf6"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="三分钟答辩三件套：30 秒讲痛点、90 秒讲方案、60 秒讲结果与收尾">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .n  { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+    .st { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+  </style>
+
+  <rect width="520" height="300" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">三分钟答辩：时间分配的逻辑</text>
+  <text class="t nt" x="30" y="55">不是随便分的比例 —— 每一段对应听的人当时的心理状态</text>
+
+  <rect x="30" y="76" width="96" height="104" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t n" x="78" y="102" text-anchor="middle" font-size="16">30s</text>
+  <text class="t st" x="78" y="126" text-anchor="middle">讲痛点</text>
+  <line x1="44" y1="138" x2="112" y2="138" stroke="#93C5FD"/>
+  <text class="t ds" x="78" y="156" text-anchor="middle">他还没决定</text>
+  <text class="t ds" x="78" y="172" text-anchor="middle">要不要听下去</text>
+
+  <rect x="134" y="76" width="96" height="104" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t n" x="182" y="102" text-anchor="middle" font-size="16">90s</text>
+  <text class="t st" x="182" y="126" text-anchor="middle">讲方案</text>
+  <line x1="148" y1="138" x2="216" y2="138" stroke="#6EE7B7"/>
+  <text class="t ds" x="182" y="156" text-anchor="middle">方案是主体</text>
+  <text class="t ds" x="182" y="172" text-anchor="middle">四行写全</text>
+
+  <rect x="238" y="76" width="96" height="104" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text class="t n" x="286" y="102" text-anchor="middle" font-size="16">60s</text>
+  <text class="t st" x="286" y="126" text-anchor="middle">讲结果</text>
+  <line x1="252" y1="138" x2="320" y2="138" stroke="#C4B5FD"/>
+  <text class="t ds" x="286" y="156" text-anchor="middle">让他相信</text>
+  <text class="t ds" x="286" y="172" text-anchor="middle">这事真做过</text>
+
+  <rect x="342" y="76" width="148" height="104" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t st" x="358" y="100">最常被问住的三问</text>
+  <text class="t ds" x="358" y="122">真能落地吗 → 讲最小验证</text>
+  <text class="t ds" x="358" y="142">数据从哪来 → 报口径</text>
+  <text class="t ds" x="358" y="162">出事谁负责 → 直接说人</text>
+
+  <rect x="30" y="196" width="460" height="58" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text class="t st" x="46" y="220" fill="#B91C1C">答辩最怕的不是不会答，是讲成功能介绍</text>
+  <text class="t ds" x="46" y="242">每讲一句工具能力，立刻接一句「所以我这一步从两小时变成十分钟」</text>
+
+  <text class="t no" x="30" y="280">判断标准：每句话的主语应该是你的工作，不是那个工具</text>
+  <text class="t ds" x="30" y="296">听的人关心的是你的岗位，不是工具本身有多强</text>
+</svg>

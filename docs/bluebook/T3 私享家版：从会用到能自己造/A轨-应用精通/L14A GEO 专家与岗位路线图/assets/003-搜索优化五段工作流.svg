@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" role="img" aria-label="搜索优化五段工作流：目标、盘点、方案、执行、复盘，每段带一个可验收的成果物">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .n  { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+    .st { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+  </style>
+
+  <rect width="520" height="340" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">搜索优化五段：每段落一个能验收的东西</text>
+  <text class="t nt" x="30" y="55">口诀：目标盘点、方案执行复盘 —— 盘点是最容易被跳过的一段</text>
+
+  <rect x="30" y="76" width="86" height="128" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <circle cx="52" cy="98" r="12" fill="#2563EB"/>
+  <text class="t n" x="52" y="103" text-anchor="middle">1</text>
+  <text class="t st" x="72" y="103">目标</text>
+  <text class="t ds" x="42" y="132">要在哪类</text>
+  <text class="t ds" x="42" y="149">场景被提到</text>
+  <text class="t ds" x="42" y="180" fill="#1D4ED8">成果物</text>
+  <text class="t ds" x="42" y="196">目标表</text>
+
+  <rect x="122" y="76" width="86" height="128" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <circle cx="144" cy="98" r="12" fill="#2563EB"/>
+  <text class="t n" x="144" y="103" text-anchor="middle">2</text>
+  <text class="t st" x="164" y="103">盘点</text>
+  <text class="t ds" x="134" y="132">官网账号</text>
+  <text class="t ds" x="134" y="149">现在什么样</text>
+  <text class="t ds" x="134" y="180" fill="#1D4ED8">成果物</text>
+  <text class="t ds" x="134" y="196">现状盘点表</text>
+
+  <rect x="214" y="76" width="86" height="128" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <circle cx="236" cy="98" r="12" fill="#0EA5E9"/>
+  <text class="t n" x="236" y="103" text-anchor="middle">3</text>
+  <text class="t st" x="256" y="103">方案</text>
+  <text class="t ds" x="226" y="132">补哪些页</text>
+  <text class="t ds" x="226" y="149">先补哪个</text>
+  <text class="t ds" x="226" y="180" fill="#0F766E">成果物</text>
+  <text class="t ds" x="226" y="196">内容清单</text>
+
+  <rect x="306" y="76" width="86" height="128" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <circle cx="328" cy="98" r="12" fill="#0EA5E9"/>
+  <text class="t n" x="328" y="103" text-anchor="middle">4</text>
+  <text class="t st" x="348" y="103">执行</text>
+  <text class="t ds" x="318" y="132">谁在何日</text>
+  <text class="t ds" x="318" y="149">做到什么程度</text>
+  <text class="t ds" x="318" y="180" fill="#0F766E">成果物</text>
+  <text class="t ds" x="318" y="196">行动排期</text>
+
+  <rect x="398" y="76" width="86" height="128" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <circle cx="420" cy="98" r="12" fill="#8B5CF6"/>
+  <text class="t n" x="420" y="103" text-anchor="middle">5</text>
+  <text class="t st" x="440" y="103">复盘</text>
+  <text class="t ds" x="410" y="132">什么时候</text>
+  <text class="t ds" x="410" y="149">重测看什么</text>
+  <text class="t ds" x="410" y="180" fill="#7C3AED">成果物</text>
+  <text class="t ds" x="410" y="196">复测结论</text>
+
+  <path d="M118 140 L120 140" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M210 140 L212 140" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M302 140 L304 140" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M394 140 L396 140" stroke="#94A3B8" stroke-width="2"/>
+
+  <rect x="30" y="220" width="460" height="58" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t st" x="46" y="244">执行段的验收标准：指定一个人、点一个日子、量一个数字</text>
+  <text class="t ds" x="46" y="264">「多发内容」「持续优化」这类条目，谁也验收不了 —— 等于没写</text>
+
+  <text class="t no" x="30" y="305">最常见的假执行：写了很多动作，但没有一条能回答「做完了吗」</text>
+  <text class="t ds" x="30" y="325">最常见的假复盘：到期没重测，于是不知道改动到底有没有用</text>
+</svg>

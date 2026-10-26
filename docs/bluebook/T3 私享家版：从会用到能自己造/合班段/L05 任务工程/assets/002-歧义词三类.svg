@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-label="歧义词三类：模糊词、范围词、情绪词，以及追问假设示例三件套">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="330" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">歧义词三类：一个都不许放过</text>
+  <text class="t nt" x="30" y="55">判断标准只有一条 —— 这个描述能不能「数、测、打分」？不能，就是歧义词</text>
+
+  <rect x="30" y="72" width="460" height="64" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t g" x="46" y="96">① 模糊词</text>
+  <text class="t ds" x="46" y="116">好一点· 差不多 · 快一点 · 丰富一点</text>
+  <text class="t no" x="46" y="132">问题：无法测量。「丰富一点」是多加一个标题还是多加一百字？</text>
+
+  <rect x="30" y="144" width="460" height="64" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t g" x="46" y="168">② 范围词</text>
+  <text class="t ds" x="46" y="188">尽量 · 优先 · 有余力再说 · 酌情</text>
+  <text class="t no" x="46" y="204">问题：把判断权又甩回给 AI。你说「尽量准确」，它会想：那到底查不查</text>
+
+  <rect x="30" y="216" width="460" height="64" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text class="t g" x="46" y="240">③ 情绪词</text>
+  <text class="t ds" x="46" y="260">友好 · 专业 · 有温度 · 高级感</text>
+  <text class="t no" x="46" y="276">最隐蔽：听起来像标准，其实最主观。「专业」在银行文案和儿童绘本里是两回事</text>
+
+  <text class="t ds" x="30" y="302" font-weight="700" fill="#0F172A">应对三件套</text>
+  <rect x="126" y="288" width="118" height="26" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t ok" x="140" y="306">追问 · 问对方</text>
+  <rect x="252" y="288" width="118" height="26" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t ok" x="266" y="306">假设 · 替他决定</text>
+  <rect x="378" y="288" width="112" height="26" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t ok" x="392" y="306">示例 · 锁定方向</text>
+
+  <text class="t ds" x="30" y="328" fill="#B91C1C">假设声明写进备注后，跑偏时你有据可依：「这是当时的假设，要改吗？」主动权就是这样拿回来的</text>
+</svg>

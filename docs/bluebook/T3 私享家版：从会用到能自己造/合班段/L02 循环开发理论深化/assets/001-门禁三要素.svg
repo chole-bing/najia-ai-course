@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" role="img" aria-label="门禁三要素判据阈值动作，以及输入输出业务三层布防">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .k  { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 12.5px; font-weight: 700; fill: #1D4ED8; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="400" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">门禁 = 判据 × 阈值 × 动作</text>
+  <text class="t nt" x="30" y="55">三要素缺一不可；机器能判的标准只有一条 —— 不需要人来「品」</text>
+
+  <!-- 三要素 -->
+  <rect x="30" y="72" width="145" height="96" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t k" x="46" y="96">判据 · 看什么</text>
+  <text class="t ds" x="46" y="118">字段非空</text>
+  <text class="t ds" x="46" y="136">长度区间</text>
+  <text class="t ds" x="46" y="154">格式匹配</text>
+
+  <rect x="187" y="72" width="145" height="96" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t k" x="203" y="96">阈值 · 怎样算过</text>
+  <text class="t ds" x="203" y="118">&gt; 0 个字符</text>
+  <text class="t ds" x="203" y="136">≥10 且 ≤200</text>
+  <text class="t ds" x="203" y="154">YYYY-MM-DD</text>
+
+  <rect x="344" y="72" width="146" height="96" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text class="t k" x="360" y="96">动作 · 不过怎么办</text>
+  <text class="t ds" x="360" y="118">退哪一级</text>
+  <text class="t ds" x="360" y="136">谁审</text>
+  <text class="t ds" x="360" y="154">何时回头验</text>
+
+  <text class="t ds" x="30" y="188" fill="#B91C1C">阈值必须是数值或规则，不能是「差不多」「长一点」</text>
+  <text class="t ds" x="30" y="205" fill="#B91C1C">最常漏的是动作：只写「不通过就重跑」= 没终止条件 = 没动作</text>
+
+  <line x1="30" y1="220" x2="490" y2="220" stroke="#E2E8F0"/>
+
+  <!-- 三层布防 -->
+  <text class="t k" x="30" y="244">三层布防：从便宜到贵依次兜底</text>
+
+  <rect x="30" y="256" width="460" height="38" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t q" x="46" y="280">① 输入自检 · 进门前</text>
+  <text class="t ds" x="200" y="280">烂数据别进门 —— 脏输入进来，后面所有输出都带偏</text>
+
+  <rect x="30" y="300" width="460" height="38" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t q" x="46" y="324">② 输出自检 · 出门后</text>
+  <text class="t ds" x="200" y="324">坏结果别出门 —— 交付前再扫长度、格式、黑名单、空字段</text>
+
+  <rect x="30" y="344" width="460" height="38" rx="8" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text class="t q" x="46" y="368">③ 业务自检 · 对世界的影响</text>
+  <text class="t ds" x="200" y="368">数量级是否离谱 —— 字面再漂亮，量错了就是出事</text>
+
+  <text class="t ok" x="30" y="396">能在进门拦的，别放到出门拦</text>
+</svg>

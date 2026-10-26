@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="提示工程三大杠杆：角色管站哪，示例管长什么样，过程管怎么走">
+  <style>
+    .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .h2 { font-size: 12px; fill: #64748B; }
+    .bt { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 12px; fill: #334155; }
+    .kw { font-size: 12.5px; font-weight: 700; }
+    .n  { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+  <rect width="520" height="300" fill="#FFFFFF"/>
+
+  <text class="t h1" x="24" y="30">三大杠杆</text>
+  <text class="t h2" x="24" y="50">输出不稳，通常是这三样里有一根没拧 —— 拧哪一根，看卡在哪一头</text>
+
+  <!-- 三根杠杆 -->
+  <rect x="24" y="72" width="150" height="150" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <circle cx="46" cy="96" r="12" fill="#2563EB"/><text class="t n" x="46" y="100" text-anchor="middle">1</text>
+  <text class="t bt" x="66" y="101">角色</text>
+  <text class="t kw" x="36" y="128" fill="#2563EB">管「站哪」</text>
+  <text class="t q" x="36" y="150">视角与知识领域</text>
+  <text class="t q" x="36" y="170">你是专家，还是</text>
+  <text class="t q" x="36" y="188">你是科普博主</text>
+  <text class="t q" x="36" y="208">→ 同一份内容</text>
+  <text class="t q" x="36" y="222">两篇东西</text>
+
+  <rect x="185" y="72" width="150" height="150" rx="10" fill="#F0F9FF" stroke="#0EA5E9" stroke-width="1.5"/>
+  <circle cx="207" cy="96" r="12" fill="#0EA5E9"/><text class="t n" x="207" y="100" text-anchor="middle">2</text>
+  <text class="t bt" x="227" y="101">示例</text>
+  <text class="t kw" x="197" y="128" fill="#0EA5E9">管「长什么样」</text>
+  <text class="t q" x="197" y="150">格式与判断口径</text>
+  <text class="t q" x="197" y="170">两三个输入输出</text>
+  <text class="t q" x="197" y="188">比十行形容词</text>
+  <text class="t q" x="197" y="208">→ 给的是隐性规则</text>
+
+  <rect x="346" y="72" width="150" height="150" rx="10" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.5"/>
+  <circle cx="368" cy="96" r="12" fill="#8B5CF6"/><text class="t n" x="368" y="100" text-anchor="middle">3</text>
+  <text class="t bt" x="388" y="101">过程</text>
+  <text class="t kw" x="358" y="128" fill="#8B5CF6">管「怎么走」</text>
+  <text class="t q" x="358" y="150">推理路径与可查性</text>
+  <text class="t q" x="358" y="170">让它先写过程</text>
+  <text class="t q" x="358" y="188">再给结论</text>
+  <text class="t q" x="358" y="208">→ 你能看出它错在哪步</text>
+
+  <!-- 底部判断条 -->
+  <rect x="24" y="238" width="472" height="46" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t bt" x="38" y="260">判断口诀</text>
+  <text class="t q" x="38" y="277">卡在「不像我要的口气」→ 拧角色　卡在「每次格式都不一样」→ 给示例　卡在「结论总出错」→ 摊开过程</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="四类常见故障的现象、原因与处置对照表：安装包损坏、登录无反应、读写文件失败、更新前备份">
+  <style>
+    .t  { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt { font-size: 13px; fill: #64748b; }
+    .th { font-size: 13px; font-weight: 700; fill: #ffffff; }
+    .tc { font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+    .ds { font-size: 12.5px; fill: #475569; }
+  </style>
+
+  <rect width="960" height="400" fill="#ffffff"/>
+  <text class="t h1" x="40" y="40">四类常见故障：按现象查处置，别先动安全设置</text>
+  <text class="t nt" x="40" y="64">每一类都有明确成因，对号入座即可</text>
+
+  <!-- 表头 -->
+  <rect x="40" y="84" width="880" height="34" rx="8" fill="#2563eb"/>
+  <text class="t th" x="60" y="106">现象</text>
+  <text class="t th" x="300" y="106">先查这几处</text>
+  <text class="t th" x="620" y="106">处置</text>
+
+  <!-- 行1 -->
+  <rect x="40" y="126" width="880" height="58" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t tc" x="60" y="150">安装包打不开</text>
+  <text class="t ds" x="60" y="170">或提示损坏</text>
+  <text class="t ds" x="300" y="150">系统版本与芯片版本是否匹配</text>
+  <text class="t ds" x="300" y="170">安装包是否来自官方入口</text>
+  <text class="t ds" x="620" y="150">删包重下、核对版本</text>
+  <text class="t ds" x="620" y="170">仍失败则记录系统版本+</text>
+  <text class="t ds" x="620" y="186" fill="#b91c1c">包名+报错截图走官方渠道</text>
+
+  <!-- 行2 -->
+  <rect x="40" y="192" width="880" height="58" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t tc" x="60" y="216">登录后没反应</text>
+  <text class="t ds" x="300" y="216">默认浏览器是否拦截回跳</text>
+  <text class="t ds" x="300" y="236">网络代理是否影响认证</text>
+  <text class="t ds" x="620" y="216">退出应用后重试</text>
+  <text class="t ds" x="620" y="236">系统时间不准也要一并查</text>
+
+  <!-- 行3 -->
+  <rect x="40" y="258" width="880" height="58" rx="8" fill="#fffbeb" stroke="#f59e0b"/>
+  <text class="t tc" x="60" y="282">读不了写不了文件</text>
+  <text class="t ds" x="300" y="282">工作目录选对了吗</text>
+  <text class="t ds" x="300" y="302">目录权限给了吗</text>
+  <text class="t ds" x="620" y="282">先用空白文本文件测通路</text>
+  <text class="t ds" x="620" y="302" fill="#b45309">通了再拿真材料，别用重要文件试错</text>
+
+  <!-- 行4 -->
+  <rect x="40" y="324" width="880" height="58" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t tc" x="60" y="348">更新前要不要备份</text>
+  <text class="t ds" x="300" y="348">更新一般不改工作文件</text>
+  <text class="t ds" x="300" y="368">但长期项目会积累产物</text>
+  <text class="t ds" x="620" y="348">输入、产物、配置、自定义 Skill</text>
+  <text class="t ds" x="620" y="368">纳入版本管理或定期备份</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-label="角色扮演五级阶梯：从一句话到可交付的委托，第三级是质变点">
+  <style>
+    .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .h2 { font-size: 12px; fill: #64748B; }
+    .bt { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 11.5px; fill: #334155; }
+    .k  { font-size: 12px; font-weight: 700; }
+    .n  { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+  <rect width="520" height="330" fill="#FFFFFF"/>
+
+  <text class="t h1" x="24" y="30">角色扮演五级阶梯</text>
+  <text class="t h2" x="24" y="50">同一个需求，每加一层换一个结果 —— 第三级是质变点</text>
+
+  <rect x="24" y="66" width="472" height="40" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="44" cy="86" r="11" fill="#94A3B8"/><text class="t n" x="44" y="90" text-anchor="middle">1</text>
+  <text class="t bt" x="64" y="83">一句话</text>
+  <text class="t q" x="150" y="83">「帮我制定一份减肥饮食计划」</text>
+  <text class="t q" x="64" y="99" fill="#B91C1C">→ 通用食谱，没法用</text>
+
+  <rect x="24" y="112" width="472" height="40" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="44" cy="132" r="11" fill="#94A3B8"/><text class="t n" x="44" y="136" text-anchor="middle">2</text>
+  <text class="t bt" x="64" y="129">加角色</text>
+  <text class="t q" x="150" y="129">「你是一位营养学专家」</text>
+  <text class="t q" x="64" y="145" fill="#B91C1C">→ 稍好一点，仍不可执行（只解决「谁来说」）</text>
+
+  <rect x="24" y="158" width="472" height="54" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <circle cx="44" cy="185" r="13" fill="#2563EB"/><text class="t n" x="44" y="190" text-anchor="middle">3</text>
+  <text class="t bt" x="64" y="178" fill="#2563EB">加档案 + 我的数据</text>
+  <text class="t q" x="200" y="178">身高体重 / 血压 / 运动习惯 / 口味 / 目标</text>
+  <text class="t q" x="64" y="196" fill="#0F172A">→ 质变：开放式生成变成有条件生成</text>
+  <text class="t k" x="64" y="209" fill="#B91C1C">别漏这一句：标注需要另行就医确认的事项</text>
+
+  <rect x="24" y="218" width="472" height="40" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="44" cy="238" r="11" fill="#94A3B8"/><text class="t n" x="44" y="242" text-anchor="middle">4</text>
+  <text class="t bt" x="64" y="235">分区</text>
+  <text class="t q" x="150" y="235">身份和数据分别用引号包起来，字段边界清楚</text>
+  <text class="t q" x="64" y="251" fill="#B91C1C">→ 模型不再把两段内容混着理解</text>
+
+  <rect x="24" y="264" width="472" height="40" rx="8" fill="#F0F9FF" stroke="#0EA5E9"/>
+  <circle cx="44" cy="284" r="11" fill="#0EA5E9"/><text class="t n" x="44" y="288" text-anchor="middle">5</text>
+  <text class="t bt" x="64" y="281">加输出格式</text>
+  <text class="t q" x="150" y="281">表格，列为「日期 / 餐次 / 食物 / 分量 / 理由」</text>
+  <text class="t q" x="64" y="297" fill="#0F172A">→ 可直接排版、可核对</text>
+</svg>

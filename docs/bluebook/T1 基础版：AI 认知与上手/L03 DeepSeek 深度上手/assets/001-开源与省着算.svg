@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-label="DeepSeek 便宜又强的两条主线：开源与省着算">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 13px; fill: #475569; }
+    .mt  { font-size: 14px; font-weight: 700; fill: #0f766e; }
+  </style>
+
+  <rect width="960" height="340" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">“便宜又强”的两条主线</text>
+  <text class="t nt" x="40" y="68">了解一个工具的来路，能帮你预判它的脾气</text>
+
+  <!-- 开源 -->
+  <rect x="40" y="92" width="420" height="180" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text class="t mt" x="64" y="124">主线一 · 开源</text>
+  <text class="t st" x="64" y="152">把模型“配方”也发出来</text>
+  <text class="t ds" x="64" y="180">不是只给个服务让你用，</text>
+  <text class="t ds" x="64" y="200">而是把权重也交出来</text>
+  <line x1="64" y1="218" x2="436" y2="218" stroke="#ccfbf1"/>
+  <text class="t ds" x="64" y="240" font-weight="700" fill="#0f172a">对你意味着什么：</text>
+  <text class="t ds" x="64" y="260" fill="#0f766e">能自部署 · 能改 · 成本低</text>
+
+  <!-- 省着算 -->
+  <rect x="500" y="92" width="420" height="180" rx="12" fill="#f5f3ff" stroke="#ddd6fe"/>
+  <text class="t mt" x="524" y="124" fill="#6d28d9">主线二 · 省着算</text>
+  <text class="t st" x="524" y="152">不硬堆算力</text>
+  <text class="t ds" x="524" y="180">打个比方：不是让所有人一起干所有活，</text>
+  <text class="t ds" x="524" y="200">而是每次只叫该干活的那部分人上场</text>
+  <line x1="524" y1="218" x2="896" y2="218" stroke="#ede9fe"/>
+  <text class="t ds" x="524" y="240" font-weight="700" fill="#0f172a">结果：</text>
+  <text class="t ds" x="524" y="260" fill="#6d28d9">同样一个任务，消耗的资源少，价格自然低</text>
+  
+  <!-- 合计 -->
+  <rect x="40" y="288" width="880" height="34" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="60" y="310" font-size="14">两条加起来 = <tspan font-weight="700" fill="#0f172a">便宜又强</tspan>　·　公司背景与开源策略的具体表述以官方信息为准</text>
+</svg>

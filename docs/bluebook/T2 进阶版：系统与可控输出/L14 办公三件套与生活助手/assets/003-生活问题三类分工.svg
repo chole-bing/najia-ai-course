@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="生活问题三类分工选择树：信息整理型AI收集人确认事实，实时决策型AI查规则人回官方核验，高风险娱乐型AI整理沟通材料人交专业人员">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .root{ font-size: 13.5px; font-weight: 700; fill: #ffffff; }
+    .bt  { font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11.5px; fill: #475569; }
+    .ai  { font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+    .hu  { font-size: 11px; font-weight: 700; fill: #6d28d9; }
+  </style>
+
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text class="t h" x="20" y="28">生活问题三类分工</text>
+  <text class="t sub" x="20" y="48">判断标准不是"AI 能不能做"，而是"做错了谁承担后果"</text>
+
+  <!-- 主干起点 -->
+  <rect x="20" y="124" width="96" height="40" rx="8" fill="#0f172a"/>
+  <text class="t root" x="68" y="142" text-anchor="middle">生活类问题</text>
+  <text class="t root" x="68" y="158" text-anchor="middle">先分类</text>
+
+  <!-- 主干线 -->
+  <g stroke="#cbd5e1" stroke-width="1.4" fill="none">
+    <path d="M116 144 L150 144"/>
+    <path d="M150 144 L150 60 L176 60"/>
+    <path d="M150 144 L176 144"/>
+    <path d="M150 144 L150 228 L176 228"/>
+  </g>
+
+  <!-- 叉 1 -->
+  <rect x="176" y="34" width="146" height="52" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+  <text class="t bt" x="188" y="54">信息整理型</text>
+  <text class="t ds" x="188" y="72">清单、对比、行程草稿</text>
+  <rect x="336" y="34" width="164" height="52" rx="8" fill="#faf5ff" stroke="#ddd6fe"/>
+  <text class="t ai" x="348" y="52">AI：收集与比较</text>
+  <text class="t hu" x="348" y="70">人：确认事实与最终选择</text>
+
+  <!-- 叉 2 -->
+  <rect x="176" y="118" width="146" height="52" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+  <text class="t bt" x="188" y="138">实时决策型</text>
+  <text class="t ds" x="188" y="156">天气、路线、库存、规则</text>
+  <rect x="336" y="118" width="164" height="52" rx="8" fill="#faf5ff" stroke="#ddd6fe"/>
+  <text class="t ai" x="348" y="136">AI：查询并标注查询时间</text>
+  <text class="t hu" x="348" y="154">人：回官方页面核验并操作</text>
+
+  <!-- 叉 3 -->
+  <rect x="176" y="202" width="146" height="52" rx="8" fill="#fef2f2" stroke="#f87171"/>
+  <text class="t bt" x="188" y="222">高风险或娱乐型</text>
+  <text class="t ds" x="188" y="240">体检、用药、占卜</text>
+  <rect x="336" y="202" width="164" height="52" rx="8" fill="#faf5ff" stroke="#ddd6fe"/>
+  <text class="t ai" x="348" y="220">AI：整理沟通材料</text>
+  <text class="t hu" x="348" y="238">人：医疗交专业人员出判断</text>
+
+  <!-- 底部提示 -->
+  <rect x="20" y="268" width="480" height="22" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="32" y="283">三类里"人"那一栏都不能省——差别只在于省掉的代价有多大</text>
+</svg>

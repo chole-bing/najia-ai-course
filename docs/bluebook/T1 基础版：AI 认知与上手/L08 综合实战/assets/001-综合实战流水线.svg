@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="综合实战流水线：选型、模板、拆步、循环、产出">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .src { font-size: 11.5px; font-weight: 700; fill: #0f766e; }
+    .ds  { font-size: 12px; fill: #475569; }
+    .n   { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <rect width="960" height="360" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">综合实战流水线：五个动作串起来</text>
+  <text class="t nt" x="40" y="68">前面学的六件武器，这里第一次用到一起</text>
+
+  <line x1="60" y1="150" x2="900" y2="150" stroke="#cbd5e1" stroke-width="2"/>
+
+  <g>
+    <!-- 1 -->
+    <circle cx="140" cy="150" r="17" fill="#0f766e"/>
+    <text class="t n" x="140" y="156" text-anchor="middle">1</text>
+    <text class="t st" x="140" y="118" text-anchor="middle">选型</text>
+    <text class="t src" x="140" y="196" text-anchor="middle">来自第 2 节</text>
+    <text class="t ds" x="140" y="218" text-anchor="middle">这活考什么能力？</text>
+    <text class="t ds" x="140" y="236" text-anchor="middle">数据能出公司吗？</text>
+
+    <!-- 2 -->
+    <circle cx="320" cy="150" r="17" fill="#0f766e"/>
+    <text class="t n" x="320" y="156" text-anchor="middle">2</text>
+    <text class="t st" x="320" y="118" text-anchor="middle">模板</text>
+    <text class="t src" x="320" y="196" text-anchor="middle">来自第 4 节</text>
+    <text class="t ds" x="320" y="218" text-anchor="middle">哪张模板卡贴这个活？</text>
+    <text class="t ds" x="320" y="236" text-anchor="middle">没有再现场写一张</text>
+
+    <!-- 3 -->
+    <circle cx="500" cy="150" r="17" fill="#0f766e"/>
+    <text class="t n" x="500" y="156" text-anchor="middle">3</text>
+    <text class="t st" x="500" y="118" text-anchor="middle">拆步</text>
+    <text class="t src" x="500" y="196" text-anchor="middle">来自第 6 节</text>
+    <text class="t ds" x="500" y="218" text-anchor="middle">下一个能立刻动手</text>
+    <text class="t ds" x="500" y="236" text-anchor="middle">的任务是什么？</text>
+
+    <!-- 4 -->
+    <circle cx="680" cy="150" r="17" fill="#0f766e"/>
+    <text class="t n" x="680" y="156" text-anchor="middle">4</text>
+    <text class="t st" x="680" y="118" text-anchor="middle">循环</text>
+    <text class="t src" x="680" y="196" text-anchor="middle">来自第 7 节</text>
+    <text class="t ds" x="680" y="218" text-anchor="middle">五步走到哪了？</text>
+    <text class="t ds" x="680" y="236" text-anchor="middle">回归过了吗？</text>
+
+    <!-- 5 -->
+    <circle cx="860" cy="150" r="17" fill="#0f172a"/>
+    <text class="t n" x="860" y="156" text-anchor="middle">5</text>
+    <text class="t st" x="860" y="118" text-anchor="middle">产出</text>
+    <text class="t ds" x="860" y="218" text-anchor="middle">这东西能直接用吗？</text>
+    <text class="t ds" x="860" y="236" text-anchor="middle">命名规范吗？</text>
+  </g>
+
+  <!-- 起止 -->
+  <rect x="40" y="270" width="880" height="74" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="64" y="294" font-weight="700" fill="#0f172a">起点：一件你真实要做的小活</text>
+  <text class="t ds" x="64" y="316">别在选题上纠结半小时 —— <tspan font-weight="700" fill="#0f766e">挑定一件，比挑十件有用</tspan></text>
+  <text class="t ds" x="64" y="336">拿不准就选周报或会议纪要，做成一件再拓</text>
+</svg>

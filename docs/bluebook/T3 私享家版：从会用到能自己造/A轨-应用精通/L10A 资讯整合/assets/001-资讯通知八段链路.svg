@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 404" width="520" height="404" role="img" aria-label="资讯通知八段链路：收集、去重、筛选、摘要、核查、通知、归档，每段标注要解决的问题">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .n   { font-size: 11px; font-weight: 700; fill: #ffffff; }
+    .bt  { font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11px; fill: #475569; }
+    .wn  { font-size: 10.5px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="520" height="404" fill="#ffffff"/>
+  <text class="t h" x="20" y="26">资讯通知的八段链路</text>
+  <text class="t sub" x="20" y="46">顺序不能乱：先去重再筛选，判断质量才稳</text>
+
+  <!-- 左列编号条与右侧说明，采用两列网格 -->
+  <g>
+    <rect x="20" y="62" width="480" height="38" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="20" y="62" width="34" height="38" rx="7" fill="#2563eb"/>
+    <text class="t n" x="37" y="86" text-anchor="middle">1</text>
+    <text class="t bt" x="66" y="78">收集</text>
+    <text class="t ds" x="66" y="94">从订阅源与检索任务拉回候选，带链接与发布时间</text>
+  </g>
+
+  <g>
+    <rect x="20" y="106" width="480" height="38" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="20" y="106" width="34" height="38" rx="7" fill="#2563eb"/>
+    <text class="t n" x="37" y="130" text-anchor="middle">2</text>
+    <text class="t bt" x="66" y="122">去重</text>
+    <text class="t ds" x="66" y="138">同一事件合并成一条，保留首发与权威来源</text>
+  </g>
+
+  <g>
+    <rect x="20" y="150" width="480" height="38" rx="7" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="20" y="150" width="34" height="38" rx="7" fill="#2563eb"/>
+    <text class="t n" x="37" y="174" text-anchor="middle">3</text>
+    <text class="t bt" x="66" y="166">筛选</text>
+    <text class="t ds" x="66" y="182">不是所有新内容都值得推：重要性、相关性、风险等级</text>
+  </g>
+
+  <g>
+    <rect x="20" y="194" width="480" height="38" rx="7" fill="#eff6ff" stroke="#2563eb"/>
+    <rect x="20" y="194" width="34" height="38" rx="7" fill="#2563eb"/>
+    <text class="t n" x="37" y="218" text-anchor="middle">4</text>
+    <text class="t bt" x="66" y="210">摘要</text>
+    <text class="t ds" x="66" y="226">压成三句话加要点，并给出影响判断与适用人群</text>
+  </g>
+
+  <g>
+    <rect x="20" y="238" width="480" height="38" rx="7" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="20" y="238" width="34" height="38" rx="7" fill="#0ea5e9"/>
+    <text class="t n" x="37" y="262" text-anchor="middle">5</text>
+    <text class="t bt" x="66" y="254">核查</text>
+    <text class="t ds" x="66" y="270">传闻、营销稿、错误信息挡在推送之前，附证据与可信度</text>
+  </g>
+
+  <g>
+    <rect x="20" y="282" width="480" height="38" rx="7" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <rect x="20" y="282" width="34" height="38" rx="7" fill="#0ea5e9"/>
+    <text class="t n" x="37" y="306" text-anchor="middle">6</text>
+    <text class="t bt" x="66" y="298">通知</text>
+    <text class="t ds" x="66" y="314">固定格式推给对应的人，每天最多 5 到 8 条</text>
+  </g>
+
+  <g>
+    <rect x="20" y="326" width="480" height="38" rx="7" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <rect x="20" y="326" width="34" height="38" rx="7" fill="#8b5cf6"/>
+    <text class="t n" x="37" y="350" text-anchor="middle">7</text>
+    <text class="t bt" x="66" y="342">归档</text>
+    <text class="t ds" x="66" y="358">没进推送的也留一份，三个月后还能检索到</text>
+  </g>
+
+  <rect x="252" y="150" width="76" height="18" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text class="t wn" x="290" y="163" text-anchor="middle">最易跳过</text>
+  <rect x="252" y="326" width="76" height="18" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text class="t wn" x="290" y="339" text-anchor="middle">最易跳过</text>
+
+  <rect x="20" y="374" width="480" height="22" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="32" y="389">核查决定可不可信，归档决定三个月后还有没有用</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="520" height="420" role="img" aria-label="任务卡六格：目标、输入、动作、约束、输出、验收，以及哪一格最常被漏掉">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12.5px; fill: #64748B; }
+    .st { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 12px; fill: #475569; }
+    .bad{ font-size: 11.5px; fill: #B91C1C; }
+    .n  { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+
+  <rect width="520" height="420" fill="#FFFFFF"/>
+  <text class="t h1" x="24" y="32">任务卡的六格</text>
+  <text class="t nt" x="24" y="52">前三格决定它能不能做对，后三格决定你能不能验收</text>
+
+  <!-- 左列 -->
+  <rect x="24" y="72" width="150" height="98" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
+  <circle cx="46" cy="96" r="11" fill="#2563EB"/>
+  <text class="t n" x="46" y="100" text-anchor="middle">1</text>
+  <text class="t st" x="64" y="101">目标</text>
+  <text class="t ds" x="38" y="124">最终要解决什么</text>
+  <text class="t bad" x="38" y="146">「帮我整理一下」</text>
+
+  <rect x="24" y="182" width="150" height="98" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
+  <circle cx="46" cy="206" r="11" fill="#2563EB"/>
+  <text class="t n" x="46" y="210" text-anchor="middle">2</text>
+  <text class="t st" x="64" y="211">输入</text>
+  <text class="t ds" x="38" y="234">用哪些文件、哪段记录</text>
+  <text class="t bad" x="38" y="256">「用我给你的那些」</text>
+
+  <rect x="24" y="292" width="150" height="98" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
+  <circle cx="46" cy="316" r="11" fill="#2563EB"/>
+  <text class="t n" x="46" y="320" text-anchor="middle">3</text>
+  <text class="t st" x="64" y="321">动作</text>
+  <text class="t ds" x="38" y="344">提取、分类、生成还是改写</text>
+  <text class="t bad" x="38" y="366">「处理一下」</text>
+
+  <!-- 右列 -->
+  <rect x="186" y="72" width="150" height="98" rx="10" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <circle cx="208" cy="96" r="11" fill="#8B5CF6"/>
+  <text class="t n" x="208" y="100" text-anchor="middle">4</text>
+  <text class="t st" x="226" y="101">约束</text>
+  <text class="t ds" x="200" y="124">不能做什么、什么规范</text>
+  <text class="t bad" x="200" y="146">「不要写得太 AI」</text>
+
+  <rect x="186" y="182" width="150" height="98" rx="10" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <circle cx="208" cy="206" r="11" fill="#8B5CF6"/>
+  <text class="t n" x="208" y="210" text-anchor="middle">5</text>
+  <text class="t st" x="226" y="211">输出</text>
+  <text class="t ds" x="200" y="234">交什么文件、放在哪</text>
+  <text class="t bad" x="200" y="256">「给我一份」</text>
+
+  <rect x="186" y="292" width="150" height="98" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <circle cx="208" cy="316" r="11" fill="#DC2626"/>
+  <text class="t n" x="208" y="320" text-anchor="middle">6</text>
+  <text class="t st" x="226" y="321">验收</text>
+  <text class="t ds" x="200" y="344">用什么标准判合格</text>
+  <text class="t bad" x="200" y="366">最常被留空的一格</text>
+
+  <!-- 右侧注解 -->
+  <rect x="348" y="72" width="148" height="318" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text class="t st" x="364" y="98">为什么</text>
+  <text class="t ds" x="364" y="122">约束要写成</text>
+  <text class="t ds" x="364" y="140">可判的</text>
+  <text class="t ds" x="364" y="166">「专业一点」</text>
+  <text class="t ds" x="364" y="183">没法验收</text>
+  <text class="t ds" x="364" y="209">每段不超 80 字</text>
+  <text class="t ds" x="364" y="226">必须给结论</text>
+  <text class="t ds" x="364" y="243">必须带一个数字</text>
+  <line x1="364" y1="262" x2="480" y2="262" stroke="#E2E8F0"/>
+  <text class="t ds" x="364" y="286">多数返工不是</text>
+  <text class="t ds" x="364" y="303">它做错了</text>
+  <text class="t ds" x="364" y="320">是你没说清验收</text>
+  <text class="t ds" x="364" y="346" fill="#1D4ED8">验收格空着</text>
+  <text class="t ds" x="364" y="363" fill="#1D4ED8">＝你没法判断对错</text>
+</svg>

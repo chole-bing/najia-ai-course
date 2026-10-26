@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="任务是否值得拆分的判断树">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 13px; font-weight: 700; }
+    .a  { font-size: 12px; fill: #475569; }
+    .nt { font-size: 12px; fill: #64748B; }
+  </style>
+
+  <rect width="520" height="300" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="32">这件事要不要组团？</text>
+  <text class="t nt" x="30" y="53">从最硬的一条开始问，命中就基本定了</text>
+
+  <rect x="150" y="70" width="220" height="34" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+  <text class="t q" x="164" y="92" fill="#1D4ED8">至少两个子任务能独立进行？</text>
+
+  <path d="M150 87 L96 87 L96 130" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+  <path d="M370 87 L424 87 L424 130" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+  <text class="t a" x="60" y="80" fill="#0F766E">能</text>
+  <text class="t a" x="404" y="80" fill="#C2410C">不能</text>
+
+  <rect x="30" y="130" width="132" height="34" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <text class="t q" x="44" y="152" fill="#0F766E">再看：方法或工具不同？</text>
+  <path d="M96 164 L96 200" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+  <text class="t a" x="102" y="186" fill="#0F766E">不同</text>
+
+  <rect x="358" y="130" width="132" height="34" rx="8" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text class="t q" x="372" y="152" fill="#C2410C">它其实是一件事</text>
+  <text class="t a" x="372" y="182">别拆，拆了只多交接损耗</text>
+
+  <rect x="30" y="200" width="132" height="34" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <text class="t q" x="44" y="222" fill="#0F766E">再看：有总负责人验收？</text>
+  <path d="M96 234 L96 260" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+
+  <rect x="216" y="200" width="274" height="60" rx="8" fill="#F5F3FF" stroke="#8B5CF6"/>
+  <text class="t q" x="232" y="222" fill="#7C3AED">有 → 值得组团</text>
+  <text class="t a" x="232" y="244">再看交接格式定不定得清、总负责</text>
+  <text class="t a" x="232" y="262">人认不认 —— 三条都满足再动手拆</text>
+
+  <text class="t nt" x="30" y="288">长度不是理由：全程同一套标准、同一批资料的活，拆了也只是把长链切成短链</text>
+</svg>

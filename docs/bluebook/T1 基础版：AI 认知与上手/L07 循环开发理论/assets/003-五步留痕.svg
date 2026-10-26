@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="五步留痕：初稿、打钩清单、修改可见、回归全勾、归档命名">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12px; fill: #475569; }
+    .mono{ font-family: Consolas, Menlo, monospace; font-size: 11.5px; fill: #334155; }
+    .ok  { font-size: 12.5px; font-weight: 700; fill: #0f766e; }
+    .bad { font-size: 12.5px; font-weight: 700; fill: #b91c1c; }
+    .lbl { font-size: 12px; font-weight: 700; fill: #0f766e; }
+  </style>
+
+  <rect width="960" height="400" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">五步留痕：做完要留下这五样</text>
+  <text class="t nt" x="40" y="68">留下痕迹，才能证明你真走了循环 —— 也才能下次复用</text>
+
+  <g>
+    <!-- 1 -->
+    <rect x="40" y="92" width="168" height="176" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text class="t lbl" x="60" y="116">① 初稿在</text>
+    <line x1="60" y1="128" x2="188" y2="128" stroke="#f1f5f9"/>
+    <text class="t mono" x="60" y="150">帮我写个请假条</text>
+    <text class="t mono" x="60" y="168">……（原始版本）</text>
+    <rect x="60" y="182" width="128" height="22" rx="4" fill="#f8fafc"/>
+    <text class="t ds" x="68" y="197">v1 · 未修改</text>
+    <text class="t ds" x="60" y="228">保留初稿</text>
+    <text class="t ds" x="60" y="248">才能看出</text>
+    <text class="t ds" x="60" y="264">改了什么</text>
+
+    <!-- 2 -->
+    <rect x="224" y="92" width="168" height="176" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text class="t lbl" x="244" y="116">② 打钩清单</text>
+    <line x1="244" y1="128" x2="372" y2="128" stroke="#f1f5f9"/>
+    <text class="t ds" x="244" y="150">☑ 角色</text>
+    <text class="t ds" x="244" y="170">☑ 任务</text>
+    <text class="t bad" x="244" y="190">☒ 要求（只 1 条）</text>
+    <text class="t bad" x="244" y="210">☒ 变量位（含糊）</text>
+    <text class="t ds" x="244" y="230">☑ 试跑</text>
+    <text class="t ds" x="244" y="256">不过的两项</text>
+    <text class="t ds" x="244" y="262">画了圈</text>
+
+    <!-- 3 -->
+    <rect x="408" y="92" width="168" height="176" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text class="t lbl" x="428" y="116">③ 修改可见</text>
+    <line x1="428" y1="128" x2="556" y2="128" stroke="#f1f5f9"/>
+    <text class="t ds" x="428" y="150">要求：1 条 → 3 条</text>
+    <text class="t ds" x="428" y="172">变量位：【主题】</text>
+    <text class="t ds" x="428" y="190">→ 改成具体例子</text>
+    <rect x="428" y="206" width="128" height="22" rx="4" fill="#fffbeb"/>
+    <text class="t ds" x="436" y="221" fill="#b45309">只改画圈项</text>
+    <text class="t ds" x="428" y="248">别的一字没动</text>
+
+    <!-- 4 -->
+    <rect x="592" y="92" width="168" height="176" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+    <text class="t lbl" x="612" y="116">④ 回归全勾</text>
+    <line x1="612" y1="128" x2="740" y2="128" stroke="#ccfbf1"/>
+    <text class="t ok" x="612" y="150">☑ 角色</text>
+    <text class="t ok" x="612" y="170">☑ 任务</text>
+    <text class="t ok" x="612" y="190">☑ 要求</text>
+    <text class="t ok" x="612" y="210">☑ 变量位</text>
+    <text class="t ok" x="612" y="230">☑ 试跑</text>
+    <text class="t bad" x="612" y="256">漏这步 = 门禁</text>
+    <text class="t bad" x="612" y="262">不算过</text>
+
+    <!-- 5 -->
+    <rect x="776" y="92" width="144" height="176" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text class="t lbl" x="796" y="116">⑤ 归档命名</text>
+    <line x1="796" y1="128" x2="904" y2="128" stroke="#f1f5f9"/>
+    <rect x="796" y="142" width="108" height="58" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text class="t mono" x="804" y="160">万能模板</text>
+    <text class="t mono" x="804" y="176">-v2</text>
+    <text class="t mono" x="804" y="192">-已过检</text>
+    <text class="t ds" x="796" y="228">带版本 + 状态</text>
+    <text class="t ds" x="796" y="244">+ 日期</text>
+    <text class="t ds" x="796" y="262">带得走才算成果</text>
+  </g>
+
+  <!-- 复盘那句话 -->
+  <rect x="40" y="288" width="880" height="72" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text class="t ds" x="64" y="312" font-weight="700" fill="#92400e">最后一件事：写一句复盘</text>
+  <rect x="64" y="322" width="520" height="28" rx="6" fill="#ffffff" stroke="#fde68a"/>
+  <text class="t ds" x="76" y="341" font-family="Consolas, Menlo, monospace" font-size="13">我这次改的是第__项，因为__</text>
+  <text class="t ds" x="600" y="341" fill="#92400e">写得出具体项 = 真走了循环</text>
+  <text class="t ds" x="600" y="355" fill="#92400e">写不出来 = 五步是抄的</text>
+
+  <text class="t ds" x="40" y="388" font-size="13">本节原料：第 4 节的万能模板卡　→　本节产出：过了门禁的模板 v2　→　下一节：用它做一件真实成品</text>
+</svg>

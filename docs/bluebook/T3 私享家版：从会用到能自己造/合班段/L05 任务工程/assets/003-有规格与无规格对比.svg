@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="无规格与有规格的产出对比，以及填表节奏四步">
+  <style>
+    .t  { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 17px; font-weight: 700; fill: #0F172A; }
+    .nt { font-size: 12px; fill: #64748B; }
+    .g  { font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+    .ds { font-size: 11.5px; fill: #475569; }
+    .no { font-size: 11.5px; font-weight: 700; fill: #B91C1C; }
+    .ok { font-size: 11.5px; font-weight: 700; fill: #0F766E; }
+  </style>
+
+  <rect width="520" height="300" fill="#FFFFFF"/>
+  <text class="t h1" x="30" y="34">同一句话，两种产出</text>
+  <text class="t nt" x="30" y="55">差距不是 AI 聪明程度造成的，是信息量造成的</text>
+
+  <rect x="30" y="72" width="222" height="120" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text class="t g" x="46" y="96" fill="#B91C1C">无规格</text>
+  <text class="t ds" x="46" y="118">提示词只有一句：</text>
+  <text class="t ds" x="46" y="136" font-weight="700" fill="#0F172A">「写一份周报。」</text>
+  <text class="t no" x="46" y="162">产出：本周积极推进了各项</text>
+  <text class="t no" x="46" y="178">工作，取得了阶段性成果，</text>
+  <text class="t no" x="46" y="194">未来将继续努力</text>
+  <text class="t ds" x="46" y="216" fill="#B91C1C">全是空话，交差会被打回来</text>
+
+  <text class="t g" x="264" y="138" fill="#64748B">VS</text>
+
+  <rect x="268" y="72" width="222" height="120" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text class="t g" x="284" y="96" fill="#0F766E">有规格</text>
+  <text class="t ds" x="284" y="118">四列填完再发一次：</text>
+  <text class="t ok" x="284" y="140">产出四段：本周进展 /</text>
+  <text class="t ok" x="284" y="156">数据验证 / 风险提示 /</text>
+  <text class="t ok" x="284" y="172">下周计划</text>
+  <text class="t ds" x="284" y="194" fill="#0F766E">第一段带真实数字，有风险提示</text>
+  <text class="t ds" x="284" y="216" fill="#0F766E">字数在限定内 —— 立刻能用</text>
+
+  <rect x="30" y="204" width="222" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text class="t ds" x="44" y="226" fill="#1D4ED8">时间紧的加招：限 200 字、四标题</text>
+
+  <text class="t g" x="30" y="262">填表节奏</text>
+  <rect x="30" y="270" width="106" height="24" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t ds" x="42" y="287">① 先问人</text>
+  <rect x="144" y="270" width="106" height="24" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t ds" x="156" y="287">② 再定形</text>
+  <rect x="258" y="270" width="106" height="24" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t ds" x="270" y="287">③ 后设界</text>
+  <rect x="372" y="270" width="118" height="24" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text class="t ds" x="384" y="287">④ 最后立标</text>
+</svg>

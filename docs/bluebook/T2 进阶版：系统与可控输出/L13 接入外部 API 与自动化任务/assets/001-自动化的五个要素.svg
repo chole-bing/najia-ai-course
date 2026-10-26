@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-label="让自动化任务稳定跑起来的五个要素，以及六问筛选器">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .n   { font-size: 13px; font-weight: 700; fill: #ffffff; }
+    .st  { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .sm  { font-size: 12px; fill: #64748b; }
+    .v   { font-size: 12.5px; font-weight: 700; fill: #b45309; }
+  </style>
+
+  <rect width="960" height="380" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">自动化的五个要素</text>
+  <text class="t nt" x="40" y="68">缺一项，任务就跑不稳 —— 最容易漏的是第五项：验收条件</text>
+
+  <!-- 五要素 -->
+  <g>
+    <rect x="40" y="92" width="160" height="104" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="66" cy="118" r="13" fill="#2563eb"/>
+    <text class="t n" x="62" y="123">1</text>
+    <text class="t st" x="88" y="123">触发时间</text>
+    <text class="t sm" x="58" y="150">什么时候跑</text>
+    <text class="t sm" x="58" y="170">不能含糊</text>
+    <text class="t sm" x="58" y="186">时区要写清</text>
+
+    <rect x="216" y="92" width="160" height="104" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="242" cy="118" r="13" fill="#0ea5e9"/>
+    <text class="t n" x="238" y="123">2</text>
+    <text class="t st" x="264" y="123">输入来源</text>
+    <text class="t sm" x="234" y="150">从哪儿拿数据</text>
+    <text class="t sm" x="234" y="170">每次都一样</text>
+    <text class="t sm" x="234" y="186">来源会变就会失效</text>
+
+    <rect x="392" y="92" width="160" height="104" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="418" cy="118" r="13" fill="#2563eb"/>
+    <text class="t n" x="414" y="123">3</text>
+    <text class="t st" x="440" y="123">Prompt</text>
+    <text class="t sm" x="410" y="150">怎么处理</text>
+    <text class="t sm" x="410" y="170">写到能验收的粒度</text>
+    <text class="t sm" x="410" y="186">不要只写一句口号</text>
+
+    <rect x="568" y="92" width="160" height="104" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <circle cx="594" cy="118" r="13" fill="#0ea5e9"/>
+    <text class="t n" x="590" y="123">4</text>
+    <text class="t st" x="616" y="123">工作目录</text>
+    <text class="t sm" x="586" y="150">在哪儿落盘</text>
+    <text class="t sm" x="586" y="170">固定且受控</text>
+    <text class="t sm" x="586" y="186">别让任务互相覆盖</text>
+
+    <rect x="744" y="92" width="176" height="104" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+    <circle cx="770" cy="118" r="13" fill="#b45309"/>
+    <text class="t n" x="766" y="123">5</text>
+    <text class="t st" x="792" y="123">验收条件</text>
+    <text class="t sm" x="762" y="150">怎么算跑完了</text>
+    <text class="t sm" x="762" y="170">条数、字段、时间范围</text>
+    <text class="t sm" x="762" y="186" fill="#b45309" font-weight="700">最容易漏的一项</text>
+  </g>
+
+  <!-- 后果 -->
+  <rect x="40" y="208" width="880" height="32" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+  <text class="t ds" x="60" y="229">没有验收条件，你连它有没有跑成功都判断不了 —— 而<tspan class="v">「不知道它跑没跑成功」是自动化最大的隐性成本</tspan></text>
+
+  <!-- 六问 -->
+  <text class="t st" x="40" y="272">值不值得先自动化：六问筛选</text>
+
+  <g>
+    <rect x="40" y="286" width="140" height="34" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text class="t ds" x="110" y="308" text-anchor="middle">会重复吗</text>
+    <rect x="192" y="286" width="140" height="34" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text class="t ds" x="262" y="308" text-anchor="middle">输入稳定吗</text>
+    <rect x="344" y="286" width="140" height="34" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text class="t ds" x="414" y="308" text-anchor="middle">步骤相似吗</text>
+    <rect x="496" y="286" width="140" height="34" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text class="t ds" x="566" y="308" text-anchor="middle">结果可验收吗</text>
+    <rect x="648" y="286" width="130" height="34" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+    <text class="t ds" x="713" y="308" text-anchor="middle" fill="#b91c1c">失败可恢复吗</text>
+    <rect x="790" y="286" width="130" height="34" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+    <text class="t ds" x="855" y="308" text-anchor="middle" fill="#b91c1c">权限可控制吗</text>
+  </g>
+
+  <rect x="40" y="334" width="880" height="34" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+  <text class="t ds" x="60" y="356">后两条最关键：<tspan font-weight="700" fill="#b91c1c">不可逆的动作，失败不可恢复的，不该在自动化初期就交出去</tspan></text>
+</svg>

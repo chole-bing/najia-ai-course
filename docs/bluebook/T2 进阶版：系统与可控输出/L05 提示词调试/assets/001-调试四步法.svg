@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="提示词调试四步法：定位、改一句、验证、固化">
+  <style>
+    .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1 { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .h2 { font-size: 12px; fill: #64748B; }
+    .bt { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .q  { font-size: 11.5px; fill: #334155; }
+    .n  { font-size: 14px; font-weight: 700; fill: #FFFFFF; }
+    .bad{ font-size: 11.5px; fill: #B91C1C; }
+  </style>
+  <rect width="520" height="300" fill="#FFFFFF"/>
+
+  <text class="t h1" x="24" y="30">调试四步法</text>
+  <text class="t h2" x="24" y="50">核心是第 1 步 —— 把「这版不行」翻译成一个具体缺陷</text>
+
+  <!-- Step 1 -->
+  <rect x="24" y="66" width="112" height="128" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <circle cx="80" cy="92" r="14" fill="#2563EB"/><text class="t n" x="80" y="97" text-anchor="middle">1</text>
+  <text class="t bt" x="44" y="124" text-anchor="middle">定位</text>
+  <text class="t q" x="36" y="144">缺了什么</text>
+  <text class="t q" x="36" y="160">多了什么</text>
+  <text class="t q" x="36" y="176">错在哪</text>
+  <text class="t q" x="36" y="190" fill="#64748B">每次都错在同一处</text>
+  <text class="t q" x="36" y="204" fill="#64748B">→ 有确定原因</text>
+
+  <polygon points="142,130 134,124 134,136" fill="#94A3B8"/>
+
+  <!-- Step 2 -->
+  <rect x="146" y="66" width="112" height="128" rx="10" fill="#F0F9FF" stroke="#0EA5E9" stroke-width="1.6"/>
+  <circle cx="202" cy="92" r="14" fill="#0EA5E9"/><text class="t n" x="202" y="97" text-anchor="middle">2</text>
+  <text class="t bt" x="166" y="124" text-anchor="middle">只改一句</text>
+  <text class="t q" x="158" y="144">明令「不要重做」</text>
+  <text class="t q" x="158" y="160">逐条列出差异</text>
+  <text class="t q" x="158" y="176">要求输出变更记录</text>
+  <text class="t q" x="158" y="190" fill="#64748B">一次只改一处</text>
+  <text class="t q" x="158" y="204" fill="#64748B">才知道有没有用</text>
+
+  <polygon points="264,130 256,124 256,136" fill="#94A3B8"/>
+
+  <!-- Step 3 -->
+  <rect x="268" y="66" width="112" height="128" rx="10" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.6"/>
+  <circle cx="324" cy="92" r="14" fill="#8B5CF6"/><text class="t n" x="324" y="97" text-anchor="middle">3</text>
+  <text class="t bt" x="288" y="124" text-anchor="middle">验证</text>
+  <text class="t q" x="280" y="144">有没有标「待确认」</text>
+  <text class="t q" x="280" y="160">数字能不能回到源</text>
+  <text class="t q" x="280" y="176">格式是否可预期</text>
+  <text class="t q" x="280" y="190" fill="#64748B">一次都没有「待确认」</text>
+  <text class="t q" x="280" y="204" fill="#64748B">→ 它全程在猜</text>
+
+  <polygon points="386,130 378,124 378,136" fill="#94A3B8"/>
+
+  <!-- Step 4 -->
+  <rect x="390" y="66" width="106" height="128" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6"/>
+  <circle cx="443" cy="92" r="14" fill="#64748B"/><text class="t n" x="443" y="97" text-anchor="middle">4</text>
+  <text class="t bt" x="410" y="124" text-anchor="middle">固化</text>
+  <text class="t q" x="402" y="144">只做一次</text>
+  <text class="t q" x="402" y="158">→ 存提示词</text>
+  <text class="t q" x="402" y="176">会反复做</text>
+  <text class="t q" x="402" y="190">→ 任务卡</text>
+  <text class="t q" x="402" y="204">别人也要</text>
+  <text class="t q" x="402" y="218" fill="#64748B">→ Skill</text>
+
+  <!-- 底部三条禁忌 -->
+  <text class="t bt" x="24" y="216" fill="#B91C1C">三条越改越糟的做法</text>
+  <rect x="24" y="226" width="150" height="56" rx="8" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t bad" x="36" y="246">全文重写</text>
+  <text class="t bad" x="36" y="262">已生效的要求</text>
+  <text class="t bad" x="36" y="276">也一起弄丢</text>
+
+  <rect x="184" y="226" width="150" height="56" rx="8" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t bad" x="196" y="246">一次改十处</text>
+  <text class="t bad" x="196" y="262">不知道哪处起作用</text>
+  <text class="t bad" x="196" y="276">也不知道哪处冲突</text>
+
+  <rect x="344" y="226" width="152" height="56" rx="8" fill="#FEF2F2" stroke="#DC2626"/>
+  <text class="t bad" x="356" y="246">越改越长</text>
+  <text class="t bad" x="356" y="262">长度不带来质量</text>
+  <text class="t bad" x="356" y="276">只带来维护成本</text>
+</svg>

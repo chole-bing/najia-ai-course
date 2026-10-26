@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" width="520" height="320" role="img" aria-label="从散装提示词到一条流水线：编排而非重写，上排是四类散装任务，下排是接成一条流水线">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .bd  { font-size: 12.5px; font-weight: 700; fill: #b91c1c; }
+    .gd  { font-size: 13px; font-weight: 700; fill: #0f766e; }
+    .bt  { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 10.5px; fill: #475569; }
+    .ar  { font-size: 15px; font-weight: 700; fill: #8b5cf6; }
+  </style>
+
+  <rect width="520" height="320" fill="#ffffff"/>
+  <text class="t h" x="20" y="26">从散装提示词到一条流水线</text>
+  <text class="t sub" x="20" y="46">不是写一个更大的工具，而是把现成部件按顺序接起来</text>
+
+  <!-- 上排：散装 -->
+  <text class="t bd" x="20" y="76">散装用法</text>
+  <g>
+    <rect x="20" y="86" width="112" height="56" rx="7" fill="#fef2f2" stroke="#fecaca"/>
+    <text class="t bt" x="30" y="106">建事实底座</text>
+    <text class="t ds" x="30" y="124">先搞清靠什么</text>
+    <text class="t ds" x="30" y="138">赚钱</text>
+  </g>
+  <g>
+    <rect x="142" y="86" width="112" height="56" rx="7" fill="#fef2f2" stroke="#fecaca"/>
+    <text class="t bt" x="152" y="106">看周期位置</text>
+    <text class="t ds" x="152" y="124">供需、价格、</text>
+    <text class="t ds" x="152" y="138">集中度</text>
+  </g>
+  <g>
+    <rect x="264" y="86" width="112" height="56" rx="7" fill="#fef2f2" stroke="#fecaca"/>
+    <text class="t bt" x="274" y="106">摊平分歧</text>
+    <text class="t ds" x="274" y="124">多空各一套</text>
+    <text class="t ds" x="274" y="138">逻辑</text>
+  </g>
+  <g>
+    <rect x="386" y="86" width="114" height="56" rx="7" fill="#fef2f2" stroke="#fecaca"/>
+    <text class="t bt" x="396" y="106">财务质量</text>
+    <text class="t ds" x="396" y="124">利润对现金流</text>
+    <text class="t ds" x="396" y="138">交叉验证</text>
+  </g>
+
+  <text class="t ds" x="20" y="164">痛点：要手动串、中间结论人肉搬、换标的重来、决策容易自嗨</text>
+
+  <!-- 箭头 -->
+  <rect x="20" y="176" width="480" height="30" rx="6" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <text class="t ar" x="260" y="196" text-anchor="middle">↓</text>
+  <text class="t gd" x="140" y="196">编排：复用而非重写</text>
+
+  <!-- 下排：流水线 -->
+  <g>
+    <rect x="20" y="216" width="86" height="58" rx="7" fill="#eff6ff" stroke="#2563eb"/>
+    <text class="t bt" x="30" y="238">技术面</text>
+    <text class="t ds" x="30" y="256">双轨并行</text>
+    <text class="t ds" x="30" y="270">冲突以数据为准</text>
+  </g>
+  <g>
+    <rect x="112" y="216" width="86" height="58" rx="7" fill="#eff6ff" stroke="#2563eb"/>
+    <text class="t bt" x="122" y="238">基本面</text>
+    <text class="t ds" x="122" y="256">各面分开打分</text>
+    <text class="t ds" x="122" y="270">再加权合成</text>
+  </g>
+  <g>
+    <rect x="204" y="216" width="86" height="58" rx="7" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <text class="t bt" x="214" y="238">交叉验证</text>
+    <text class="t ds" x="214" y="256">矛盾信号</text>
+    <text class="t ds" x="214" y="270">必须标注分歧</text>
+  </g>
+  <g>
+    <rect x="296" y="216" width="86" height="58" rx="7" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <text class="t bt" x="306" y="238">多方讨论</text>
+    <text class="t ds" x="306" y="256">找反证</text>
+    <text class="t ds" x="306" y="270">被制度化</text>
+  </g>
+  <g>
+    <rect x="388" y="216" width="112" height="58" rx="7" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <text class="t bt" x="398" y="238">排版输出</text>
+    <text class="t ds" x="398" y="256">结构化报告</text>
+    <text class="t ds" x="398" y="270">复用现成能力</text>
+  </g>
+
+  <rect x="20" y="286" width="480" height="24" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t ds" x="34" y="302">入口可以有多个（上传图形 / 直接给代码），流程只能有一条</text>
+</svg>

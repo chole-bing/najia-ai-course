@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" width="520" height="250" role="img" aria-label="交付标准五问：目标、受众、材料、格式、验收，五个问题依次确定方向、口径、产物和验收线">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .bt  { font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11.5px; fill: #475569; }
+    .nm  { font-size: 12px; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <rect width="520" height="250" fill="#ffffff"/>
+  <text class="t h" x="20" y="28">交付标准五问</text>
+  <text class="t sub" x="20" y="48">答完这五句，提示词基本就写完了</text>
+
+  <!-- 五问横向链条 -->
+  <g>
+    <rect x="20" y="72" width="88" height="72" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <circle cx="40" cy="92" r="10" fill="#2563eb"/>
+    <text class="t nm" x="40" y="96" text-anchor="middle">1</text>
+    <text class="t bt" x="56" y="96">目标</text>
+    <text class="t ds" x="30" y="116">帮谁做什么</text>
+    <text class="t ds" x="30" y="132">决定</text>
+
+    <rect x="118" y="72" width="88" height="72" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+    <circle cx="138" cy="92" r="10" fill="#2563eb"/>
+    <text class="t nm" x="138" y="96" text-anchor="middle">2</text>
+    <text class="t bt" x="154" y="96">受众</text>
+    <text class="t ds" x="128" y="116">谁读、懂不</text>
+    <text class="t ds" x="128" y="132">懂背景</text>
+
+    <rect x="216" y="72" width="88" height="72" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <circle cx="236" cy="92" r="10" fill="#0ea5e9"/>
+    <text class="t nm" x="236" y="96" text-anchor="middle">3</text>
+    <text class="t bt" x="252" y="96">材料</text>
+    <text class="t ds" x="226" y="116">谁是唯一</text>
+    <text class="t ds" x="226" y="132">事实口径</text>
+
+    <rect x="314" y="72" width="88" height="72" rx="8" fill="#f0f9ff" stroke="#0ea5e9"/>
+    <circle cx="334" cy="92" r="10" fill="#0ea5e9"/>
+    <text class="t nm" x="334" y="96" text-anchor="middle">4</text>
+    <text class="t bt" x="350" y="96">格式</text>
+    <text class="t ds" x="324" y="116">出哪几份、</text>
+    <text class="t ds" x="324" y="132">要不要联动</text>
+
+    <rect x="412" y="72" width="88" height="72" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <circle cx="432" cy="92" r="10" fill="#8b5cf6"/>
+    <text class="t nm" x="432" y="96" text-anchor="middle">5</text>
+    <text class="t bt" x="448" y="96">验收</text>
+    <text class="t ds" x="422" y="116">怎么算合格</text>
+    <text class="t ds" x="422" y="132">怎么回溯</text>
+  </g>
+
+  <!-- 箭头 -->
+  <g stroke="#94a3b8" stroke-width="1.2" fill="none">
+    <path d="M108 108 L116 108"/>
+    <path d="M206 108 L214 108"/>
+    <path d="M304 108 L312 108"/>
+    <path d="M402 108 L410 108"/>
+  </g>
+
+  <!-- 两条重点标注 -->
+  <rect x="20" y="164" width="232" height="66" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t bt" x="32" y="184">最值钱的是第 1 问</text>
+  <text class="t ds" x="32" y="202">"判断是否继续投入"，比</text>
+  <text class="t ds" x="32" y="218">"写一份总结"精确十倍</text>
+
+  <rect x="268" y="164" width="232" height="66" rx="8" fill="#faf5ff" stroke="#ddd6fe"/>
+  <text class="t bt" x="280" y="184">第 5 问是写给自己的</text>
+  <text class="t ds" x="280" y="202">说不清验收标准，就只能</text>
+  <text class="t ds" x="280" y="218">凭"看着还行"收工</text>
+</svg>

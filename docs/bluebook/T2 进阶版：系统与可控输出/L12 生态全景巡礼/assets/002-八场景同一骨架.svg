@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="八个办公场景共享同一个任务骨架：读取工作上下文、按明确规则处理、交付到指定位置，以及据此判断该装什么">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .st  { font-size: 14.5px; font-weight: 700; fill: #ffffff; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .sm  { font-size: 12px; fill: #64748b; }
+    .nm  { font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+    .ln  { font-size: 12.5px; fill: #475569; }
+  </style>
+
+  <rect width="960" height="400" fill="#ffffff"/>
+  <text class="t h1" x="40" y="44">八个场景，一个骨架</text>
+  <text class="t nt" x="40" y="68">群聊总结、周报、通知、预约、复盘、培训、整改、热点 —— 换的是内容，不换的是这三步</text>
+
+  <!-- 骨架三步 -->
+  <g>
+    <rect x="40" y="92" width="256" height="76" rx="12" fill="#2563eb"/>
+    <text class="t st" x="168" y="120" text-anchor="middle" font-size="15">一、读取工作上下文</text>
+    <text class="t" x="168" y="144" text-anchor="middle" font-size="12" fill="#dbeafe">群聊 · 知识库 · 多维表格 · 日程</text>
+    <text class="t" x="168" y="162" text-anchor="middle" font-size="11" fill="#bfdbfe">缺这一环 → 一个连接器的事</text>
+
+    <path d="M 304 130 L 330 130" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+
+    <rect x="336" y="92" width="256" height="76" rx="12" fill="#0ea5e9"/>
+    <text class="t st" x="464" y="120" text-anchor="middle" font-size="15">二、按明确规则处理</text>
+    <text class="t" x="464" y="144" text-anchor="middle" font-size="12" fill="#e0f2fe">分类 · 去重 · 算指标 · 找异常</text>
+    <text class="t" x="464" y="162" text-anchor="middle" font-size="11" fill="#bae6fd">缺这一环 → 本地能力，不必额外装</text>
+
+    <path d="M 600 130 L 626 130" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+
+    <rect x="632" y="92" width="288" height="76" rx="12" fill="#8b5cf6"/>
+    <text class="t st" x="776" y="120" text-anchor="middle" font-size="15">三、交付到指定位置</text>
+    <text class="t" x="776" y="144" text-anchor="middle" font-size="12" fill="#ede9fe">PPT · HTML 报告 · 云文档 · 群卡片</text>
+    <text class="t" x="776" y="162" text-anchor="middle" font-size="11" fill="#ddd6fe">缺这一环 → 本地工具链的事</text>
+  </g>
+
+  <!-- 八个场景挂到骨架上 -->
+  <text class="t nm" x="40" y="200">八个场景分别落在哪一段</text>
+
+  <g font-size="12px" fill="#334155">
+    <rect x="40" y="214" width="216" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text class="t" x="56" y="234">群聊总结　　读群消息　→　HTML</text>
+
+    <rect x="266" y="214" width="216" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text class="t" x="282" y="234">知识库周报　　读沉淀　→　文档+卡片</text>
+
+    <rect x="492" y="214" width="216" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text class="t" x="508" y="234">外部群通知　　写一条　→　群消息</text>
+
+    <rect x="718" y="214" width="202" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text class="t" x="734" y="234">会议预约　　读日程　→　会议+通知</text>
+
+    <rect x="40" y="252" width="216" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text class="t" x="56" y="272">投放复盘　　读表格　→　图表+PPT</text>
+
+    <rect x="266" y="252" width="216" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text class="t" x="282" y="272">新人培训　　读手册　→　路径文档</text>
+
+    <rect x="492" y="252" width="216" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text class="t" x="508" y="272">诊断整改　　跑技能　→　报告+任务表</text>
+
+    <rect x="718" y="252" width="202" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text class="t" x="734" y="272">热点运营　　跑技能　→　选题库+PPT</text>
+  </g>
+
+  <!-- 结论 -->
+  <rect x="40" y="300" width="880" height="40" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text class="t ds" x="60" y="325">按这三段去盘缺口，你缺的每个东西都能归到某一环 —— 典型情况是<tspan font-weight="700" fill="#0f766e">一个连接器 + 本地工具链</tspan>，而不是十几个工具</text>
+
+  <rect x="40" y="350" width="880" height="40" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text class="t ds" x="60" y="366">第一个场景选<tspan font-weight="700" fill="#b45309">群聊总结</tspan>：输入最简单、交付物最轻、出错不伤筋动骨</text>
+  <text class="t ds" x="60" y="384">跑通它再往上加 —— 反过来从最复杂的场景起步，卡住了你连哪一环坏了都定位不了</text>
+
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+</svg>

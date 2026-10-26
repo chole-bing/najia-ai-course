@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 322" width="520" height="322" role="img" aria-label="两支AI视频团队的分工：视频生成团队负责生产，爆款拆解团队负责学习，组合成闭环">
+  <style>
+    .t   { font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h   { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 12px; fill: #64748b; }
+    .hd  { font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 11px; fill: #475569; }
+    .lb  { font-size: 11px; font-weight: 700; fill: #64748b; }
+    .lk  { font-size: 11px; font-weight: 700; fill: #0f766e; }
+  </style>
+
+  <rect width="520" height="322" fill="#ffffff"/>
+  <text class="t h" x="20" y="26">两支团队，不是替代关系</text>
+  <text class="t sub" x="20" y="46">一个负责生产，一个负责学习</text>
+
+  <!-- 左：生成团队 -->
+  <rect x="20" y="62" width="228" height="196" rx="10" fill="#eff6ff" stroke="#2563eb"/>
+  <rect x="20" y="62" width="228" height="20" rx="10" fill="#2563eb"/>
+  <text class="t ds" x="134" y="76" text-anchor="middle" fill="#ffffff" font-weight="700">视频生成团队</text>
+  <text class="t lb" x="36" y="102">负责：生产</text>
+  <text class="t ds" x="36" y="122">热点采集 → 选题筛选 → 脚本</text>
+  <text class="t ds" x="36" y="140">→ 分镜 → 配音 → 渲染</text>
+  <text class="t ds" x="36" y="158">→ 字幕 → 发布</text>
+  <line x1="36" y1="172" x2="232" y2="172" stroke="#bfdbfe"/>
+  <text class="t lb" x="36" y="192">解决什么问题</text>
+  <text class="t ds" x="36" y="212">今天怎么做一条出来</text>
+  <line x1="36" y1="224" x2="232" y2="224" stroke="#bfdbfe"/>
+  <text class="t lb" x="36" y="244">适合的活</text>
+  <text class="t ds" x="36" y="260">行业周报、产品更新</text>
+  <text class="t ds" x="36" y="276">知识科普、行业分析</text>
+
+  <!-- 右：拆解团队 -->
+  <rect x="272" y="62" width="228" height="196" rx="10" fill="#f0f9ff" stroke="#0ea5e9"/>
+  <rect x="272" y="62" width="228" height="20" rx="10" fill="#0ea5e9"/>
+  <text class="t ds" x="386" y="76" text-anchor="middle" fill="#ffffff" font-weight="700">爆款拆解团队</text>
+  <text class="t lb" x="288" y="102">负责：学习</text>
+  <text class="t ds" x="288" y="122">下载 → 提取音频 → 转写文案</text>
+  <text class="t ds" x="288" y="140">→ 分析镜头语言 → 裁切</text>
+  <text class="t ds" x="288" y="158">→ 拆解报告 → 仿拍建议</text>
+  <line x1="288" y1="172" x2="484" y2="172" stroke="#bae6fd"/>
+  <text class="t lb" x="288" y="192">解决什么问题</text>
+  <text class="t ds" x="288" y="212">为什么别人那条能火</text>
+  <line x1="288" y1="224" x2="484" y2="224" stroke="#bae6fd"/>
+  <text class="t lb" x="288" y="244">适合的活</text>
+  <text class="t ds" x="288" y="260">学结构、复盘同行</text>
+  <text class="t ds" x="288" y="276">沉淀拍摄手册</text>
+
+  <!-- 底部 -->
+  <rect x="20" y="272" width="228" height="34" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t lk" x="134" y="294" text-anchor="middle">组合起来才有持续迭代</text>
+</svg>
