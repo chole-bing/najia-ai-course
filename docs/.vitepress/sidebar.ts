@@ -50,11 +50,11 @@ const t1Lessons = [
   "L02 会选 AI",
   "L03 DeepSeek 深度上手",
   "L04 提示词原理与万能模板",
-  "L05 WorkBuddy 初见",
-  "L06 长开发节奏",
-  "L07 循环开发理论",
-  "L08 综合实战",
-  "L09 结业与升级路径",
+  "L05 Agent 技术怎么走到今天",
+  "L06 Agent 是怎么干活的",
+  "L07 Agent 的能力与边界",
+  "L08 Agent 产品擂台与对比尺子",
+  "L09 结业：选它，装好它",
 ].map((directory) => child(t1part, directory));
 
 /** 课程体系侧边栏（/course/） */
@@ -76,23 +76,24 @@ const t3a = `${t3part}/A轨-应用精通`;
 const t3b = `${t3part}/B轨-开发深度`;
 
 const t2Lessons = [
-  "L01 提示工程三大杠杆",
-  "L02 Few-shot 少样本",
-  "L03 CoT 思维链",
-  "L04 角色扮演进阶",
-  "L05 提示词调试",
-  "L06 初识与安装",
-  "L07 主界面、任务与工作区",
-  "L08 第一个任务",
-  "L09 加载一个有用 Skill",
-  "L10 专家与专家团",
+  "L01 指令控制①：三大杠杆与少样本",
+  "L02 指令控制②：思维链与人设",
+  "L03 指令控制③：失控四型与五步排查",
+  "L04 长开发节奏",
+  "L05 循环开发理论",
+  "L06 跑通第一个任务",
+  "L07 工作区、权限与三种模式",
+  "L08 文件和目录",
+  "L09 综合实战",
+  "L10 Skill 与专家团",
   "L11 连接器与 IM 助理",
   "L12 生态全景巡礼",
   "L13 接入外部 API 与自动化任务",
   "L14 办公三件套与生活助手",
   "L15 财务发票自动识别",
   "L16 海报自动设计",
-  "L17 简历自动筛选·综合结业",
+  "L17 简历自动筛选",
+  "L18 结业与升级路径",
 ].map((directory) => child(t2part, directory));
 
 const t3HeBanLessons = [
@@ -144,7 +145,7 @@ export const bluebookSidebar: DefaultTheme.Sidebar = {
       text: "课程章节 · T2 进阶版",
       collapsed: false,
       items: [
-        item(t2part, "T2 篇导读 · 十七节课程配套"),
+        item(t2part, "T2 篇导读 · 十八节课程配套"),
         ...t2Lessons,
       ],
     },

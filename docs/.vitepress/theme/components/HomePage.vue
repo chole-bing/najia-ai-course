@@ -10,7 +10,7 @@ import PixelIconSprite from "./PixelIconSprite.vue";
       <div class="wb-hero__stage">
         <div class="wb-hero__copy">
           <p class="wb-pixel-label">OPEN-SOURCE · 28 CHAPTERS · 2026</p>
-          <h1 id="wb-hero-title" class="wb-hero__title--bluebook">WorkBuddy 全链路教学</h1>
+          <h1 id="wb-hero-title" class="wb-hero__title--bluebook">AI 全链路教学</h1>
           <p class="wb-hero__summary">
             WorkBuddy能干嘛？一套以真实工作为主线的WorkBuddy实践路径。带你从0到1先用起来，再从1到100把每次成功沉淀为可复用的工作系统，真正把AI变成生产力！
           </p>
@@ -58,6 +58,10 @@ import PixelIconSprite from "./PixelIconSprite.vue";
           <PixelIcon name="grid" />
           <span><b>系统沉淀</b><small>WORK SYSTEM</small></span>
         </div>
+        <div class="wb-value-strip__item">
+          <PixelIcon name="handshake" />
+          <span><b>共创社群</b><small>CO-CREATE</small></span>
+        </div>
       </div>
     </section>
 
@@ -86,8 +90,8 @@ import PixelIconSprite from "./PixelIconSprite.vue";
           <span class="wb-reading-card__icon"><PixelIcon name="briefcase" /></span>
           <span class="wb-reading-card__content">
             <small>TIER 02 · 进阶版</small>
-            <strong>全功能与行业工作流</strong>
-            <span>让输出可控，把重复劳动交给自动化，跑通三条行业工作流。</span>
+            <strong>可控输出与全功能落地</strong>
+            <span>把提示词变成可控输出，把重复劳动交给自动化，跑通三大行业工作流。</span>
             <em><b>输出可控</b><b>自动化任务</b></em>
           </span>
           <PixelIcon name="arrow-right" class="wb-reading-card__arrow" />

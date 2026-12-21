@@ -1,22 +1,22 @@
 ---
-title: WorkBuddy 全链路教学｜28 章完整目录
+title: AI 全链路教学｜28 章完整目录
 titleTemplate: false
-description: WorkBuddy 中文使用手册与实战指南，共 28 章，另附 T1 基础版九节课程配套章节。
-breadcrumbTitle: WorkBuddy 全链路教学
+description: WorkBuddy 中文使用手册与实战指南，共 28 章，另附 T1 基础版九节、T2 进阶版十八节课程配套章节。
+breadcrumbTitle: AI 全链路教学
 ---
 
-# WorkBuddy 全链路教学
+# AI 全链路教学
 
-**28 章读本正文，另附 T1 基础版九节课程配套章节。**
+**28 章读本正文，另附 T1 基础版九节、T2 进阶版十八节课程配套章节。**
 
 这是一本以真实任务为主线的 WorkBuddy 中文使用手册，同时是[四档课程体系](/course/)的主干读本。
 
 本站内容分两部分：
 
-- **课程章节** —— T1 基础版九节课各配一章（本站自建）
+- **课程章节** —— T1 九节、T2 十八节，各课次配一章（本站自建）
 - **读本正文** —— 原 28 章使用手册，按四篇 + 附录排列
 
-两套编号各司其职：课程章节用 `T1-L01`～`T1-L09`，读本正文用 `第 1 章`～`第 28 章`。
+两套编号各司其职：课程章节用 `T1-L01`～`T1-L09`、`T2-L01`～`T2-L18`，读本正文用 `第 1 章`～`第 28 章`。
 
 ## 怎么读这本书
 
@@ -28,18 +28,22 @@ breadcrumbTitle: WorkBuddy 全链路教学
 
 ## 一、课程章节 · T1 基础版
 
-九节课各配一章：认识 AI → 选择 AI → 上手 AI → 讲清 AI → 用 AI 干成一件活。
+九节课各配一章：认识 AI → 选择 AI → 上手 AI → 讲清 AI → 认识 Agent → 判断 Agent → 装好它。
 
 - [T1 篇导读 · 九节课程配套][t1]
 - [L01 AI 认知地图][l1]
 - [L02 会选 AI][l2]
 - [L03 DeepSeek 深度上手][l3]
 - [L04 提示词原理与万能模板][l4]
-- [L05 WorkBuddy 初见：安装、界面与第一个任务][l5]（已并入读本第一至第四章内容）
-- [L06 长开发节奏][l6]
-- [L07 循环开发理论][l7]
-- [L08 综合实战][l8]
-- [L09 结业与升级路径][l9]
+- [L05 Agent 技术怎么走到今天][l5]
+- [L06 Agent 是怎么干活的][l6]
+- [L07 Agent 的能力与边界][l7]
+- [L08 Agent 产品擂台与对比尺子][l8]
+- [L09 结业：选它，装好它][l9]
+
+## 一之二、课程章节 · T2 进阶版
+
+十八节课各配一章，从"把话说清"到"把活派出去、收得回来"。完整清单与分块见 [T2 篇导读][t2]。
 
 ## 二、读本正文
 
@@ -105,16 +109,17 @@ breadcrumbTitle: WorkBuddy 全链路教学
 | 内容生产、自媒体、GEO | [第 20 章][c20]、[第 21 章][c21]、[第 22 章][c22] |
 | Skill、多 Agent、可靠自动化 | [第 23 章][c23]、[第 25 章][c25]、[第 26 章][c26] |
 
+[t2]: /bluebook/T2%20%E8%BF%9B%E9%98%B6%E7%89%88%EF%BC%9A%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%8F%AF%E6%8E%A7%E8%BE%93%E5%87%BA/
 [t1]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/
 [l1]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L01%20AI%20%E8%AE%A4%E7%9F%A5%E5%9C%B0%E5%9B%BE/
 [l2]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L02%20%E4%BC%9A%E9%80%89%20AI/
 [l3]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L03%20DeepSeek%20%E6%B7%B1%E5%BA%A6%E4%B8%8A%E6%89%8B/
 [l4]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L04%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%8E%9F%E7%90%86%E4%B8%8E%E4%B8%87%E8%83%BD%E6%A8%A1%E6%9D%BF/
-[l5]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L05%20WorkBuddy%20%E5%88%9D%E8%A7%81/
-[l6]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L06%20%E9%95%BF%E5%BC%80%E5%8F%91%E8%8A%82%E5%A5%8F/
-[l7]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L07%20%E5%BE%AA%E7%8E%AF%E5%BC%80%E5%8F%91%E7%90%86%E8%AE%BA/
-[l8]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L08%20%E7%BB%BC%E5%90%88%E5%AE%9E%E6%88%98/
-[l9]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L09%20%E7%BB%93%E4%B8%9A%E4%B8%8E%E5%8D%87%E7%BA%A7%E8%B7%AF%E5%BE%84/
+[l5]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L05%20Agent%20%E6%8A%80%E6%9C%AF%E6%80%8E%E4%B9%88%E8%B5%B0%E5%88%B0%E4%BB%8A%E5%A4%A9/
+[l6]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L06%20Agent%20%E6%98%AF%E6%80%8E%E4%B9%88%E5%B9%B2%E6%B4%BB%E7%9A%84/
+[l7]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L07%20Agent%20%E7%9A%84%E8%83%BD%E5%8A%9B%E4%B8%8E%E8%BE%B9%E7%95%8C/
+[l8]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L08%20Agent%20%E4%BA%A7%E5%93%81%E6%93%82%E5%8F%B0%E4%B8%8E%E5%AF%B9%E6%AF%94%E5%B0%BA%E5%AD%90/
+[l9]: /bluebook/T1%20%E5%9F%BA%E7%A1%80%E7%89%88%EF%BC%9AAI%20%E8%AE%A4%E7%9F%A5%E4%B8%8E%E4%B8%8A%E6%89%8B/L09%20%E7%BB%93%E4%B8%9A%EF%BC%9A%E9%80%89%E5%AE%83%EF%BC%8C%E8%A3%85%E5%A5%BD%E5%AE%83/
 [p1]: /bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/
 [p2]: /bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/
 [p3]: /bluebook/%E7%AC%AC%E4%B8%89%E7%AF%87%20%E8%BF%9B%E9%98%B6%E7%AF%87%EF%BC%9A%E6%8A%8A%E6%A1%88%E4%BE%8B%E5%8F%98%E6%88%90%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F/

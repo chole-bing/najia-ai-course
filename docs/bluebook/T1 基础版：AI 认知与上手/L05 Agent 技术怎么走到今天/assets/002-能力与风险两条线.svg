@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="420" fill="#f8fafc"/>
+  <text x="40" y="38" font-size="19" font-weight="700" fill="#0f172a">两条线：能力涨得快，你的验收能力涨得慢</text>
+
+  <!-- 坐标轴 -->
+  <line x1="70" y1="350" x2="910" y2="350" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="70" y1="350" x2="70" y2="70" stroke="#94a3b8" stroke-width="2"/>
+  <text x="40" y="80" font-size="12" fill="#64748b">高</text>
+  <text x="40" y="346" font-size="12" fill="#64748b">低</text>
+
+  <!-- 能力线（蓝） -->
+  <polyline points="110,300 300,272 490,232 680,180 870,138"
+            fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- 风险线（红） -->
+  <polyline points="110,352 300,338 490,296 680,226 870,118"
+            fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="0"/>
+
+  <!-- 点 -->
+  <circle cx="110" cy="300" r="5" fill="#2563eb"/><circle cx="300" cy="272" r="5" fill="#2563eb"/>
+  <circle cx="490" cy="232" r="5" fill="#2563eb"/><circle cx="680" cy="180" r="5" fill="#2563eb"/>
+  <circle cx="870" cy="138" r="5" fill="#2563eb"/>
+  <circle cx="110" cy="352" r="5" fill="#dc2626"/><circle cx="300" cy="338" r="5" fill="#dc2626"/>
+  <circle cx="490" cy="296" r="5" fill="#dc2626"/><circle cx="680" cy="226" r="5" fill="#dc2626"/>
+  <circle cx="870" cy="118" r="5" fill="#dc2626"/>
+
+  <!-- 交叉提示 -->
+  <line x1="790" y1="350" x2="790" y2="120" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <rect x="640" y="60" width="290" height="46" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="656" y="80" font-size="12.5" fill="#92400e">从这里起，它干的活超过你验得动的量</text>
+  <text x="656" y="98" font-size="12.5" fill="#92400e">——必须开始建立验收动作</text>
+
+  <!-- 标签 -->
+  <text x="886" y="128" font-size="13" font-weight="700" fill="#2563eb" text-anchor="end">它能干的活</text>
+  <text x="886" y="106" font-size="13" font-weight="700" fill="#dc2626" text-anchor="end">它出错的风险</text>
+
+  <!-- X 轴段位 -->
+  <text x="110" y="372" font-size="12" fill="#475569" text-anchor="middle">第一段</text>
+  <text x="300" y="372" font-size="12" fill="#475569" text-anchor="middle">第二段</text>
+  <text x="490" y="372" font-size="12" fill="#475569" text-anchor="middle">第三段</text>
+  <text x="680" y="372" font-size="12" fill="#475569" text-anchor="middle">第四段</text>
+  <text x="870" y="372" font-size="12" fill="#475569" text-anchor="middle">第五段</text>
+
+  <text x="70" y="404" font-size="12" fill="#64748b">纵轴 = 相对高低，不是精确数值；真正危险的不是能力低，是能力高过你的验收能力</text>
+</svg>

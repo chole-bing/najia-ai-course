@@ -3,11 +3,11 @@ import { resolve } from "node:path";
 
 import type { HeadConfig, PageData, TransformContext } from "vitepress";
 
-const SITE_NAME = "WorkBuddy 全链路教学";
+const SITE_NAME = "AI 全链路教学";
 const SITE_ALTERNATE_NAME = "智研工坊";
 const ORGANIZATION_NAME = "纳嘉科技 · 智研工坊";
 const DEFAULT_DESCRIPTION =
-  "纳嘉科技 · 智研工坊：WorkBuddy 全链路教学，从安装上手到 AI 工作系统。";
+  "纳嘉科技 · 智研工坊：AI 全链路教学，从 WorkBuddy 安装上手到 AI 工作系统。";
 
 function cleanPagePath(page: string): string {
   if (page === "index.md") return "/";
@@ -133,7 +133,7 @@ function breadcrumbName(segment: string): string {
   }
 
   const labels: Record<string, string> = {
-    bluebook: "WorkBuddy 全链路教学",
+    bluebook: "AI 全链路教学",
     "reading-guide": "WorkBuddy 学习指南",
   };
 
@@ -303,12 +303,12 @@ export function createSeoHead(
     ["meta", { property: "og:image:type", content: "image/png" }],
     ["meta", { property: "og:image:width", content: "1280" }],
     ["meta", { property: "og:image:height", content: "720" }],
-    ["meta", { property: "og:image:alt", content: "WorkBuddy 全链路教学首页预览" }],
+    ["meta", { property: "og:image:alt", content: "AI 全链路教学首页预览" }],
     ["meta", { name: "twitter:card", content: "summary_large_image" }],
     ["meta", { name: "twitter:title", content: title }],
     ["meta", { name: "twitter:description", content: description }],
     ["meta", { name: "twitter:image", content: socialImageUrl }],
-    ["meta", { name: "twitter:image:alt", content: "WorkBuddy 全链路教学首页预览" }],
+    ["meta", { name: "twitter:image:alt", content: "AI 全链路教学首页预览" }],
     [
       "script",
       { type: "application/ld+json" },

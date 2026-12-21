@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 348" width="960" height="348" role="img" aria-label="同一个目标的两种下发方式：整目标直发与拆小步下发，产出可用性对比">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748B; }
+    .lb  { font-size: 13.5px; font-weight: 700; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .cd  { font-family: Consolas, Menlo, monospace; font-size: 12px; fill: #0f172a; }
+    .ok  { font-size: 12.5px; fill: #0f172a; }
+  </style>
+
+  <rect width="960" height="348" fill="#ffffff"/>
+  <text class="t h1" x="40" y="42">同一件事，拆开前后差在哪</text>
+  <text class="t nt" x="40" y="66">左边发出去的是目标，右边发出去的是今天能做完的那一步</text>
+
+  <!-- 左：没拆 -->
+  <rect x="40" y="92" width="410" height="190" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="40" y="92" width="410" height="32" rx="12" fill="#eff6ff"/>
+  <text class="t lb" x="64" y="114" fill="#2563eb">没拆 · 整目标直发</text>
+
+  <rect x="64" y="136" width="362" height="26" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t cd" x="78" y="154">帮我做个内蒙古行程规划器。</text>
+
+  <text class="t ds" x="64" y="188">指令里缺的东西，它只能自己决定：</text>
+  <text class="t ds" x="80" y="210">· 去哪几个目的地 —— 不知道，于是编</text>
+  <text class="t ds" x="80" y="228">· 三档预算怎么分 —— 自己定</text>
+  <text class="t ds" x="80" y="246">· 每屏讲什么、算不算完 —— 没有标准</text>
+
+  <text class="t ds" x="64" y="268" fill="#b91c1c" font-weight="700" font-size="11.5">产出：结构完整、措辞得体，但每个数字都要你重填</text>
+
+  <!-- 右：拆开 -->
+  <rect x="510" y="92" width="410" height="190" rx="12" fill="#ffffff" stroke="#0EA5E9" stroke-width="1.5"/>
+  <rect x="510" y="92" width="410" height="32" rx="12" fill="#f0f9ff"/>
+  <text class="t lb" x="534" y="114" fill="#0EA5E9">拆开 · 发今天这一步</text>
+
+  <rect x="534" y="136" width="362" height="80" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text class="t cd" x="548" y="154">先写说明页这一屏，写清：</text>
+  <text class="t cd" x="548" y="172">两个选择器分别是什么、怎么切，</text>
+  <text class="t cd" x="548" y="190">九套方案怎么交叉组合，</text>
+  <text class="t cd" x="548" y="208">点“开始规划”进第 1 屏、不点不进入。</text>
+
+  <text class="t ds" x="534" y="240">目的地、档位、每屏内容、验收标准，全都写死了 ——</text>
+  <text class="t ds" x="534" y="262" fill="#0f766e" font-weight="700">它不需要猜，你也一眼看得懂它在干什么</text>
+
+  <!-- 底部 -->
+  <rect x="40" y="298" width="880" height="34" rx="8" fill="#f8fafc" stroke="#E2E8F0"/>
+  <text class="t ok" x="64" y="320">拆开之后两件事同时变好：<tspan font-weight="700" fill="#2563eb">产出可用</tspan>（没有留给它猜的空间）·　<tspan font-weight="700" fill="#0EA5E9">过程可查</tspan>（活够小，错了你一眼指得出）</text>
+</svg>

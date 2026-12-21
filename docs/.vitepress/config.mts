@@ -25,9 +25,9 @@ function robotsFromSiteUrl(origin: string) {
 
 export default defineConfig({
     lang: "zh-CN",
-    title: "WorkBuddy 全链路教学",
-    titleTemplate: ":title · WorkBuddy 全链路教学",
-    description: "纳嘉科技 · 智研工坊：WorkBuddy 全链路教学，从安装上手到 AI 工作系统。",
+    title: "AI 全链路教学",
+    titleTemplate: ":title · AI 全链路教学",
+    description: "纳嘉科技 · 智研工坊：AI 全链路教学，从 WorkBuddy 安装上手到 AI 工作系统。",
     cleanUrls: true,
     // lastUpdated 需要调用 git log；本机未安装 git 时会导致构建中断（spawn git ENOENT）。
     // 安装 git 后可改回 true，页面底部即恢复"最后更新"时间戳。

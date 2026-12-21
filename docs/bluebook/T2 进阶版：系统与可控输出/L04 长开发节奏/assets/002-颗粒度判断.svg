@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 428" width="960" height="428" role="img" aria-label="颗粒度判断：一条任务够不够小，看你现在能不能立刻动手">
+  <style>
+    .t   { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .h1  { font-size: 19px; font-weight: 700; fill: #0f172a; }
+    .nt  { font-size: 13px; fill: #64748b; }
+    .k   { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .ds  { font-size: 12.5px; fill: #475569; }
+    .cd  { font-family: Consolas, Menlo, monospace; font-size: 12.5px; fill: #0f172a; }
+    .lb  { font-size: 13.5px; font-weight: 700; }
+  </style>
+
+  <rect width="960" height="428" fill="#ffffff"/>
+  <text class="t h1" x="40" y="42">一条任务够不够小：看你现在能不能立刻动手</text>
+  <text class="t nt" x="40" y="66">不是“大致想清楚要做什么”，是“手已经放在键盘上了”</text>
+
+  <!-- 左：还太大 -->
+  <rect x="40" y="92" width="410" height="190" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="40" y="92" width="410" height="34" rx="12" fill="#eff6ff"/>
+  <text class="t lb" x="64" y="115" fill="#2563eb">还太大 —— 你还得先想</text>
+
+  <rect x="64" y="140" width="362" height="30" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t cd" x="78" y="160">做一个内蒙古行程规划器</text>
+
+  <text class="t ds" x="64" y="196">看着具体，其实还悬着三件事：</text>
+  <text class="t ds" x="80" y="218">· 做到哪一步、按什么结构拆</text>
+  <text class="t ds" x="80" y="238">· 三个目的地、三档预算怎么定</text>
+  <text class="t ds" x="80" y="258">· 做完了交出来的是个什么东西</text>
+
+  <!-- 右：够小 -->
+  <rect x="510" y="92" width="410" height="190" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-width="1.5"/>
+  <rect x="510" y="92" width="410" height="34" rx="12" fill="#f0f9ff"/>
+  <text class="t lb" x="534" y="115" fill="#0ea5e9">够小 —— 打开文件夹就能干</text>
+
+  <rect x="534" y="140" width="362" height="30" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text class="t cd" x="548" y="160" font-size="11.5">先写说明页这一屏：写清两个选择器的作用、九套怎么组合</text>
+
+  <text class="t ds" x="534" y="196">不用再想，直接做：</text>
+  <text class="t ds" x="550" y="218">· 打开编辑器新建说明页</text>
+  <text class="t ds" x="550" y="238">· 按模板填两个选择器说明</text>
+  <text class="t ds" x="550" y="258">· 把九套组合逻辑写清楚</text>
+
+  <!-- 自查两问 -->
+  <rect x="40" y="300" width="880" height="116" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text class="t k" x="64" y="326">再补两个自查问题</text>
+  <text class="t ds" x="64" y="350">一、做完之后，有没有一个能拿在手里的东西？　“分析一下数据”没有产物，“出一张按季度汇总的表”有</text>
+  <text class="t ds" x="64" y="374">二、做砸了，损失能不能承受？　练手阶段的任务，重做一遍的成本要低于正式任务</text>
+  <text class="t ds" x="64" y="398" fill="#b45309" font-weight="700">拆得太碎也有代价：十几步意味着十几轮介入和等待，总耗时可能超过你自己做</text>
+</svg>

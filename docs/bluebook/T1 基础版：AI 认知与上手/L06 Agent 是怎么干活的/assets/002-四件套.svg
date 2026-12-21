@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="430" fill="#f8fafc"/>
+  <text x="40" y="38" font-size="19" font-weight="700" fill="#0f172a">Agent 的四件套：手、记性、脑子、反思</text>
+  <text x="40" y="62" font-size="13" fill="#64748b">前三件决定它「能不能干」，第四件决定你「敢不敢交给它」</text>
+
+  <!-- 四张卡 -->
+  <rect x="40" y="86" width="204" height="210" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="142" y="126" font-size="30" text-anchor="middle">🖐</text>
+  <text x="142" y="160" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">手</text>
+  <text x="142" y="182" font-size="12" fill="#64748b" text-anchor="middle">工具调用</text>
+  <line x1="66" y1="196" x2="218" y2="196" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="142" y="218" font-size="12.5" fill="#334155" text-anchor="middle">能读文件、改表格</text>
+  <text x="142" y="238" font-size="12.5" fill="#334155" text-anchor="middle">调接口、跑程序</text>
+  <text x="142" y="272" font-size="12" fill="#0f766e" text-anchor="middle">今天基本都有</text>
+
+  <rect x="264" y="86" width="204" height="210" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="366" y="126" font-size="30" text-anchor="middle">🧠</text>
+  <text x="366" y="160" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">记性</text>
+  <text x="366" y="182" font-size="12" fill="#64748b" text-anchor="middle">记忆</text>
+  <line x1="290" y1="196" x2="442" y2="196" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="366" y="218" font-size="12.5" fill="#334155" text-anchor="middle">记住你是谁</text>
+  <text x="366" y="238" font-size="12.5" fill="#334155" text-anchor="middle">记住做到哪了</text>
+  <text x="366" y="272" font-size="12" fill="#b45309" text-anchor="middle">最难做，差别最大</text>
+
+  <rect x="488" y="86" width="204" height="210" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="590" y="126" font-size="30" text-anchor="middle">🧭</text>
+  <text x="590" y="160" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">脑子</text>
+  <text x="590" y="182" font-size="12" fill="#64748b" text-anchor="middle">规划</text>
+  <line x1="514" y1="196" x2="666" y2="196" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="590" y="218" font-size="12.5" fill="#334155" text-anchor="middle">自己拆步骤</text>
+  <text x="590" y="238" font-size="12.5" fill="#334155" text-anchor="middle">边走边调整</text>
+  <text x="590" y="272" font-size="12" fill="#0f766e" text-anchor="middle">这两年中进步最快</text>
+
+  <rect x="712" y="86" width="208" height="210" rx="14" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+  <text x="816" y="126" font-size="30" text-anchor="middle">🔍</text>
+  <text x="816" y="160" font-size="17" font-weight="700" fill="#9a3412" text-anchor="middle">反思</text>
+  <text x="816" y="182" font-size="12" fill="#c2410c" text-anchor="middle">自我检查</text>
+  <line x1="738" y1="196" x2="894" y2="196" stroke="#fed7aa" stroke-width="1"/>
+  <text x="816" y="218" font-size="12.5" fill="#7c2d12" text-anchor="middle">做完回头看一遍</text>
+  <text x="816" y="238" font-size="12.5" fill="#7c2d12" text-anchor="middle">错了主动说出来</text>
+  <text x="816" y="272" font-size="12" font-weight="700" fill="#c2410c" text-anchor="middle">最容易被忽略</text>
+
+  <!-- 底部结论 -->
+  <line x1="40" y1="322" x2="920" y2="322" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="40" y="352" font-size="13.5" fill="#334155">手 + 脑子 = 它能干活</text>
+  <text x="40" y="376" font-size="13.5" fill="#334155">记性 + 反思 = 你敢交给它</text>
+  <text x="40" y="406" font-size="12" fill="#64748b">前三件是产品给的，你改不了；只有「反思」你能用一句提示词要求它做到</text>
+</svg>
